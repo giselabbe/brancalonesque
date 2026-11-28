@@ -17,7 +17,7 @@ Index des épisodes du recueil. Les numéros I à VIII sont retenus ; les titres
 | III | La traversée vers Sibara | D — version de travail 3, 23/11 | [Chapitre III](../../02_Manuscrits/Trames/CH3_chapitre03_les_Pirates_trame.md) |
 | IV | Sibara, le bois de Bologne et la réparation de la péniche | D — chronologie de travail, 25/11 ; réparation effective ultérieure | [Chapitre IV](../../02_Manuscrits/Trames/CH4_chapitre04_Vetille_trame.md) |
 | V | Pandosia et le Liber Vetillæ | D — arc terminé ; deux trames disponibles ; rédaction définitive à faire | [Partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) · [Partie 2](../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) |
-| VI | La Marmite de Saint Glaude (titre de travail) | P — prochain chapitre ; reconstitution à poursuivre | À intégrer |
+| VI | Croc Chef | D — trame V2 relue ; questions ouvertes | [Chapitre VI](../../02_Manuscrits/Trames/CH6_chapitre06_Croc_Chef_trame.md) |
 
 | VII | L'île des Enfants perdus (Le moindre mal) | S — décision confirmée, trame partielle | [Chapitre VII](../../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) |
 | VIII | Le château dans le ciel | S — dénouement connu, scènes à documenter | [Chapitre VIII](../../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) |
@@ -39,8 +39,9 @@ Camps de réfugiés ; capitainerie ; Chez Gargantua ; Académie et première bib
 ### V — Pandosia et le Liber Vetillæ
 Seconde visite de l'Académie : avis de recherche, faux professeurs, Louis et Rouspette, passé de Dame Mystique, Guiscard Destin ; recherches sur le Liber Vetillæ et identification des elfes ; cabane de livres de Tito, piste de la Marmite ; cours de résurrection bovine et consultation d'Humus ; hypothèses de Dame Mystique ; dénonciation de Hulc, prison, joueur de flûte et évasion ; retour à la péniche, Ondine et souvenirs de Psodia ; exploration des égouts, Tas de boue, baguette oubliée et entrée à Pandosia ; banque des dents de lait, cercle de champignons, magicien rescapé ; temple de Quenotte, golems d'émail, polissage et libération de la fée ; affrontement elfique, retour des ratons ; réparation et réveil du Port-Trop-Loin, libération de Tourette et Nuance ; annonce de Croc Chef.
 
-### VI — La Marmite de Saint Glaude (titre de travail)
-Transition établie au chapitre V : annonce du concours Croc Chef et engagement de Marée de Nuit. Suite à reconstituer : Chez Gargantua, Petit Poucet, concours et destin de Bombance (S).
+### VI — Croc Chef
+
+50 Nuances de Brie se qualifie puis remporte Croc Chef chez Gargantua : primo et dessert gagnés, secondo ex æquo avec Ortie et le Rock. Carabosse transforme Tito en nain ; Truffino subtilise la sucrière contenant une fée, Psodia la place sous la table de L’Osteria, éliminée. Pollicino révèle le passé familial de Tito puis invoque un élémentaire de viande. Pollicino, l’élémentaire et Bombance meurent. La Marmite de Saint Glaude est récupérée mais inutilisable tant qu’elle reste encrassée de graisse.
 
 ## Éléments des chapitres finaux à intégrer (S, ordre détaillé non arrêté)
 
