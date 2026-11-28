@@ -90,3 +90,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - [Chapitre V, partie 1](../../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) et [partie 2](../../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md).
 - [Registre des illustrations narratives](../../Graphisme/GRAPH_05_Illustrations_narratives.md).
 - Fiche actualisée au 25 novembre 2026 ; contenu narratif à valider, références et prompt graphique d'origine conservés. Les événements ultérieurs au chapitre V restent à documenter. Les PDF du MJ n'ont pas été relus pour cette mise à jour.
+
+## Continuité — chapitre VI Croc Chef (trame relue)
+
+Écartée de la cuisine ; récupère la sucrière volée par Truffino et la cache sous la table de L’Osteria, éliminée.
