@@ -86,8 +86,8 @@ Précision confirmée par l'utilisateur : les elfes sont attirés par la magie f
 | Abstynthe | D : potion fictive d'Aurora responsable du sort de Palla in Corso et de l'ivresse magique de Tourette | IV |
 | Anti-Cuite | D : remède fictif dont Aurora fournit la recette, guérit l'ivresse magique ; noms des herbes non documentés (Q502) | IV, avant la lignification |
 | Lignification | D : Tourette devient statuette de bois par magie elfique ; Quenotte subit également ce sort, ce qui explique le tombeau vide du I ; les héros ne l'apprennent qu'à Pandosia au V (Q104) ; libération par polissage démontrée au V, ainsi que pour Nuance | IV–V ; distincte de l'ivresse magique |
-| Herbe elfique (sonorité « Aspartam », nom provisoire) | D : pousse chez les elfes et sert à nettoyer la Marmite de Saint Glaude (Q502) ; sans lien avec l'Anti-Cuite | Arc ultérieur de la Marmite ; nom exact et moment de récupération à confirmer |
-| Marmite de Saint Glaude | D : relique recherchée par Bombance ; illustration découverte par Tito dans un ouvrage sur l'ancien temple de la Faim Rassasiée, associé à Chez Gargantua | Quête ouverte IV ; une marmite magique est annoncée comme prix de Croc Chef au V, identité non encore confirmée |
+| Atella Spartam | Herbe magique dégraissante du Pays des Elfes, obtenue à la Serre du Délice Interdit ; nettoie la Marmite de Saint Glaude | VI bis / épilogue ; sans lien avec l'Anti-Cuite |
+| Marmite de Saint Glaude | D : relique recherchée par Bombance ; illustration découverte par Tito dans un ouvrage sur l'ancien temple de la Faim Rassasiée, associé à Chez Gargantua | Quête ouverte IV ; une marmite magique est annoncée comme prix de Croc Chef au V, identité confirmée au VI |
 | Liber Vetillæ | D : grimoire de nécromancie évoqué dans un livre découvert par Personne ; renseigne sur l'inversion des propriétés de la vétille | V ; extrait original relu, attribué à Frà Maccario ; ne pas affirmer que les Canailles possèdent le grimoire |
 | Lunettes de lecture magiques | D : permettent à Personne de déchiffrer des livres ; prêtées par Louis | V ; « lorgnons de Gouguel » est un nom proposé (P) |
 | Dentier magique | D : claque des dents en cas de danger | Butin du Tas de boue, V |
@@ -124,7 +124,17 @@ Ne pas importer des événements prévus mais non joués ; ne pas révéler les 
 Pour les illustrations, respecter l'état des personnages, les objets acquis et les connaissances disponibles au chapitre représenté. Les fiches individuelles et les références visuelles complètent le contexte narratif ; leur statut graphique ne vaut pas validation narrative. En cas de divergence, signaler le point dans [RECIT_05_Points_a_confirmer.md](RECIT_05_Points_a_confirmer.md) plutôt que de trancher sans confirmation.
 
 ## Chapitre VI — Croc Chef
-- Marmite de Saint Glaude : soupe aux choux à volonté ; Monaciello incarne son esprit. Récupérée après le concours, inutilisable comme relique à cause de la graisse ; nettoyage Q612, piste Q502 à recouper.
+- Marmite de Saint Glaude : soupe aux choux à volonté ; Monaciello incarne son esprit. Récupérée après le concours, inutilisable comme relique à cause de la graisse ; nettoyage confirmé en épilogue avec Atella Spartam ; détails Q612.
 - Sucrière de Gargantua : fée captive dont les ailes produisent une poudre donnant saveur et propriétés addictives aux plats.
 - Ogres : originaires du château dans les nuages ; appellation « Magou » à vérifier (Q604).
 - Interruption de la trame magique pendant le concours : cause et manifestations inconnues (Q606), aucun lien causal établi avec la sucrière.
+
+## VI bis / épilogue — règles et objets confirmés par la joueuse
+- Ronds de sorcières ou de fées : cercles de champignons, portails entre plans. Psilos : champignons cultivés par Billy the Kiki ; leur consommation permet de percevoir et franchir portes et portails interplanaires.
+- Masques de Personne : transformation physique complète, souvenirs de l'individu incarné, coexistence des personnalités et consciences ; sauvegardes pour conserver son identité. Difficulté particulièrement élevée avec le masque elfique sur son plan ; perte effective à confirmer.
+- Sispéo : métamorphose animale conservant le bois (chat, chouette). Découvre une communication avec les grandes marionnettes qui lui obéissent ; nature ligneuse commune comme explication hypothétique, limites non établies.
+- Grandes marionnettes : absorbent la magie ; cortège escorté par farfadets ; atelier d'environ cent exemplaires. Statuettes contenant les âmes des fées récupérées dans la salle du trône ; polissage libère trois marraines et des fées mineures.
+- Marmite : Atella Spartam obtenue puis utilisée par Marée de Nuit ; soupe aux choux distribuée au camp.
+- Machine de Quenotte : aide à localiser l'Enfant ; piste d'un fragment de Féerie chez Jonas à Sibara. Fonctionnement non établi. Panini emmène les enfants spéciaux ; Perdita prise à tort pour l'Enfant (spoiler).
+- Port-Trop-Loin : Scanzona puis île via dessins de Perdita ; ne pas généraliser cette capacité à toute image.
+- Voir dossier confidentiel Guerre des Fées pour Tourette, chaussette et motivations de Méliane.

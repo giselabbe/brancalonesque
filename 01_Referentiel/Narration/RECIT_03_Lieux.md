@@ -98,3 +98,10 @@ Les descriptions narratives font foi pour le contexte des scènes ; les palettes
 ## Chapitre VI — Croc Chef
 - **50 Nuances de Brie** : restaurant fromager aménagé sur la péniche encore en cale sèche ; cuisine préexistante, mobilier commandé aux artisans. Chronologie Q601.
 - **Chez Gargantua** : lieu du concours principal à Sibara ; ne pas supposer de déplacement depuis un site extérieur.
+
+## VI bis et épilogue — lieux et itinéraire
+- Académie de Sibara : arbalète géante en construction contre Tarantasio.
+- Pays des Elfes : presque désert lors de la visite, propre, calme, ordonné, organisé ; ennui pour les Canailles, idéal pour la plupart des elfes.
+- Taverne elfique (nom inconnu), Serre du Délice Interdit (botaniste, Atella Spartam), bosquet, arbre-prison, atelier de menuiserie (environ cent marionnettes), château de Méliane et salle du trône (statuettes). Articulation spatiale exacte à confirmer.
+- Péniche : retour de l'expédition, nettoyage de la marmite, polissage des statuettes. Camp des réfugiés : distribution de soupe. Pandosia : consultation de Quenotte. Sibara : recherche de Jonas.
+- Scanzona : totalement déserte ; sanctuaire de Saint Subirous (graphie à vérifier), chambre de Perdita et dessins, campagne environnante où elle est retrouvée. Port-Trop-Loin vers baie de l'île des Enfants perdus, au milieu de pirates.

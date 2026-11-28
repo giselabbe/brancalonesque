@@ -136,6 +136,8 @@ Les groupes (musiciens, brigands, entrepreneurs, duo d'artisans et résistants d
 | IV — Sibara, le bois de Bologne et la réparation de la péniche | [CH4_chapitre04_Vetille_trame.md](../02_Manuscrits/Trames/CH4_chapitre04_Vetille_trame.md) | Chronologie de travail ; questions ouvertes |
 | V — Pandosia et le Liber Vetillæ | [Partie 1](../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) · [Partie 2](../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) | Arc terminé ; rédaction définitive à faire |
 | VI — Croc Chef | [Trame](../02_Manuscrits/Trames/CH6_chapitre06_Croc_Chef_trame.md) | V2 relue par l’autrice ; questions ouvertes |
+| VI bis — Au Pays des Elfes | [Trame](../02_Manuscrits/Trames/CH6bis_chapitre06bis_Pays_des_Elfes_trame.md) | V1 ; notes MJ attendues |
+| Épilogue — Adieu Sibara | [Trame](../02_Manuscrits/Trames/CH6_epilogue_Adieu_Sibara_trame.md) | V1 ; clôture de Sibara et transition VII |
 
 | VII — L'île des Enfants perdus (Le moindre mal) | [Trame](../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) | Partielle |
 | VIII — Le château dans le ciel | [Trame](../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) | Dénouement connu ; scènes à documenter |

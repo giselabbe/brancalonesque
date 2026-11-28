@@ -141,4 +141,24 @@ Les accessoires n'apparaissent qu'après acquisition. Les héros ignorent d'abor
 | VI.05 | Truffino vole la sucrière ; Psodia incrimine L’Osteria | Secondo ex æquo avec Ortie et le Rock |
 | VI.06 | Dessert gagné ; victoire générale | Recettes Q608 |
 | VI.07 | Pollicino révèle le passé de Tito ; invoque un élémentaire de viande | Pollicino, élémentaire et Bombance meurent |
-| VI.08 | Marmite récupérée, encrassée de graisse | Nettoyage à documenter Q612 ; piste de l’herbe elfique Q502 à recouper |
+| VI.08 | Marmite récupérée, encrassée de graisse | Nettoyage documenté en VI bis/épilogue ; Q612 partiel |
+
+## VI bis — Au Pays des Elfes (28/11)
+| Étape | Événement |
+|---|---|
+| VIbis.01 | Retour péniche avec Monaciello et marmite ; académie, Grand Alf, arbalète supervisée par Destin contre Tarantasio |
+| VIbis.02 | Atella Spartam, ronds de sorcières, Psilos de Billy the Kiki ; retour péniche, Dame Mystique et Quenotte |
+| VIbis.03 | Passage au plan elfique ; masque de Personne, risque identitaire ; taverne et Serre du Délice Interdit, herbe obtenue |
+| VIbis.04 | Bosquet, Sispéo chat de bois, cortège de 4–5 marionnettes géantes escortées de farfadets, arbre-prison |
+| VIbis.05 | Atelier, environ cent marionnettes ; Sispéo communique et commande ; château, salle du trône, statuettes récupérées ; retour |
+
+## Épilogue — Adieu Sibara
+| Étape | Événement |
+|---|---|
+| E.01 | Marée de Nuit nettoie la marmite avec l'Atella Spartam et nourrit les réfugiés du camp |
+| E.02 | Polissage : Carabosse, Ondine, Sindarella et fées mineures libérées ; aucune trace de l'Enfant |
+| E.03 | Quenotte consultée à Pandosia ; machine, fragment de Féerie, Jonas disparu à Sibara |
+| E.04 | Deux enfants s'envolent, Carabosse les suit ; Sispéo chouette de bois et Truffino poursuivent vers Scanzona |
+| E.05 | Port-Trop-Loin rejoint Scanzona entièrement déserte ; retrouvailles avec Sispéo et Truffino, Cosma et Spiroulin au sanctuaire |
+| E.06 | Hypothèse Perdita = l'Enfant (fausse ultérieurement) ; dessins dans sa chambre ; Perdita retrouvée dans la campagne |
+| E.07 | Dessin permettant le voyage ; arrivée dans une baie au milieu de pirates ; transition VII |

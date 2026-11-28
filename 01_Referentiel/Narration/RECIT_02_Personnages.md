@@ -96,3 +96,13 @@ Rosso et Isabella : pirates illustrés, volontairement hors sélection des fiche
 
 ## Chapitre VI — candidats PNJ à arbitrer (hors liste maîtresse en attendant validation)
 Monaciello (esprit de la Marmite), Philippe Etchebestial (énorme Morgon), Cyrilo Lagnac (homme blond insupportable), Kofa (Ortie et le Rock), Massimo Bottura (L’Osteria végétarienne), Mamaïté (La Beckett Barbar, cuisine traditionnelle roborative à base de viande et de gras), frère Pio (filiation hypothétique), fée prisonnière de la sucrière, élémentaire de viande et de graisse. Aucun nouvel identifiant stable avant sélection de l’autrice.
+
+## VI bis et épilogue — compléments narratifs (28/11)
+- Personne : masque elfique, souvenirs complets, coexistence des consciences et personnalités, sauvegardes difficiles ; taverne et botaniste, piste du château. Perte temporaire d'identité à confirmer.
+- Sispéo : chat puis chouette de bois, reconnaissance ; connexion spontanée aux marionnettes géantes qui lui obéissent ; armée, récupération des statuettes ; poursuite avec Truffino.
+- Marée de Nuit : nettoie la marmite avec l'Atella Spartam, nourrit les réfugiés du camp. Psodia et Tito restent cachés avec lui pendant la négociation elfique.
+- Grand Alf Guiscard retrouvé à l'académie ; Destin supervise l'arbalète. Dame Mystique et Quenotte présentes à la péniche ; Quenotte consultée ensuite à Pandosia.
+- Carabosse et Ondine capturées puis libérées par polissage, avec Sindarella et des fées mineures ; Carabosse suit les enfants sur son balai magique.
+- Tourette révèle aux elfes le moyen de revenir et rompre leur malédiction ; opposée à l'Enfant. Méliane veut reprendre le trône ; majorité elfique peu enthousiaste.
+- Panini emmène les enfants spéciaux ; identifié rétrospectivement comme le second enfant volant avec Jonas. Perdita retrouvée près de Scanzona ; hypothèse qu'elle est l'Enfant fausse (spoiler). Cosma et Spiroulin retrouvés au sanctuaire.
+- Candidats PNJ à arbitrer, sans nouvel identifiant stable : Billy the Kiki (mage cultivateur de Psilos, perpétuellement défoncé), elfe botaniste de la Serre du Délice Interdit, professeur non identifié, Sindarella (marraine), Jonas (enfant susceptible de porter un fragment de Féerie), farfadets et marionnettes géantes. Monaciello accompagne la marmite et indique son encrassement.

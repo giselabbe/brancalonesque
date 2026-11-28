@@ -78,7 +78,7 @@ Source : [manuscrit IV](../../02_Manuscrits/Trames/CH4_chapitre04_Vetille_trame.
 Sources : [partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md), [partie 2](../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md), précisions de l'utilisateur et [chronologie V](RECIT_01_Chronologie.md). Les réponses partielles restent ouvertes ; les questions résolues sont cochées après inscription au journal.
 
 - [x] Q501 — Texte de travail et ordre des scènes du Liber Vetillæ reconstitués ; Anti-Cuite et libération de la lignification distingués. La confrontation au traité original fait l'objet de Q511.
-- [ ] Q502 — Deux événements distincts confirmés : Aurora fournit la recette de l'Anti-Cuite pour Tourette au IV (herbes non nommées) ; une herbe poussant chez les elfes sert à nettoyer la Marmite de Saint Glaude. Restent à retrouver le nom exact de cette herbe (sonorité « Aspartam ») et le moment de sa récupération.
+- [x] Q502 — Anti-Cuite distincte de l'Atella Spartam, herbe elfique récupérée dans la Serre du Délice Interdit au VI bis et utilisée en épilogue pour nettoyer la marmite. Confirmation joueuse 28/11.
 - [x] Q503 — Cause de l'arrestation et rôle du flûtiste établis dans les trames ; nom propre et devenir du Malebranche traités séparément en Q512.
 - [x] Q504 — Baguette acquise à Sourcemolle, oubliée puis utilisée pour ouvrir Pandosia ; découverte des réserves de dents de lait et libération de Quenotte. Fonctionnement détaillé de l'économie des dents traité en Q514.
 - [ ] Q505 — Retour des ratons et capacités de Psodia documentés au V. Discours exact non conservé : reconstitution littéraire autorisée autour de « Je vais vous reconduire à Pandosia », avec le souffle messianique de Paul Atréides face aux Fremen, sans citation de Dune. Reste à préciser le moment de la première manifestation de son don.
@@ -173,5 +173,17 @@ Les versions Git permettent de conserver l'historique ; ne pas laisser une ancie
 - Q609 : tragédie familiale, survivants, fuite de Tito.
 - Q610 : motivations des organisateurs.
 - Q611 : mort de Bombance, devenir des personnages et de la marmite.
-- Q612 : nettoyage de la marmite ; recouper Q502.
+- Q612 : plante et nettoyage confirmés (Q502) ; modalités précises et destination finale de la relique restent ouvertes.
 - Graphie : Ortie et le Rock retenue d’après la correction de l’autrice ; deux occurrences Horti subsistent dans la trame.
+
+## VI bis et épilogue — questions nouvelles (28/11)
+- [ ] Q613 : professeur, obtention des Psilos, modalités du passage.
+- [ ] Q614 : phrase de carnet sur la grande marionnette à la péniche.
+- [ ] Q615 : Alex/MJ, perte effective d'identité de Personne et retour à soi.
+- [ ] Q616 : taverne, botaniste, obtention de l'Atella Spartam.
+- [ ] Q617 : Olivier/MJ, communication de Sispéo, limites, devenir de l'armée, articulation arbre-prison/atelier/château, retour.
+- [ ] Q618 : origine et moment des révélations de lore, mécanisme de la chaussette.
+- [ ] Q619 : orthographe Sindarella, nombre/identité des fées, séquence de libération.
+- [ ] Q620 : machine de Quenotte, Jonas et fragment de Féerie, rôle de Carabosse.
+- [ ] Q621 : dessins originaux du MJ, retrouvailles Perdita, modalités du voyage et présence à bord.
+- Notes détaillées du MJ attendues ; distinguer scénario préparé et événements joués. Q510 : retour Scanzona et retrouvailles documentés dans l'épilogue ; détails VII encore ouverts.

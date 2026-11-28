@@ -18,7 +18,8 @@ Index des épisodes du recueil. Les numéros I à VIII sont retenus ; les titres
 | IV | Sibara, le bois de Bologne et la réparation de la péniche | D — chronologie de travail, 25/11 ; réparation effective ultérieure | [Chapitre IV](../../02_Manuscrits/Trames/CH4_chapitre04_Vetille_trame.md) |
 | V | Pandosia et le Liber Vetillæ | D — arc terminé ; deux trames disponibles ; rédaction définitive à faire | [Partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) · [Partie 2](../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) |
 | VI | Croc Chef | D — trame V2 relue ; questions ouvertes | [Chapitre VI](../../02_Manuscrits/Trames/CH6_chapitre06_Croc_Chef_trame.md) |
-
+| VI bis | Au Pays des Elfes | D — trame V1, notes MJ attendues | [Trame](../../02_Manuscrits/Trames/CH6bis_chapitre06bis_Pays_des_Elfes_trame.md) |
+| Épilogue | Adieu Sibara | D — trame V1, notes MJ attendues | [Trame](../../02_Manuscrits/Trames/CH6_epilogue_Adieu_Sibara_trame.md) |
 | VII | L'île des Enfants perdus (Le moindre mal) | S — décision confirmée, trame partielle | [Chapitre VII](../../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) |
 | VIII | Le château dans le ciel | S — dénouement connu, scènes à documenter | [Chapitre VIII](../../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) |
 
@@ -74,3 +75,6 @@ Préface, trombinoscope, glossaire, carte, recettes décalées, remerciements et
 - [Lore](RECIT_04_Lore.md)
 - [Points à confirmer](RECIT_05_Points_a_confirmer.md)
 - [Illustrations de référence](../../04_Illustrations/references/)
+
+## Complément du 28 novembre — clôture de Sibara
+VI bis : académie, Atella Spartam, Psilos, infiltration elfique, armée de Sispéo, statuettes. Épilogue : marmite nettoyée, soupe aux réfugiés, fées libérées, Jonas, Scanzona, Perdita et arrivée dans la baie des pirates. VII commence sur l'île. Les notes du MJ restent attendues.
