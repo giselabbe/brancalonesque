@@ -27,7 +27,7 @@ statut_fiche: a_completer
 
 ## Identité et rôle
 
-Nom évoqué autour de l'île. noms évoqués autour de l'île ; ne pas fusionner les identités avant vérification. Il n'est pas établi si ce nom désigne un personnage distinct, un alias, ou autre chose ; ne pas fusionner les identités.
+PNJ du chapitre VII, L’Île des enfants perdus. Rôle détaillé à compléter.
 
 ## Situation dans le récit
 
@@ -47,3 +47,9 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 - [Référentiel narratif — liste maîtresse choisie par l'autrice](../../Narration/RECIT_02_Personnages.md).
 - Fiche initiale créée pour propager la sélection de PNJ publiée le 26 novembre 2026 (commit `ddb51f3`).
 - Informations reprises du référentiel sans ajout de faits ; descriptions et choix graphiques à compléter et valider.
+
+## Description de la référence originale du MJ (28 novembre 2026)
+
+PNJ du chapitre VII, L’Île des enfants perdus. Jeune garçon aux cheveux blonds ébouriffés, yeux bleus, oreilles pointues, bonnet vert à plume, tunique verte déchirée, ceinture et brassards de cuir, dague.
+
+Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
