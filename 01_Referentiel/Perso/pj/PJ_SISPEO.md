@@ -4,7 +4,7 @@ nom: Sispéo
 type: PJ
 espece: marionnette vivante
 classe: druide
-taille_cm: null
+taille_cm: 80
 origine: Bois de Bologne
 physique:
   pelage: null
@@ -24,7 +24,7 @@ graphisme:
 relations:
 - id: PNJ_SULTAN
   nature: compagnon
-- id: PNJ_BELLE_MERE
+- id: PNJ_CARABOSSE
   nature: marraine féérique
 statut_fiche: a_valider
 ---

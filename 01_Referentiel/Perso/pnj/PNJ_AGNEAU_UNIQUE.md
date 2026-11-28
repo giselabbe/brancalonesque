@@ -2,14 +2,15 @@
 id: PNJ_AGNEAU_UNIQUE
 nom: "Agneau Unique"
 type: relique_vivante
-espece: null
+espece: animal
 classe: null
-taille_cm: null
+taille_cm: 50
 origine: null
 physique:
-  pelage: null
-  yeux: null
-  signes_distinctifs: []
+  pelage: blanc
+  yeux: marrons
+  signes_distinctifs: 
+    - porte un médaillon autour du coup avec l'inscription "unique"
   taille_precision: null
   taille_fin_cm: null
 premiere_apparition: CH_01

@@ -2,17 +2,17 @@
 id: PNJ_CHEVALIER_SPIROULIN
 nom: "Chevalier Spiroulin"
 type: personnage
-espece: null
+espece: humain
 classe: null
 taille_cm: null
-origine: null
+origine: Scanzona
 physique:
   pelage: null
-  yeux: null
+  yeux: bleus
   signes_distinctifs: []
   taille_precision: null
   taille_fin_cm: null
-premiere_apparition: null
+premiere_apparition: CH_02
 graphisme:
   statut: a_documenter
   references:

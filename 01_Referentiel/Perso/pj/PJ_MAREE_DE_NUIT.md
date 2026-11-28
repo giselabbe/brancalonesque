@@ -4,7 +4,7 @@ nom: Marée de Nuit
 type: PJ
 espece: chalupestre
 classe: moine
-taille_cm: null
+taille_cm: 80
 origine: null
 physique:
   pelage: gris sombre

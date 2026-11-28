@@ -2,9 +2,9 @@
 id: PNJ_BARON_MORANES
 nom: "Baron Moranes"
 type: personnage
-espece: null
+espece: humain
 classe: null
-taille_cm: null
+taille_cm: 1m85
 origine: null
 physique:
   pelage: null

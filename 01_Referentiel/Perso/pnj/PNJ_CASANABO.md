@@ -2,14 +2,16 @@
 id: PNJ_CASANABO
 nom: "Casanabo"
 type: personnage
-espece: null
+espece: nain
 classe: null
-taille_cm: null
+taille_cm: 110
 origine: null
 physique:
   pelage: null
   yeux: null
-  signes_distinctifs: []
+  signes_distinctifs: 
+   - se déplace toujours avec un escabeau
+   - prétend être le 'meilleur amant du monde'
   taille_precision: null
   taille_fin_cm: null
 premiere_apparition: CH_01

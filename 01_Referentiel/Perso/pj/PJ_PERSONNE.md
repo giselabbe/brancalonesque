@@ -3,8 +3,8 @@ id: PJ_PERSONNE
 nom: Personne
 type: PJ
 espece: Inexistant
-classe: null
-taille_cm: null
+classe: Occultiste
+taille_cm: 160
 origine: null
 physique:
   pelage: null

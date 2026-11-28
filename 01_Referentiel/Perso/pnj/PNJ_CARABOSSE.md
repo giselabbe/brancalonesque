@@ -4,7 +4,7 @@ nom: Carabosse
 type: fee
 espece: fée
 classe: null
-taille_cm: null
+taille_cm: 165
 origine: null
 physique:
   pelage: null
@@ -15,9 +15,11 @@ physique:
   - lunettes rondes fumées
   - diadème et collier à pointes
   - grandes ailes translucides
+  - style steampunk 
+  - chevauche un balai motorisé
   taille_precision: null
   taille_fin_cm: null
-premiere_apparition: null
+premiere_apparition: CH_06
 graphisme:
   statut: portrait_valide
   references:
@@ -38,7 +40,7 @@ Fée acariâtre, à l'allure de motarde rebelle. Elle se distingue des autres f�
 
 ## Histoire personnelle
 
-Origine, âge exact et passé inconnus. Le référentiel narratif emploie la graphie Carrabsosse ; Carabosse est la graphie employée par l'autrice dans les échanges récents.
+Origine, âge exact et passé inconnus. Le référentiel narratif emploie la graphie Carrabsosse mais c'est une erreur à corriger : Carabosse est la graphie employée par l'autrice dans les échanges récents.
 
 ## Évolution pendant la campagne
 

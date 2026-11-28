@@ -9,7 +9,7 @@ origine: Sibara
 
 physique:
   pelage: brun-gris
-  yeux: null
+  yeux: marrons
   signes_distinctifs:
     - grandes oreilles roses
     - longues moustaches
@@ -24,7 +24,7 @@ relations:
   - id: PJ_TITO
     nature: amitie
   - id: PJ_PERSONNE
-    nature: antagonisme
+    nature: méfiance
 ---
 
 # Psodia
