@@ -1,6 +1,6 @@
 # BRANCA — Référentiel narratif des personnages
 
-Version 0.2 — 25 novembre 2026 — référentiel de travail, à valider.
+Version 0.3 — 28 novembre 2026 — référentiel de travail, à valider.
 
 Sources : [chapitres I–IV](../../02_Manuscrits/Trames/), [chapitre V, partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md), [chapitre V, partie 2](../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md), [chronologie](RECIT_01_Chronologie.md), [fiches individuelles](../Perso/), index général et corrections des échanges BRANCA. Les PDF originaux du MJ et du lore n'ont pas été relus pour cette mise à jour.
 
@@ -84,7 +84,12 @@ Les identifiants des PJ sont stables ; leurs descriptions visuelles et prompts d
 - PNJ_ENFANT — L'Enfant : reine des fées disparue ; cheveux turquoise selon les souvenirs ; ne pas confondre avec Perdita. **Confidentiel (Q518)** : a exilé sa sœur Méliane, future reine des elfes et ennemie jurée, selon confirmation directe de la joueuse.
 - PNJ_MELIANE — Méliane : sœur de l'Enfant, exilée par celle-ci, future reine des elfes ; inimitié confirmée. Orthographe, circonstances précises et moment de révélation à recouper dans les arcs finaux (Q510, Q518).
 - PNJ_HOMME_EN_BLANC — Homme en blanc : conserver l'anonymat jusqu'à la révélation finale ; ne pas identifier dans les légendes publiques.
-- PNJ_PANINI / PNJ_UZINO / PNJ_UNCINO — Panini / Uzino / Uncino : noms évoqués autour de l'île ; ne pas fusionner les identités avant vérification.
+- [PNJ_PANINI](../Perso/pnj/PNJ_PANINI.md) — Panini : PNJ du chapitre VII, L’Île des enfants perdus.
+- PNJ_UZINO — Uzino : identité à confirmer ; ne pas fusionner avec Uncino sans vérification.
+- [PNJ_UNCINO](../Perso/pnj/PNJ_UNCINO.md) — Uncino : **spoiler final**, prend la place du Père Ternel.
+- [PNJ_FILS_MAUDIT_DE_CROCHET](../Perso/pnj/PNJ_FILS_MAUDIT_DE_CROCHET.md) — Fils maudit de Crochet et Méliane : filiation confirmée par l’autrice ; nom et circonstances de la malédiction à confirmer.
 - Gisela et Léonard de la Sylve : figures de la première campagne, distinctes des héros actuels (D, annexe IV). [Figures historiques de la première campagne, à traiter dans l'annexe IV et non comme PNJ de la deuxième campagne ; l'absence de fiches `PNJ_*` est volontaire à ce stade.]
 
 Les identifiants `PNJ_*` ci-dessus servent au suivi des personnages et des groupes sélectionnés. Pour les arcs à documenter (S), ils ne valident ni les noms incertains, ni les identités non élucidées. Les entités de la première campagne restent à traiter dans leur annexe, sans création automatique de PNJ.
+
+Rosso et Isabella : pirates illustrés, volontairement hors sélection des fiches PNJ (arbitrage de l’autrice, 28 novembre 2026). La fée non identifiée ne reçoit pas de fiche en attendant identification.
