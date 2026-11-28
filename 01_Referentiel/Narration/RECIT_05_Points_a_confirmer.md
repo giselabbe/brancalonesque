@@ -163,3 +163,15 @@ Sources : [partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_
 Une réponse confirmée doit être répercutée dans le manuscrit et les référentiels concernés, notamment les fiches individuelles YAML + Markdown lorsqu'un personnage est concerné. Vérifier aussi les conséquences sur les illustrations et la continuité visuelle. Une validation graphique ne vaut pas validation narrative.
 
 Les versions Git permettent de conserver l'historique ; ne pas laisser une ancienne hypothèse contredire une correction validée. Consigner les corrections dans le journal, puis mettre à jour les fichiers concernés et conserver l'identifiant de la question. Les modifications du dépôt peuvent désormais être réalisées directement par ChatGPT, un fichier à la fois, sur accord de l'utilisateur ; celui-ci récupère les modifications par git pull.
+
+## Chapitre VI — questions ouvertes (trame relue)
+- Q601–602 : chronologie des sélections, recettes, jurés et rôles ; réchaud à fondue reconstitué.
+- Q603–604 : odeur, durée et modalités du déguisement de Tito ; appellation des ogres.
+- Q605 : noms, jurys, identité de frère Pio.
+- Q606 : interruption de la trame magique.
+- Q607–608 : fée, dénonciation, recettes et réactions.
+- Q609 : tragédie familiale, survivants, fuite de Tito.
+- Q610 : motivations des organisateurs.
+- Q611 : mort de Bombance, devenir des personnages et de la marmite.
+- Q612 : nettoyage de la marmite ; recouper Q502.
+- Graphie : Ortie et le Rock retenue d’après la correction de l’autrice ; deux occurrences Horti subsistent dans la trame.
