@@ -48,3 +48,7 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 - [Référentiel narratif — liste maîtresse choisie par l'autrice](../../Narration/RECIT_02_Personnages.md).
 - Fiche initiale créée pour propager la sélection de PNJ publiée le 26 novembre 2026 (commit `ddb51f3`).
 - Informations reprises du référentiel sans ajout de faits ; descriptions et choix graphiques à compléter et valider.
+
+## Continuité — chapitre VI Croc Chef
+
+Sollicités pour fabriquer le mobilier du restaurant sur la péniche.
