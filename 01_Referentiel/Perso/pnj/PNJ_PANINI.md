@@ -14,9 +14,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: null
 graphisme:
-  statut: a_documenter
+  statut: reference_mj_disponible
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_PANINI_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -40,7 +40,7 @@ PNJ du chapitre VII, L’Île des enfants perdus. Rôle détaillé à compléter
 
 ## Direction graphique
 
-Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Aucune référence visuelle individuelle n'est validée dans cette fiche. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
+Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Référence originale du MJ disponible ; portrait harmonisé à valider. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
 
 ## Sources et validation
 
@@ -52,4 +52,6 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 
 PNJ du chapitre VII, L’Île des enfants perdus. Jeune garçon aux cheveux blonds ébouriffés, yeux bleus, oreilles pointues, bonnet vert à plume, tunique verte déchirée, ceinture et brassards de cuir, dague.
 
-Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
+Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
+
+![Référence originale du MJ](../../../04_Illustrations/references/PNJ_PANINI_REF.jpg)
