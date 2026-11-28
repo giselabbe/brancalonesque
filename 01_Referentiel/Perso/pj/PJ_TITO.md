@@ -7,6 +7,11 @@ classe: paladin
 taille_cm: 200
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -26,9 +31,18 @@ graphisme:
 relations:
 - id: PJ_PSODIA
   nature: amitié
+  evolution: []
 - id: PNJ_ONDINE
   nature: amour de Tito pour Ondine
+  evolution: []
 statut_fiche: a_valider
+genre: masculin
+derniere_apparition: CH_06
+statut_vital: vivant
+variantes: 
+  - nom: nain passe-partout
+    chapitre: CH_06
+    temporaire: true
 ---
 
 # Tito
