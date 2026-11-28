@@ -122,3 +122,9 @@ Documents MJ : `Chronologie.pdf`, `Campagne saison 2 - Trame.pdf`, `Du dit des n
 Ne pas importer des événements prévus mais non joués ; ne pas révéler les identités cachées ; distinguer la connaissance des joueurs de celle des héros ; ne pas transformer une mécanique de jeu ou un clin d'œil en élément canonique sans validation. Conserver les noms et jeux de mots du MJ lorsqu'ils sont attestés.
 
 Pour les illustrations, respecter l'état des personnages, les objets acquis et les connaissances disponibles au chapitre représenté. Les fiches individuelles et les références visuelles complètent le contexte narratif ; leur statut graphique ne vaut pas validation narrative. En cas de divergence, signaler le point dans [RECIT_05_Points_a_confirmer.md](RECIT_05_Points_a_confirmer.md) plutôt que de trancher sans confirmation.
+
+## Chapitre VI — Croc Chef
+- Marmite de Saint Glaude : soupe aux choux à volonté ; Monaciello incarne son esprit. Récupérée après le concours, inutilisable comme relique à cause de la graisse ; nettoyage Q612, piste Q502 à recouper.
+- Sucrière de Gargantua : fée captive dont les ailes produisent une poudre donnant saveur et propriétés addictives aux plats.
+- Ogres : originaires du château dans les nuages ; appellation « Magou » à vérifier (Q604).
+- Interruption de la trame magique pendant le concours : cause et manifestations inconnues (Q606), aucun lien causal établi avec la sucrière.
