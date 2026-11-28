@@ -18,11 +18,9 @@ Le réchaud à fondue récupéré à Pandosia trouve enfin son utilité.
 
 ### 2. Les sélections
 
-Pour se qualifier, 50 Nuances de Brie doit présenter un plat à base de fromage à deux jurés. Marée de Nuit officie aux cuisines. Psodia reste à l'écart des épreuves culinaires : la présence d'une ratone en cuisine ne serait pas du meilleur effet.
+Pour se qualifier, 50 Nuances de Brie doit présenter un plat et éblouir les organisateurs. Marée de Nuit officie aux cuisines. Psodia reste à l'écart des épreuves culinaires : la présence d'une ratone en cuisine ne serait pas du meilleur effet.
 
-Le plat est excellent et l'ambiance absolument divine. Les Canailles ne reçoivent cependant pas immédiatement le verdict du jury.
-
-Plusieurs jours s'écoulent avant qu'elles apprennent leur qualification parmi les cinq établissements finalistes.
+Le plat est excellent et l'ambiance absolument divine. Les Canailles ne reçoivent cependant pas immédiatement le verdict du jury : plusieurs jours s'écoulent avant qu'elles apprennent leur qualification parmi les cinq établissements finalistes.
 
 [Q602 : retrouver le plat, les noms des deux jurés de sélection, les rôles de Personne et Tito, les détails de l'ambiance et les circonstances de l'annonce. Ne pas attribuer automatiquement à cette sélection les jurés du concours principal.]
 
@@ -49,14 +47,14 @@ Les finalistes sont :
 | Établissement | Représentants / spécialité |
 |---|---|
 | 50 Nuances de Brie | Marée de Nuit ; cuisine fromagère |
-| Horti et le Rock | … Kofa (parodie probable de Jean-Pierre Coffe) |
+| Ortie et le Rock | Kofa (parodie probable de Jean-Pierre Coffe) |
 | L'Osteria | Massimo Bottura ; restaurant végétarien |
-| La Beckett Barbar | Mamaïté |
+| La Beckett Barbar | Mamaïté ; restautant traditionnel, cuisine roborative à base de viande et gras|
 | Chez Gargantua | L'ogresse et frère Pio |
 
 Frère Pio pourrait être un frère de Tito : hypothèse à vérifier.
 
-Deux figures du jury sont Philippe Etchebestial, un énorme Morgon, et Cyrilo Lagnac, un homme blond particulièrement insupportable. La nature de ce dernier reste à confirmer (Malebranche ?).
+Deux figures du jury sont Philippe Etchebestial, un énorme Morgon, et Cyrilo Lagnac, un homme blond particulièrement insupportable. 
 
 Les concurrents doivent réaliser trois plats : un primo, un secondo et un dessert, chacun évalué par un jury expert. Le règlement interdit strictement de nuire délibérément aux autres concurrents.
 
@@ -90,7 +88,7 @@ Psodia récupère la sucrière et la dissimule sous la table de l'Osteria. Le pr
 
 Le règlement interdisait pourtant de nuire aux concurrents…
 
-50 Nuances de Brie remporte le secondo **ex æquo avec Horti et le Rock**.
+50 Nuances de Brie remporte le secondo **ex æquo avec Ortie et le Rock**.
 
 Le secret de la sucrière explique enfin le caractère addictif de la nourriture de Chez Gargantua : une petite fée y est emprisonnée. En secouant le récipient, le cuisinier lui fait produire de la poudre avec ses ailes. Cette poudre donne aux plats leur saveur exceptionnelle et leurs propriétés addictives.
 
