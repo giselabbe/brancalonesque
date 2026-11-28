@@ -16,3 +16,7 @@ Statuts : à récupérer / brouillon / à valider / validé / à refaire / prêt
 - [x] Index général, répertoire narratif et bibliothèque graphique actualisés.
 - [ ] Identifier la fée anonyme et confirmer l’attribution de la place à Scanzona.
 - [ ] Harmoniser les portraits selon la charte ; préserver les originaux et le spoiler Uncino.
+
+## Chapitre VI — Croc Chef
+- [ ] Sélectionner et valider les scènes du chapitre VI ; voir [registre](GRAPH_05_Prompts_CH06_Croc_Chef.md).
+- [ ] Arbitrer les nouveaux PNJ avant création des fiches.
