@@ -88,3 +88,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - Direction artistique du portrait de présentation Mucha–Botticelli validée par l'autrice le 25/11/2026.
 
 Fiche narrative à relire. Portrait et traitement des scènes à valider après réalisation. Le type alliee, le champ inspiration et les identifiants PNJ_PERDITA et PNJ_QUENOTTE sont proposés.
+
+## Continuité — chapitre VI Croc Chef
+
+Ne parvient pas à transformer Tito ; sa sœur Carabosse y parvient.
