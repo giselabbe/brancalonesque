@@ -7,6 +7,11 @@ classe: moine
 taille_cm: 80
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: gris sombre
   yeux: jaune-vert
   signes_distinctifs:
@@ -23,7 +28,12 @@ graphisme:
 relations:
 - id: PNJ_BOMBANCE
   nature: même ordre
+  evolution: []
 statut_fiche: a_valider
+genre: masculin
+derniere_apparition: CH_06
+statut_vital: vivant
+variantes: []
 ---
 
 # Marée de Nuit
