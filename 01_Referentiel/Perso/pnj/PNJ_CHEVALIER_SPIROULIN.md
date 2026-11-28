@@ -47,3 +47,9 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 - [Référentiel narratif — liste maîtresse choisie par l'autrice](../../Narration/RECIT_02_Personnages.md).
 - Fiche initiale créée pour propager la sélection de PNJ publiée le 26 novembre 2026 (commit `ddb51f3`).
 - Informations reprises du référentiel sans ajout de faits ; descriptions et choix graphiques à compléter et valider.
+
+## Description de la référence originale du MJ (28 novembre 2026)
+
+Cheveux bruns mi-longs, yeux bleus, moustache recourbée et barbiche, casque métallique, cotte de mailles, armure de plates, tunique bleue à fleurs de lys, gants de cuir brun ; expression perplexe et théâtrale.
+
+Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
