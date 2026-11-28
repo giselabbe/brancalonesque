@@ -78,3 +78,7 @@ Conserver la silhouette ronde et les accessoires de la référence. Aucune nouve
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - [Chapitre V, partie 1](../../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) et [partie 2](../../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) ; [chronologie](../../Narration/RECIT_01_Chronologie.md) ; [registre des illustrations](../../Graphisme/GRAPH_05_Prompts_CH05_Pandosia.md).
 - Fiche actualisée au 25 novembre 2026, à valider ; les événements ultérieurs au chapitre V restent provisoires. Les PDF du MJ n'ont pas été relus pour cette mise à jour. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.
+
+## Continuité — chapitre VI Croc Chef (trame relue)
+
+Chef de 50 Nuances de Brie ; gagne les trois épreuves (secondo ex æquo avec Ortie et le Rock). Reconnaît Monaciello ; récupère la Marmite encrassée. Bombance meurt ; quête non achevée.
