@@ -14,9 +14,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_02
 graphisme:
-  statut: a_documenter
+  statut: reference_mj_disponible
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -40,7 +40,7 @@ Garde de la cathédrale, grand, maigre, imbu de lui-même ; confie l'enquête.
 
 ## Direction graphique
 
-Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Aucune référence visuelle individuelle n'est validée dans cette fiche. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
+Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Référence originale du MJ disponible ; portrait harmonisé à valider. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
 
 ## Sources et validation
 
@@ -52,4 +52,6 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 
 Cheveux bruns mi-longs, yeux bleus, moustache recourbée et barbiche, casque métallique, cotte de mailles, armure de plates, tunique bleue à fleurs de lys, gants de cuir brun ; expression perplexe et théâtrale.
 
-Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
+Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
+
+![Référence originale du MJ](../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg)
