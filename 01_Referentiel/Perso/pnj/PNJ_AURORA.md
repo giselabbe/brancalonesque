@@ -7,6 +7,11 @@ classe: magicienne
 taille_cm: 168
 origine: Palla in Corso
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: bleu
   signes_distinctifs: []
@@ -21,6 +26,10 @@ graphisme:
     croquis: null
 relations: []
 statut_fiche: a_completer
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Aurora

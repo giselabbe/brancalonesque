@@ -7,6 +7,11 @@ classe: null
 taille_cm: 165
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -29,7 +34,12 @@ graphisme:
 relations:
 - id: PJ_TITO
   nature: transformation temporaire en nain lors du concours (souvenir à documenter)
+  evolution: []
 statut_fiche: a_valider
+genre: null
+derniere_apparition: CH_06
+statut_vital: inconnu
+variantes: []
 ---
 
 # Carabosse

@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -24,7 +29,12 @@ graphisme:
 relations:
 - id: PNJ_MELIANE
   nature: mère
+  evolution: []
 statut_fiche: a_completer
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Fils maudit de Crochet et Méliane

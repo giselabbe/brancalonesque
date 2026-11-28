@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -23,17 +28,27 @@ graphisme:
 relations:
 - id: PNJ_MUSTRUM
   nature: ancien amour de jeunesse
+  evolution: []
 - id: PJ_PSODIA
   nature: condottière
+  evolution: []
 - id: PJ_TITO
   nature: condottière
+  evolution: []
 - id: PJ_PERSONNE
   nature: condottière
+  evolution: []
 - id: PJ_MAREE_DE_NUIT
   nature: condottière
+  evolution: []
 - id: PJ_SISPEO
   nature: condottière
+  evolution: []
 statut_fiche: a_valider
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Dame Mystique

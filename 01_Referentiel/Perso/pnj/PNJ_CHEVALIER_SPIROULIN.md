@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: Scanzona
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: bleus
   signes_distinctifs: []
@@ -21,6 +26,10 @@ graphisme:
     croquis: null
 relations: []
 statut_fiche: a_completer
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Chevalier Spiroulin

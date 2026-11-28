@@ -7,6 +7,11 @@ classe: null
 taille_cm: 50
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: blanc
   yeux: marrons
   signes_distinctifs: 
@@ -22,6 +27,10 @@ graphisme:
     croquis: null
 relations: []
 statut_fiche: a_completer
+genre: null
+derniere_apparition: CH_01
+statut_vital: mort
+variantes: []
 ---
 
 # Agneau Unique
