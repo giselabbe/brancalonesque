@@ -66,3 +66,7 @@ Aucune variante renseignée. Taille exacte à confirmer.
 - Prompt récupéré sur GitHub : `01_Referentiel/Graphisme/prompts/pnj/PNJ_TRUFFINO_PROMPT.txt` (emplacement au 25/11/2026).
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - Fiche de travail à valider ; les événements ultérieurs au chapitre IV restent provisoires. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.
+
+## Continuité — chapitre VI Croc Chef (trame relue)
+
+Subtilise la sucrière de Gargantua au secondo.
