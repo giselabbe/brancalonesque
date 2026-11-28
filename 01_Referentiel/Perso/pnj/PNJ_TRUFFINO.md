@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: blancs
   signes_distinctifs:
@@ -24,7 +29,12 @@ graphisme:
 relations:
 - id: PJ_PERSONNE
   nature: familier de Personne
+  evolution: []
 statut_fiche: a_valider
+genre: null
+derniere_apparition: CH_06
+statut_vital: inconnu
+variantes: []
 ---
 
 # Truffino

@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: Palla in Corso
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -26,9 +31,15 @@ graphisme:
 relations:
 - id: PNJ_DAME_MYSTIQUE
   nature: condottière de la compagnie
+  evolution: []
 - id: PNJ_MUSTRUM
   nature: consulté au sujet de son ivresse magique
+  evolution: []
 statut_fiche: a_valider
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Tourette
