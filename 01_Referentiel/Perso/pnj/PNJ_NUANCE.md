@@ -81,3 +81,9 @@ Même identité morphologique que Nuance libérée, représentée sous forme de 
 - Croquis Esprit des eaux aux cheveux ondoyants.png : choix confirmé par l'autrice.
 
 Fiche de travail à valider. Le type alliee et l'identifiant PNJ_MAMAN sont proposés. Le statut croquis_valide indique le choix de la référence par l'autrice, non une inspection visuelle ni la validation d'un portrait définitif.
+
+## Description de la référence originale du MJ (28 novembre 2026)
+
+Chevelure longue vert émeraude, buste féminin vêtu d'un corset végétal vert et brun, longue queue serpentine à écailles dorées et motifs bruns, grandes ailes vertes nervurées d'or, ornements floraux. La référence MJ comporte plusieurs variantes, avec ou sans ailes ; leur usage narratif reste à confirmer.
+
+Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
