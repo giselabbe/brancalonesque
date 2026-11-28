@@ -16,9 +16,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: null
 graphisme:
-  statut: croquis_valide
+  statut: reference_mj_disponible
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_NUANCE_MJ_REF.jpg
     planche: null
     croquis: ../../../04_Illustrations/croquis/Esprit des eaux aux cheveux ondoyants.png
 relations:
@@ -47,7 +47,7 @@ La libération de Nuance est distincte du réveil de la péniche elle-même (V.2
 
 ![Nuance — croquis de référence](../../../04_Illustrations/croquis/Esprit%20des%20eaux%20aux%20cheveux%20ondoyants.png)
 
-Choix du croquis confirmé par l'autrice. Portrait définitif et planche des variantes à produire.
+Choix du croquis confirmé par l'autrice. Référence originale du MJ disponible ; portrait définitif harmonisé et planche des variantes à produire.
 
 ## Description graphique
 
@@ -57,7 +57,7 @@ Créature aquatique de type anguana, femme-serpent évoquant une sirène. L'autr
 
 ### Nuance libérée
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le croquis choisi de Nuance vêtue : visage, silhouette, morphologie, coiffure, costume et accessoires. Créature marine vivante, femme-serpent évoquant une sirène, gestuelle fluide et organique, inspiration algues et monde marin. Palette individuelle proposée : vert algue, olive, nacre et gris marin ; éviter la dominante bleue propre à Ondine. Portrait en pied ou silhouette entière selon sa morphologie, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas assimiler son apparence à celle d'Ondine ni ajouter d'attributs féeriques non confirmés. Prompt à compléter après examen visuel du croquis.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le croquis choisi de Nuance vêtue : visage, silhouette, morphologie, coiffure, costume et accessoires. Créature marine vivante, femme-serpent évoquant une sirène, gestuelle fluide et organique, inspiration algues et monde marin. Palette individuelle proposée : vert algue, olive, nacre et gris marin ; éviter la dominante bleue propre à Ondine. Portrait en pied ou silhouette entière selon sa morphologie, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas assimiler son apparence à celle d'Ondine ni ajouter d'attributs féeriques au-delà des variantes ailées attestées par la référence MJ. Prompt à compléter après examen visuel du croquis.
 
 ### Nuance lignifiée
 
@@ -86,4 +86,6 @@ Fiche de travail à valider. Le type alliee et l'identifiant PNJ_MAMAN sont prop
 
 Chevelure longue vert émeraude, buste féminin vêtu d'un corset végétal vert et brun, longue queue serpentine à écailles dorées et motifs bruns, grandes ailes vertes nervurées d'or, ornements floraux. La référence MJ comporte plusieurs variantes, avec ou sans ailes ; leur usage narratif reste à confirmer.
 
-Identification confirmée par l’autrice. Illustration originale reçue ; fichier image restant à déposer dans les références du dépôt.
+Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
+
+![Référence originale du MJ](../../../04_Illustrations/references/PNJ_NUANCE_MJ_REF.jpg)
