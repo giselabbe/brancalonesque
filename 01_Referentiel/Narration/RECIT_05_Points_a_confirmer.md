@@ -155,7 +155,7 @@ Sources : [partie 1](../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_
 
 ## Points ouverts VII–VIII (27/11/2026)
 - Vérifier généalogie et graphies sur Chronologie.pdf ; nombre et identité des fragments ; circonstances du lien Nuance/péniche.
-- Confirmer Carabosse comme marraine de Sispéo (ancienne mention Belle-Mère), allégeances de Carabosse et Tourette, noms et objectifs précis des factions.
+- Confirmer Carabosse comme marraine de Sispéo (ancienne mention Belle-Mère), allégeance de Carabosse, noms et objectifs précis des factions. Opposition de Tourette à l'Enfant confirmée par le carnet de jeu le 28/11 ; son adhésion aux autres objectifs de Méliane reste non établie.
 - Sort des enfants, modalités de récupération/destruction possible des fragments, arguments individuels, étendue de la malédiction du fils, déroulement du château et répartition des révélations.
 - Décision de soutenir Uncino et remplacement du Père Ternel confirmés par la joueuse ; ne pas remettre ces faits en question sans nouvelle source.
 
@@ -187,3 +187,5 @@ Les versions Git permettent de conserver l'historique ; ne pas laisser une ancie
 - [ ] Q620 : machine de Quenotte, Jonas et fragment de Féerie, rôle de Carabosse.
 - [ ] Q621 : dessins originaux du MJ, retrouvailles Perdita, modalités du voyage et présence à bord.
 - Notes détaillées du MJ attendues ; distinguer scénario préparé et événements joués. Q510 : retour Scanzona et retrouvailles documentés dans l'épilogue ; détails VII encore ouverts.
+
+- Q518 / Q618 — Confirmation du carnet de jeu (28/11/2026) : Tourette est opposée à l'Enfant. Ce point est résolu ; le moment où les héros l'apprennent et la portée de son rapprochement avec les elfes restent à préciser.

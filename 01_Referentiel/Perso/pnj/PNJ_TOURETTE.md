@@ -35,6 +35,12 @@ relations:
 - id: PNJ_MUSTRUM
   nature: consulté au sujet de son ivresse magique
   evolution: []
+- id: PNJ_ENFANT
+  nature: opposition confirmée
+  evolution:
+  - chapitre: null
+    nature: opposition
+    description: Opposition confirmée par le carnet de jeu ; début de cette opposition non daté.
 statut_fiche: a_valider
 genre: null
 derniere_apparition: null
@@ -100,3 +106,7 @@ Conserver l'identité visuelle entre les états ; les costumes antérieurs à la
 - Croquis de Tourette guérie identifié par l'autrice le 25/11/2026.
 
 Croquis de l'état guéri validé ; fiche narrative et prompt à relire, portrait définitif et variantes à valider. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille exacte et la palette individuelle restent inconnues.
+
+## Continuité — chapitre VI bis (confidentiel)
+
+Le carnet de jeu de la joueuse confirme que Tourette est opposée à l'Enfant, reine des fées. Elle a révélé aux elfes comment rompre leur malédiction et revenir en Édalie. Ne pas en déduire une alliance complète avec Méliane ni une date de début de l'opposition. Moment exact de révélation aux Canailles à préciser (Q618).

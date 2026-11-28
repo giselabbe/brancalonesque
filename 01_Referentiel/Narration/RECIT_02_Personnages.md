@@ -103,6 +103,6 @@ Monaciello (esprit de la Marmite), Philippe Etchebestial (énorme Morgon), Cyril
 - Marée de Nuit : nettoie la marmite avec l'Atella Spartam, nourrit les réfugiés du camp. Psodia et Tito restent cachés avec lui pendant la négociation elfique.
 - Grand Alf Guiscard retrouvé à l'académie ; Destin supervise l'arbalète. Dame Mystique et Quenotte présentes à la péniche ; Quenotte consultée ensuite à Pandosia.
 - Carabosse et Ondine capturées puis libérées par polissage, avec Sindarella et des fées mineures ; Carabosse suit les enfants sur son balai magique.
-- Tourette révèle aux elfes le moyen de revenir et rompre leur malédiction ; opposée à l'Enfant. Méliane veut reprendre le trône ; majorité elfique peu enthousiaste.
+- Tourette révèle aux elfes le moyen de revenir et rompre leur malédiction ; opposée à l'Enfant (confirmation par le carnet de jeu). Méliane veut reprendre le trône ; majorité elfique peu enthousiaste.
 - Panini emmène les enfants spéciaux ; identifié rétrospectivement comme le second enfant volant avec Jonas. Perdita retrouvée près de Scanzona ; hypothèse qu'elle est l'Enfant fausse (spoiler). Cosma et Spiroulin retrouvés au sanctuaire.
 - Candidats PNJ à arbitrer, sans nouvel identifiant stable : Billy the Kiki (mage cultivateur de Psilos, perpétuellement défoncé), elfe botaniste de la Serre du Délice Interdit, professeur non identifié, Sindarella (marraine), Jonas (enfant susceptible de porter un fragment de Féerie), farfadets et marionnettes géantes. Monaciello accompagne la marmite et indique son encrassement.

@@ -137,4 +137,4 @@ Pour les illustrations, respecter l'état des personnages, les objets acquis et 
 - Marmite : Atella Spartam obtenue puis utilisée par Marée de Nuit ; soupe aux choux distribuée au camp.
 - Machine de Quenotte : aide à localiser l'Enfant ; piste d'un fragment de Féerie chez Jonas à Sibara. Fonctionnement non établi. Panini emmène les enfants spéciaux ; Perdita prise à tort pour l'Enfant (spoiler).
 - Port-Trop-Loin : Scanzona puis île via dessins de Perdita ; ne pas généraliser cette capacité à toute image.
-- Voir dossier confidentiel Guerre des Fées pour Tourette, chaussette et motivations de Méliane.
+- Tourette est opposée à l'Enfant : confirmation par le carnet de jeu de la joueuse (28/11). Elle révèle aux elfes le moyen de lever leur malédiction ; adhésion à tous les objectifs de Méliane non établie. Voir dossier confidentiel Guerre des Fées pour la chaussette et le moment des révélations.
