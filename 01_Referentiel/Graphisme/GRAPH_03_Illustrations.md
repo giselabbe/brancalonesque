@@ -60,3 +60,5 @@ Fiche : ID / document source / description / prompt / usage / statut.
 | Scanzona (identification à confirmer) | [Image](../../04_Illustrations/references/REF_SCANDOZA.jpg) |
 
 Les sept portraits sont rattachés aux fiches individuelles ; les descriptions et prompts de personnages restent dans ces fiches. Les originaux ne sont pas des portraits harmonisés validés pour impression. Ne pas dévoiler Uncino final avant la révélation.
+
+Registre VI : [Croc Chef](GRAPH_05_Prompts_CH06_Croc_Chef.md).
