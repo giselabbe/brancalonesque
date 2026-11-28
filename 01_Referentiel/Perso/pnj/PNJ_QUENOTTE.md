@@ -7,6 +7,11 @@ classe: null
 taille_cm: null
 origine: null
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: brun gris, museau clair
   yeux: ambre sur le portrait validé
   signes_distinctifs:
@@ -27,9 +32,15 @@ graphisme:
 relations:
 - id: PJ_PSODIA
   nature: porteuse de sa baguette et participante à sa libération
+  evolution: []
 - id: PNJ_ONDINE
   nature: la désigne comme piste concernant l'Enfant
+  evolution: []
 statut_fiche: a_valider
+genre: null
+derniere_apparition: null
+statut_vital: inconnu
+variantes: []
 ---
 
 # Quenotte
