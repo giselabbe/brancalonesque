@@ -151,9 +151,9 @@ La quête de Marée de Nuit n'est donc pas encore terminée.
 
 [Q611 : circonstances de la mort de Bombance, rôle et devenir de l'ogresse, éventuelles retrouvailles avec Tito, fin de la métamorphose, sort de la fée de la sucrière, du Monaciello et destination finale de la marmite.]
 
-[Q612 : retrouver le procédé de nettoyage de la marmite et les circonstances de sa remise en état. Ne pas supposer une corruption magique distincte de l'encrassement par la graisse.]
+[Q612 : suite documentée au chapitre VI bis et dans l'épilogue : Atella Spartam récupérée au Pays des Elfes, marmite nettoyée par Marée de Nuit ; détails du procédé à préciser.]
 
-*Fin du chapitre 06.*
+*Fin du chapitre 06. Suite : [Chapitre VI bis — Au Pays des Elfes](CH6bis_chapitre06bis_Pays_des_Elfes_trame.md).*
 
 ---
 
@@ -167,7 +167,7 @@ La quête de Marée de Nuit n'est donc pas encore terminée.
 - Q609 : tragédie familiale de Tito, survivants et conséquences.
 - Q610 : motivations des organisateurs.
 - Q611 : combat final, mort de Bombance et devenir des personnages et de la marmite.
-- Q612 : nettoyage de la marmite et restauration de ses propriétés de relique.
+- Q612 : récupération de l'Atella Spartam et nettoyage documentés dans la suite ; modalités précises à confirmer.
 
 ## Illustrations envisagées (propositions, non événements supplémentaires)
 
