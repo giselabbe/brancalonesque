@@ -7,6 +7,11 @@ classe: druide
 taille_cm: 80
 origine: Bois de Bologne
 physique:
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -24,9 +29,15 @@ graphisme:
 relations:
 - id: PNJ_SULTAN
   nature: compagnon
+  evolution: []
 - id: PNJ_CARABOSSE
   nature: marraine féérique
+  evolution: []
 statut_fiche: a_valider
+genre: masculin
+derniere_apparition: CH_06
+statut_vital: vivant
+variantes: []
 ---
 
 # Sispéo
