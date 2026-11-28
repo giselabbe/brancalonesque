@@ -1,6 +1,6 @@
 # Branca — Index général du recueil
 
-Version 2.3 — 26 novembre 2026 — convention commune de priorité documentaire.
+Version 2.4 — 28 novembre 2026 — convention commune de priorité documentaire.
 
 Cet index est le point d’entrée du projet éditorial BRANCA, recueil illustré de la deuxième campagne de Brancalonia.
 
@@ -122,6 +122,7 @@ Liste dérivée de `RECIT_02_Personnages.md`, seule liste maîtresse des PNJ ret
 - [PNJ_PANINI — Panini](Perso/pnj/PNJ_PANINI.md)
 - [PNJ_UZINO — Uzino](Perso/pnj/PNJ_UZINO.md)
 - [PNJ_UNCINO — Uncino](Perso/pnj/PNJ_UNCINO.md)
+- [PNJ_FILS_MAUDIT_DE_CROCHET — Fils maudit de Crochet et Méliane](Perso/pnj/PNJ_FILS_MAUDIT_DE_CROCHET.md)
 
 Les groupes (musiciens, brigands, entrepreneurs, duo d'artisans et résistants de la forêt) disposent de fiches collectives provisoires. La liste n'impose pas de portrait individuel à chacun de leurs membres. Les figures de la campagne précédente Gisela et Léonard de la Sylve restent dans leur annexe historique, sans classification artificielle comme PNJ de cette campagne.
 
@@ -173,6 +174,21 @@ Répertoire : [04_Illustrations/references/](../04_Illustrations/references/).
 Planches complémentaires : [Psodia](../04_Illustrations/references/REF_PSODIA.png), [Tito](../04_Illustrations/references/REF_TITO.png), [Marée de Nuit](../04_Illustrations/references/REF_MAREE_DE_NUIT.png), [Personne et Truffino](../04_Illustrations/references/REF_PERSONNE_TRUFFINO.png), [Sispéo et Sultan](../04_Illustrations/references/REF_SISPEO_SULTAN.png).
 
 Autres références : [échelle de la clique](../04_Illustrations/references/REF_03_Clique_Echelle.png), [Ondine](../04_Illustrations/references/PNJ_ONDINE.jpg), [reine des elfes](../04_Illustrations/references/PNJ_REINE_DES_ELFES.jpg), [croquis](../04_Illustrations/croquis/).
+
+### Références originales du MJ — lot du 28 novembre 2026
+
+| Sujet | Référence originale MJ |
+|---|---|
+| Nuance | [Image](../04_Illustrations/references/PNJ_NUANCE_MJ_REF.jpg) |
+| Panini | [Image](../04_Illustrations/references/PNJ_PANINI_REF.jpg) |
+| Uncino (spoiler final) | [Image](../04_Illustrations/references/PNJ_UNCINO_FINAL_REF.jpg) |
+| Padre Cosma | [Image](../04_Illustrations/references/PNJ_PADRE_COSMA_REF.jpg) |
+| Maïale | [Image](../04_Illustrations/references/PNJ_MAIALE_REF.jpg) |
+| Chevalier Spiroulin | [Image](../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
+| Fils maudit de Crochet et Méliane | [Image](../04_Illustrations/references/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
+| Rosso et Isabella (sans fiche) | [Image](../04_Illustrations/references/REF_ROSSO_ISABELLA.jpg) |
+| Fée non identifiée | [Image](../04_Illustrations/references/REF_FEE_NON_IDENTIFIEE.jpg) |
+| Scanzona (identification à confirmer) | [Image](../04_Illustrations/references/REF_SCANDOZA.jpg) |
 
 La présence des fichiers sur GitHub ne garantit pas leur transmission directe au générateur d’images. Conserver les originaux haute définition et les références nécessaires dans les Sources.
 
