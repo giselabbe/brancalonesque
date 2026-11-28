@@ -8,6 +8,13 @@ taille_cm: 100
 origine: Sibara
 
 physique:
+  taille_fin_cm: null
+  taille_precision: null
+  tenue_reference: null
+  age_apparent: null
+  morphologie: null
+  cheveux: null
+  peau: null
   pelage: brun-gris
   yeux: marrons
   signes_distinctifs:
@@ -23,8 +30,27 @@ graphisme:
 relations:
   - id: PJ_TITO
     nature: amitie
+    evolution: []
   - id: PJ_PERSONNE
-    nature: méfiance
+    nature: amitie
+    evolution:
+      - chapitre: CH_01
+        nature: mefiance
+      - chapitre: null
+        nature: amitie
+        description: Psodia finit par apprécier Personne.
+genre: feminin
+premiere_apparition: CH_01
+derniere_apparition: CH_06
+statut_vital: vivant
+statut_fiche: a_valider
+variantes: 
+  - nom: forme humaine
+    chapitre: CH_01
+    temporaire: true
+  - nom: forme de souris
+    chapitre: CH_05
+    temporaire: true
 ---
 
 # Psodia
