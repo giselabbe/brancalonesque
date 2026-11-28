@@ -16,9 +16,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: null
 graphisme:
-  statut: a_documenter
+  statut: reference_mj_disponible
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg
     planche: null
     croquis: null
 relations:
@@ -39,4 +39,6 @@ Jeune homme aux cheveux bruns sombres, humides et bouclés, visage humain partie
 
 ## Sources et validation
 
-Illustration originale du MJ et identification par l’autrice le 28 novembre 2026. Image restant à déposer dans les références du dépôt. Ne pas inventer le nom ni les détails de la malédiction.
+Illustration originale du MJ et identification par l’autrice le 28 novembre 2026. Image déposée dans les références du dépôt. Ne pas inventer le nom ni les détails de la malédiction.
+
+![Référence originale du MJ](../../../04_Illustrations/references/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg)
