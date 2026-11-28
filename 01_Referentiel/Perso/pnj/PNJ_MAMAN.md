@@ -47,3 +47,7 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 - [Référentiel narratif — liste maîtresse choisie par l'autrice](../../Narration/RECIT_02_Personnages.md).
 - Fiche initiale créée pour propager la sélection de PNJ publiée le 26 novembre 2026 (commit `ddb51f3`).
 - Informations reprises du référentiel sans ajout de faits ; descriptions et choix graphiques à compléter et valider.
+
+## Continuité — chapitre VI Croc Chef
+
+Aménagée en 50 Nuances de Brie, encore en cale sèche ; chronologie relative au réveil Q601. Personne seul communique avec elle.
