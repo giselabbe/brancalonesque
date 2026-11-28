@@ -43,3 +43,20 @@ Fiche : nom canonique / architecture / environnement / palette / références / 
 Grimoires, blasons, affiches, cartes, recettes et objets.
 Référencer les documents originaux du projet ; ne pas les remplacer.
 Fiche : ID / document source / description / prompt / usage / statut.
+
+## Références originales du MJ — 28 novembre 2026
+
+| Sujet | Référence originale MJ |
+|---|---|
+| Nuance | [Image](../../04_Illustrations/references/PNJ_NUANCE_MJ_REF.jpg) |
+| Panini | [Image](../../04_Illustrations/references/PNJ_PANINI_REF.jpg) |
+| Uncino (spoiler final) | [Image](../../04_Illustrations/references/PNJ_UNCINO_FINAL_REF.jpg) |
+| Padre Cosma | [Image](../../04_Illustrations/references/PNJ_PADRE_COSMA_REF.jpg) |
+| Maïale | [Image](../../04_Illustrations/references/PNJ_MAIALE_REF.jpg) |
+| Chevalier Spiroulin | [Image](../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
+| Fils maudit de Crochet et Méliane | [Image](../../04_Illustrations/references/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
+| Rosso et Isabella (sans fiche) | [Image](../../04_Illustrations/references/REF_ROSSO_ISABELLA.jpg) |
+| Fée non identifiée | [Image](../../04_Illustrations/references/REF_FEE_NON_IDENTIFIEE.jpg) |
+| Scanzona (identification à confirmer) | [Image](../../04_Illustrations/references/REF_SCANDOZA.jpg) |
+
+Les sept portraits sont rattachés aux fiches individuelles ; les descriptions et prompts de personnages restent dans ces fiches. Les originaux ne sont pas des portraits harmonisés validés pour impression. Ne pas dévoiler Uncino final avant la révélation.
