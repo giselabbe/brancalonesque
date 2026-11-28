@@ -2,12 +2,13 @@
 id: PNJ_CRACOUCASS
 nom: "Cracoucass"
 type: animal
-espece: null
+espece: animal
 classe: null
-taille_cm: null
+taille_cm: 280
 origine: null
 physique:
   pelage: null
+  plumes: fauve 
   yeux: null
   signes_distinctifs: []
   taille_precision: null
