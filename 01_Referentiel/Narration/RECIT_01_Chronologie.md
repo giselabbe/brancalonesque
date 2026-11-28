@@ -118,8 +118,6 @@ Sources : les deux trames du chapitre V. L'ordre suit ces trames ; les scènes d
 | ID | Jalon rapporté | Réserve |
 |---|---|---|
 | S.06 | Petit Poucet ; révélations sur la famille de Tito | Ne pas anticiper dans les chapitres précédents |
-| S.07 | Croc Chef ; restaurant sur la péniche ; Tito temporairement nain ; victoire | Jury, nom du restaurant et détails à retrouver |
-| S.08 | Marmite ; confrontation à l'élémentaire de graisse ; mort de Bombance | Ordre relatif et conséquences à confirmer ; une herbe poussant chez les elfes sert à nettoyer la Marmite (Q502), moment de récupération non précisé |
 | S.09 | Sispéo dirige les grandes marionnettes elfiques lorsqu'elles apparaissent | Aucune marionnette géante conservée ; réanimation de Nuance désormais documentée en V.26 |
 | S.10a | Retour à Scanzona à bord du Port-Trop-Loin pour rechercher Perdita | Un dessin de l'île des enfants perdus laissé dans sa chambre permet ensuite d'atteindre l'île (Q510, Q517). Position exacte par rapport aux autres arcs à préciser. |
 | S.10 | Voyage en Port-Trop-Loin vers l'île des enfants perdus grâce au dessin de Perdita ; Perdita retrouvée ; révélations | Dilemme et décision confirmés ; scènes à documenter |
@@ -131,3 +129,16 @@ Sources : les deux trames du chapitre V. L'ordre suit ces trames ; les scènes d
 
 ## Règles de continuité
 Les accessoires n'apparaissent qu'après acquisition. Les héros ignorent d'abord l'histoire de la première clique et la véritable nature des phénomènes elfiques. Voir [points ouverts](RECIT_05_Points_a_confirmer.md).
+
+## Chapitre VI — Croc Chef (trame relue)
+
+| Étape | Événement | Continuité |
+|---|---|---|
+| VI.01 | Péniche en cale sèche aménagée en 50 Nuances de Brie ; qualification | Date des sélections et usage du réchaud : Q601–602 |
+| VI.02 | Carabosse transforme Tito en nain | Odeur et durée à confirmer Q603 |
+| VI.03 | Concours chez Gargantua ; Monaciello reconnu | Cinq finalistes ; trois épreuves |
+| VI.04 | Primo gagné ; interruption de la trame magique | Moment et cause non établis Q606 |
+| VI.05 | Truffino vole la sucrière ; Psodia incrimine L’Osteria | Secondo ex æquo avec Ortie et le Rock |
+| VI.06 | Dessert gagné ; victoire générale | Recettes Q608 |
+| VI.07 | Pollicino révèle le passé de Tito ; invoque un élémentaire de viande | Pollicino, élémentaire et Bombance meurent |
+| VI.08 | Marmite récupérée, encrassée de graisse | Nettoyage à documenter Q612 ; piste de l’herbe elfique Q502 à recouper |
