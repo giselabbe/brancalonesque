@@ -1,0 +1,42 @@
+---
+id: PNJ_FILS_MAUDIT_DE_CROCHET
+nom: Fils maudit de Crochet et Méliane
+type: personnage
+espece: null
+classe: null
+taille_cm: null
+origine: null
+physique:
+  pelage: null
+  yeux: null
+  signes_distinctifs:
+  - écailles reptiliennes
+  - longue queue de crocodile
+  taille_precision: null
+  taille_fin_cm: null
+premiere_apparition: null
+graphisme:
+  statut: a_documenter
+  references:
+    portrait: null
+    planche: null
+    croquis: null
+relations:
+- id: PNJ_MELIANE
+  nature: mère
+statut_fiche: a_completer
+---
+
+# Fils maudit de Crochet et Méliane
+
+## Identité et rôle
+
+Fils de Crochet et Méliane, frappé d'une malédiction. Nom propre, circonstances et rôle détaillé à confirmer.
+
+## Description graphique
+
+Jeune homme aux cheveux bruns sombres, humides et bouclés, visage humain partiellement écailleux, dos et bras couverts d'écailles brun olive, crêtes dorsales, doigts griffus, longue queue de crocodile, vêtements sombres déchirés. La référence le montre assis sur un quai humide, le regard inquiet.
+
+## Sources et validation
+
+Illustration originale du MJ et identification par l’autrice le 28 novembre 2026. Image restant à déposer dans les références du dépôt. Ne pas inventer le nom ni les détails de la malédiction.
