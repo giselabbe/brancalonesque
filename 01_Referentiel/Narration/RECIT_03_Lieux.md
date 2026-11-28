@@ -94,3 +94,7 @@ Les descriptions narratives font foi pour le contexte des scènes ; les palettes
 - [Personnages](RECIT_02_Personnages.md)
 - [Lore](RECIT_04_Lore.md)
 - [Points à confirmer](RECIT_05_Points_a_confirmer.md)
+
+## Chapitre VI — Croc Chef
+- **50 Nuances de Brie** : restaurant fromager aménagé sur la péniche encore en cale sèche ; cuisine préexistante, mobilier commandé aux artisans. Chronologie Q601.
+- **Chez Gargantua** : lieu du concours principal à Sibara ; ne pas supposer de déplacement depuis un site extérieur.
