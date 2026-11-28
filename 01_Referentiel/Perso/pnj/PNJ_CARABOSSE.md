@@ -80,3 +80,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - Portrait approuvé par l'autrice le 25/11/2026.
 
 Identité graphique validée ; portrait déposé dans Git. Illustration du balai-moto à effectuer. Fiche narrative provisoire, faute de trame détaillée du concours. Identifiant PNJ_CARABOSSE et statut portrait_valide proposés.
+
+## Continuité — chapitre VI Croc Chef (trame relue)
+
+Sœur d’Ondine, vieille fée rock’n’roll se déplaçant à moto ; transforme Tito en nain passe-partout. Respecter le croquis de référence ; modalités et durée Q603.
