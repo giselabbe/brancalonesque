@@ -189,3 +189,15 @@ Les versions Git permettent de conserver l'historique ; ne pas laisser une ancie
 - Notes détaillées du MJ attendues ; distinguer scénario préparé et événements joués. Q510 : retour Scanzona et retrouvailles documentés dans l'épilogue ; détails VII encore ouverts.
 
 - Q518 / Q618 — Confirmation du carnet de jeu (28/11/2026) : Tourette est opposée à l'Enfant. Ce point est résolu ; le moment où les héros l'apprennent et la portée de son rapprochement avec les elfes restent à préciser.
+
+## VII–VIII — questions du 29 novembre 2026
+- [ ] Q701 — Identité et dons des enfants ; Matilda est-elle la ratonne invisible ? Graphie Foletto/Folletto.
+- [ ] Q702 — Sort de Nemo et du Livre des Secrets ; récupération éventuelle de son fragment ; objets de chaque enfant et devenir des deux babioles volées.
+- [ ] Q703 — Généalogie, chronologie et lien entre exil de Méliane et des elfes : contrôler Chronologie.pdf ; devenir de Méliane et du Crocodile.
+- [ ] Q704 — Ordre précis du premier vol, départ de Nuance, modalités de vieillissement et de la confrontation avec les enfants.
+- [ ] Q705 — Noms et descriptions des marins ; liens féeriques des cinq PJ ; graphie Monaciello/Monachello.
+- [ ] Q706 — Sélection des nouveaux PNJ par l'autrice ; Trompette identifiée comme fée libérée à Croc Chef.
+- [ ] Q801 — Vœux de Tito et Personne (priorité joueurs) ; devenir du couple Tito-Ondine.
+- [ ] Q802 — Exaucement des cinq vœux, durée supplémentaire de Psodia, retour de Sispéo, aide de Marée de Nuit, éventuels adieux.
+- [ ] Q803 — Sort de Ternus inconnu ; éviction simple = hypothèse de la clique. Devenir des fées et de Nuance.
+- [ ] Q804 — Graphie Ekarolfe, illustration du cygne géant et de la cité, caractéristiques exactes du cygne si utiles.
