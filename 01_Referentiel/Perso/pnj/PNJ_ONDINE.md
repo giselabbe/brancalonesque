@@ -7,10 +7,10 @@ classe: null
 taille_cm: null
 origine: null
 physique:
-  tenue_reference: null
+  tenue_reference: Drapés aquatiques bleus et ivoire, bijoux or ancien
   age_apparent: null
-  morphologie: null
-  cheveux: null
+  morphologie: Élancée, port majestueux
+  cheveux: Longs, ondulés, bleu outremer
   peau: null
   pelage: null
   yeux: null
@@ -22,7 +22,7 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_02
 graphisme:
-  statut: a_valider
+  statut: valide
   references:
     portrait: null
     planche: null
@@ -38,10 +38,14 @@ relations:
   nature: piste concernant la disparition de l'Enfant
   evolution: []
 statut_fiche: a_valider
-genre: null
+genre: feminin
 derniere_apparition: CH_06
 statut_vital: inconnu
-variantes: []
+variantes:
+- id: fee_des_eaux
+  statut: valide
+- id: sorciere_ch02
+  statut: valide
 ---
 
 # Ondine
@@ -68,11 +72,11 @@ Origine et passé personnel inconnus. Ondine connaît les enjeux de la guerre de
 
 ![Ondine — inspiration morphologique et chromatique](../../../04_Illustrations/references/PNJ_ONDINE.jpg)
 
-La planche existante sert de référence d'identité physique et de couleurs, non de modèle stylistique définitif. Nouveau portrait de présentation à produire.
+La planche existante sert de référence d'identité physique et de couleurs, non de modèle stylistique définitif. Deux portraits validés le 29/11/2026. Planche prévue : `04_Illustrations/references/PNJ_ONDINE_REF_PLANCHE.png` ; publication en attente.
 
 ## Description graphique
 
-Longue chevelure bleu profond, abondante et ondulante, visage délicat aux traits réguliers, oreilles pointues, grandes ailes translucides nervurées aux reflets bleus. Silhouette élancée, robe fluide bleue évoquant l'eau, ornements dorés et bijoux délicats sertis de pierres bleues. Expression distante, majestueuse, légèrement boudeuse. Taille exacte et couleur des yeux non confirmées.
+Longue chevelure bleu profond, abondante et ondulante, visage délicat aux traits réguliers, oreilles pointues, grandes ailes translucides nervurées aux reflets bleus. Silhouette élancée, robe fluide bleue évoquant l'eau, ornements dorés et bijoux délicats sertis de pierres bleues. Expression majestueuse, espiègle, légèrement hautaine et sûre d’elle, menton relevé. Motif floral : nénuphar blanc. Taille exacte et couleur des yeux non confirmées.
 
 ## Prompt graphique de référence
 
@@ -80,13 +84,18 @@ Longue chevelure bleu profond, abondante et ondulante, visage délicat aux trait
 
 Illustration originale inspirée de l'Art nouveau d'Alfons Mucha et de la grâce Renaissance de Botticelli, notamment la Vénus. Composition verticale de panneau décoratif, personnage en pied, lignes fines et sinueuses, aplats délicatement nuancés, texture de papier et rendu artisanal. Préserver les traits et l'identité chromatique de la référence PNJ_ONDINE.jpg. Longue chevelure bleu outremer dessinant des arabesques aquatiques, visage délicat à l'expression distante et légèrement boudeuse, oreilles pointues, grandes ailes translucides évoquant des vitraux Art nouveau, robe fluide et drapés inspirés de l'eau, bijoux stylisés en or ancien et pierres bleues. Palette outremer, turquoise, ivoire et or ancien. Motifs aquatiques et végétaux ornementaux, composition élégante, beauté mystérieuse et hiératique plutôt que pose séductrice. Sans texte. Éviter le photoréalisme numérique, les effets de paillettes et l'esthétique fantasy brillante de la planche initiale.
 
+### Variante sorcière — chapitre II
+
+Même physionomie et expression espiègle, fière et assurée, menton relevé. Visage d’apparence vieillie, moins lisse, marqué de salissures et de rides fines. Chevelure bleu outremer relevée en chignon désordonné, bandeau de tissu usé, oreilles pointues visibles, ailes entièrement dissimulées. Lin écru grossier, cape vert mousse rapiécée, cuir vieilli, jupe rustique, teintes terreuses. Bâton de bois flotté avec sphère aquatique, fioles, herbes, besace et coquillages comme accessoires graphiques non attestés dans le récit. Encre fine et aquarelle texturée, esthétique picaresque italienne. Conserver l’identité du portrait féerique.
+
 ### Référence pour les scènes narratives
 
 Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste conforme à la charte graphique commune. Conserver le visage, la silhouette, la chevelure bleue, les ailes, la robe et les ornements d'Ondine. Adapter le traitement graphique à celui des autres personnages et du décor, sans imposer le cadre décoratif ou la composition d'affiche Art nouveau aux scènes collectives.
 
 ## Variantes et continuité
 
-- Portrait éditorial : traitement spécifique Mucha–Botticelli, direction approuvée par l'autrice ; illustration à produire et valider.
+- Portrait éditorial : traitement spécifique Mucha–Botticelli, direction et portrait approuvés par l’autrice le 29/11/2026.
+- Variante sorcière du chapitre II : portrait validé le 29/11/2026 ; ailes invisibles, chignon et tenue rustique.
 - Scènes narratives : harmonisation avec la bible graphique commune tout en conservant l'identité physique d'Ondine.
 - Ne pas révéler ses motivations cachées ni supposer la réciprocité des sentiments de Tito.
 - Ne pas confondre direction stylistique individuelle et modification de la charte générale du recueil.
@@ -99,7 +108,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - Référence PNJ_ONDINE.jpg fournie et confirmée par l'autrice.
 - Direction artistique du portrait de présentation Mucha–Botticelli validée par l'autrice le 25/11/2026.
 
-Fiche narrative à relire. Portrait et traitement des scènes à valider après réalisation. Le type alliee, le champ inspiration et les identifiants PNJ_PERDITA et PNJ_QUENOTTE sont proposés.
+Fiche narrative à relire. Deux portraits validés ; traitement des scènes collectives à valider ultérieurement. Publication de la planche en attente. Le type alliee, le champ inspiration et les identifiants PNJ_PERDITA et PNJ_QUENOTTE sont proposés.
 
 ## Continuité — chapitre VI Croc Chef
 
