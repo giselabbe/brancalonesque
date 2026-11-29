@@ -20,8 +20,8 @@ Index des épisodes du recueil. Les numéros I à VIII sont retenus ; les titres
 | VI | Croc Chef | D — trame V2 relue ; questions ouvertes | [Chapitre VI](../../02_Manuscrits/Trames/CH6_chapitre06_Croc_Chef_trame.md) |
 | VI bis | Au Pays des Elfes | D — trame V1, notes MJ attendues | [Trame](../../02_Manuscrits/Trames/CH6bis_chapitre06bis_Pays_des_Elfes_trame.md) |
 | Épilogue | Adieu Sibara | D — trame V1, notes MJ attendues | [Trame](../../02_Manuscrits/Trames/CH6_epilogue_Adieu_Sibara_trame.md) |
-| VII | L'île des Enfants perdus (Le moindre mal) | S — décision confirmée, trame partielle | [Chapitre VII](../../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) |
-| VIII | Le château dans le ciel | S — dénouement connu, scènes à documenter | [Chapitre VIII](../../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) |
+| VII | L'île des Enfants perdus (Le moindre mal) | D — trame V2, relecture à faire | [Chapitre VII](../../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) |
+| VIII | Le château dans le ciel | D — trame V2, vœux à compléter | [Chapitre VIII](../../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) |
 
 ## Détail des chapitres existants
 
@@ -50,10 +50,10 @@ Seconde visite de l'Académie : avis de recherche, faux professeurs, Louis et Ro
 - Retour à Scanzona en Port-Trop-Loin pour rechercher Perdita ; dessin laissé dans sa chambre ; voyage vers l'île des enfants perdus grâce à ce dessin ; Perdita ; révélations finales (à documenter sans anticiper).
 
 ### VII — L'île des Enfants perdus (Le moindre mal)
-Dilemme de la clique et soutien conscient à Uncino.
+Arrivée, pirates, Enfants perdus, Livre des Secrets, généalogie féerique, récupération du sablier, dilemme du moindre mal, vieillissement des enfants et révélation de Panini.
 
 ### VIII — Le château dans le ciel
-Dénouement cosmologique connu ; déroulement à compléter. Voir [Guerre des Fées](RECIT_06_Guerre_des_Fees.md).
+Ekarolfe, cygne géant, avènement d’Uncino et derniers vœux. Fin de campagne le 1er novembre 2026. Voir [Guerre des Fées](RECIT_06_Guerre_des_Fees.md).
 
 ## Annexes envisagées (P)
 
