@@ -1,6 +1,6 @@
 # Branca — Index général du recueil
 
-Version 2.4 — 28 novembre 2026 — convention commune de priorité documentaire.
+Version 2.5 — 29 novembre 2026 — convention commune de priorité documentaire.
 
 Cet index est le point d’entrée du projet éditorial BRANCA, recueil illustré de la deuxième campagne de Brancalonia.
 
@@ -139,14 +139,14 @@ Les groupes (musiciens, brigands, entrepreneurs, duo d'artisans et résistants d
 | VI bis — Au Pays des Elfes | [Trame](../02_Manuscrits/Trames/CH6bis_chapitre06bis_Pays_des_Elfes_trame.md) | V1 ; notes MJ attendues |
 | Épilogue — Adieu Sibara | [Trame](../02_Manuscrits/Trames/CH6_epilogue_Adieu_Sibara_trame.md) | V1 ; clôture de Sibara et transition VII |
 
-| VII — L'île des Enfants perdus (Le moindre mal) | [Trame](../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) | Partielle |
-| VIII — Le château dans le ciel | [Trame](../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) | Dénouement connu ; scènes à documenter |
+| VII — L'île des Enfants perdus (Le moindre mal) | [Trame](../02_Manuscrits/Trames/CH7_chapitre07_Ile_des_enfants_perdus_trame.md) | V2 — récit oral complet, relecture à faire |
+| VIII — Le château dans le ciel | [Trame](../02_Manuscrits/Trames/CH8_chapitre08_Chateau_dans_le_ciel_trame.md) | V2 — dénouement documenté, vœux à compléter |
 
 [Dossier confidentiel Guerre des Fées](Narration/RECIT_06_Guerre_des_Fees.md).
 
 La campagne a été écrite conjointement par le MJ et sa compagne ; prévoir un crédit aux deux auteurs. Le recueil restitue la campagne vécue, très adaptée à la clique, plutôt qu'un module générique.
 
-Les arcs ultérieurs restent à consolider. Conserver les graphies des titres de travail en attendant leur harmonisation.
+La campagne s’achève le 1er novembre 2026 ; les trames VII et VIII sont documentées, avec questions ouvertes et relecture à faire. Conserver les graphies des titres de travail en attendant leur harmonisation.
 
 ## 5. GRAPH — Référentiels graphiques
 
