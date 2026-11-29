@@ -162,3 +162,13 @@ Les accessoires n'apparaissent qu'après acquisition. Les héros ignorent d'abor
 | E.05 | Port-Trop-Loin rejoint Scanzona entièrement déserte ; retrouvailles avec Sispéo et Truffino, Cosma et Spiroulin au sanctuaire |
 | E.06 | Hypothèse Perdita = l'Enfant (fausse ultérieurement) ; dessins dans sa chambre ; Perdita retrouvée dans la campagne |
 | E.07 | Dessin permettant le voyage ; arrivée dans une baie au milieu de pirates ; transition VII |
+
+## Complément VII–VIII — récit oral du 29 novembre 2026 (D, à relire)
+- VII.01 : traversée difficile, restaurant sacrifié ; attaque pirate, intervention des enfants volants, rencontre Uncino.
+- VII.02 : premier vol (baguette, coquillage, mouche de pêche), marins amnésiques ; Anguanas reconnaissent Nuance ; reconnaissances de Truffino.
+- VII.03 : village, dons des enfants, départ de Panini, fonctionnement du sablier, demande de Nemo ; Trompette réveille la clique, disparition de Forza.
+- VII.04 : second vol (Livre des Secrets et lettres), généalogie et malédiction du Crocodile, fragments de l'Enfant, ambition d'Uncino.
+- VII.05 : restitution baguette et lettres contre deux canons, diversion et récupération du sablier ; Forza captive chez les elfes ; débat du moindre mal, libération puis vieillissement de Forza.
+- VII.06 (1er novembre) : Nemo disparu avec le Livre ; attaque des enfants, vieillissement, révélation de Panini comme conscience de l'Enfant ; retour d'Uncino avec les trois fées/alliées.
+- VIII.01 : Ekarolfe, île centrale, rituel et combat du cygne géant.
+- VIII.02 : Uncino devient Père Ternel ; confirme avoir laissé agir la clique ; vœux de Psodia, Sispéo et Marée de Nuit connus, Tito et Personne à retrouver. Fin le 1er novembre 2026. Le sort de Ternus et celui de Nemo restent inconnus.
