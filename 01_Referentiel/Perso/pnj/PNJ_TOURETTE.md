@@ -7,24 +7,24 @@ classe: null
 taille_cm: 20
 origine: Palla in Corso
 physique:
-  tenue_reference: null
+  tenue_reference: Costume baroque à corsage lacé, volants, jupe à étages, bas rayés et chaussures à boucles
   age_apparent: null
   morphologie: null
-  cheveux: null
-  peau: null
+  cheveux: Bleu pétrole, boucles volumineuses
+  peau: Claire, taches de rousseur
   pelage: null
   yeux: null
   signes_distinctifs:
   - taille minuscule (20 cm)
   - capacité de voler à l’état vivant
-  - ailes de fée
+  - quatre ailes membraneuses bleutées, nervurées et recourbées
   - oreilles pointues
   - coiffure bouclée et relevée (état guéri)
   taille_precision: minuscule
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: croquis_valide
+  statut: valide
   references:
     portrait: null
     planche: null
@@ -43,10 +43,16 @@ relations:
     nature: opposition
     description: Opposition confirmée par le carnet de jeu ; début de cette opposition non daté.
 statut_fiche: a_valider
-genre: null
+genre: feminin
 derniere_apparition: null
 statut_vital: inconnu
-variantes: []
+variantes:
+- id: guerie
+  statut: valide
+- id: ivre
+  statut: valide
+- id: statuette
+  statut: valide
 ---
 
 # Tourette
@@ -73,7 +79,7 @@ Originaire de Palla in Corso, Tourette est la gardienne d'un bosquet du bois de 
 
 ![Tourette guérie — croquis](../../../04_Illustrations/croquis/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png)
 
-Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Portrait définitif et planche des variantes à produire.
+Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `04_Illustrations/references/PNJ_TOURETTE_REF_PLANCHE.png` (publication par l’autrice en attente).
 
 ## Description graphique
 
@@ -81,11 +87,23 @@ Dans son état guéri, petite fée d'apparence féminine, visage expressif et so
 
 Costume baroque : corsage ajusté à laçage frontal, encolure et manches à volants, jupe ample asymétrique à plusieurs épaisseurs, nœuds et rubans, collier de perles, bas rayés et chaussures à boucles. Pose théâtrale, une main sur la hanche et l'autre levant un gobelet sur pied dont le contenu déborde.
 
-Le croquis est monochrome sépia : les couleurs des cheveux, des yeux, des ailes et du costume restent à définir. Le gobelet est un accessoire de cette référence, pas une preuve d'ivresse persistante ni un objet magique attesté.
+Palette validée : cheveux bleu pétrole, ailes bleutées, costume bordeaux, écru et bleu/olive sourds, accessoires or ancien. La statuette est intégralement en bois naturel non peint. Le gobelet est un accessoire de cette référence, pas une preuve d'ivresse persistante ni un objet magique attesté.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le croquis validé de Tourette guérie : visage souriant, oreilles pointues, coiffure bouclée relevée ornée d'une fleur et d'épingles, quatre ailes nervurées aux extrémités recourbées, corsage lacé, volants, jupe asymétrique à étages, rubans, bas rayés, chaussures à boucles et gobelet levé. Silhouette minuscule à l'échelle de la compagnie. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Palette individuelle à valider ; ne pas considérer les couleurs proposées comme canoniques.
+Tronc commun : fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, matières détaillées, couleurs sourdes. Portrait en pied isolé, fond réellement transparent, sans décor, texte ni cadre. Fée de 20 cm capable de voler dans ses états vivants. Respecter les traits et proportions de la planche validée, oreilles pointues, visage expressif, quatre ailes aux extrémités recourbées.
+
+### Tourette guérie
+
+Cheveux bleu pétrole en boucles volumineuses relevées, fleur et épingles dorées, quatre ailes membraneuses bleutées aux nervures visibles. Visage souriant, peau claire avec taches de rousseur. Corsage baroque lacé, volants écrus, jupe asymétrique à étages bordeaux et bleu sourd, rubans, collier de perles, bas rayés et chaussures à boucles. Pose théâtrale, une main sur la hanche, l’autre levant un gobelet mousseux. Ne pas suggérer une ivresse persistante.
+
+### Tourette ivre
+
+Même visage, même taille et mêmes couleurs de cheveux et d’ailes. Boucles bleu pétrole complètement échevelées, cernes prononcés, visage rougi, expression agressive et injurieuse. Costume baroque reconnaissable mais déchiré, sale, en haillons, bas troués, ailes froissées. Posture instable, doigt accusateur, bouteille d’Abstynthe verte à la main. Vol maladroit lorsqu’elle est représentée en vol.
+
+### Tourette statuette
+
+Petite figurine inanimée, taillée dans du bois naturel non peint, inspiration tiki polynésienne très stylisée. Silhouette frontale rigide, formes géométriques simples, visage neutre, bouche fermée, yeux en fentes sculptées, oreilles pointues, boucles réduites à de grandes spirales, quatre ailes massives ornées de spirales gravées, bras anguleux sur les hanches, jupe en étages simplifiés, petite base intégrée. Grain et traces de taille visibles. Aucun bleu, aucune partie vivante, aucun effet lumineux ou mouvement.
 
 ## Variantes et continuité
 
@@ -96,7 +114,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - CH_04 IV.15 à CH_05 avant V.26 : statuette de bois inanimée ; aucune activité de fée vivante.
 - CH_05 après V.26 : fée restaurée ; utiliser le croquis identifié par l'autrice comme référence de l'état guéri.
 
-Conserver l'identité visuelle entre les états ; les costumes antérieurs à la guérison et l'apparence exacte de la statuette restent à confirmer. Ne jamais confondre le traitement de l'Abstynthe avec le polissage de la statuette.
+Conserver l'identité visuelle entre les états ; les trois états graphiques sont validés ; respecter la planche de référence. Ne jamais confondre le traitement de l'Abstynthe avec le polissage de la statuette.
 
 ## Sources et validation
 
@@ -106,7 +124,7 @@ Conserver l'identité visuelle entre les états ; les costumes antérieurs à la
 - [GRAPH_05_Prompts_CH01_Sourcemolle.md](../../Graphisme/GRAPH_05_Prompts_CH01_Sourcemolle.md).
 - Croquis de Tourette guérie identifié par l'autrice le 25/11/2026.
 
-Croquis de l'état guéri validé ; fiche narrative et prompt à relire, portrait définitif et variantes à valider. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille de 20 cm est confirmée par l’autrice le 29/11/2026. La palette individuelle reste à reporter dans la fiche.
+Croquis et trois variantes graphiques validés le 29/11/2026 ; prompts définitifs intégrés, publication du PNG en attente. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille de 20 cm est confirmée par l’autrice le 29/11/2026. La palette individuelle est validée et intégrée aux prompts.
 
 ## Continuité — chapitre VI bis (confidentiel)
 
