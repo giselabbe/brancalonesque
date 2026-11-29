@@ -4,7 +4,7 @@ nom: Tourette
 type: membre_compagnie
 espece: fée
 classe: null
-taille_cm: null
+taille_cm: 20
 origine: Palla in Corso
 physique:
   tenue_reference: null
@@ -15,7 +15,8 @@ physique:
   pelage: null
   yeux: null
   signes_distinctifs:
-  - taille minuscule
+  - taille minuscule (20 cm)
+  - capacité de voler à l’état vivant
   - ailes de fée
   - oreilles pointues
   - coiffure bouclée et relevée (état guéri)
@@ -52,7 +53,7 @@ variantes: []
 
 ## Description et personnalité
 
-Minuscule fée ailée accompagnant la compagnie de Dame Mystique. Au début du récit, presque constamment ivre, elle vole difficilement, se cogne aux obstacles et interpelle son entourage d'une voix à la fois rauque et aiguë, ponctuée d'insultes et de jurons. Cette ivresse est d'origine magique : ne pas présumer que tous ces comportements persistent après guérison.
+Minuscule fée ailée de 20 cm, capable de voler à l’état vivant, accompagnant la compagnie de Dame Mystique. Au début du récit, presque constamment ivre, elle vole difficilement, se cogne aux obstacles et interpelle son entourage d'une voix à la fois rauque et aiguë, ponctuée d'insultes et de jurons. Cette ivresse est d'origine magique : ne pas présumer que tous ces comportements persistent après guérison.
 
 ## Histoire personnelle
 
@@ -105,7 +106,7 @@ Conserver l'identité visuelle entre les états ; les costumes antérieurs à la
 - [GRAPH_05_Prompts_CH01_Sourcemolle.md](../../Graphisme/GRAPH_05_Prompts_CH01_Sourcemolle.md).
 - Croquis de Tourette guérie identifié par l'autrice le 25/11/2026.
 
-Croquis de l'état guéri validé ; fiche narrative et prompt à relire, portrait définitif et variantes à valider. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille exacte et la palette individuelle restent inconnues.
+Croquis de l'état guéri validé ; fiche narrative et prompt à relire, portrait définitif et variantes à valider. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille de 20 cm est confirmée par l’autrice le 29/11/2026. La palette individuelle reste à reporter dans la fiche.
 
 ## Continuité — chapitre VI bis (confidentiel)
 
