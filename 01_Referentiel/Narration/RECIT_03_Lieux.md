@@ -105,3 +105,11 @@ Les descriptions narratives font foi pour le contexte des scènes ; les palettes
 - Taverne elfique (nom inconnu), Serre du Délice Interdit (botaniste, Atella Spartam), bosquet, arbre-prison, atelier de menuiserie (environ cent marionnettes), château de Méliane et salle du trône (statuettes). Articulation spatiale exacte à confirmer.
 - Péniche : retour de l'expédition, nettoyage de la marmite, polissage des statuettes. Camp des réfugiés : distribution de soupe. Pandosia : consultation de Quenotte. Sibara : recherche de Jonas.
 - Scanzona : totalement déserte ; sanctuaire de Saint Subirous (graphie à vérifier), chambre de Perdita et dessins, campagne environnante où elle est retrouvée. Port-Trop-Loin vers baie de l'île des Enfants perdus, au milieu de pirates.
+
+## VII–VIII — Pays imaginaire et Ekarolfe (D, récit oral)
+- Baie des pirates : navire d'Uncino ; cabine et bocal ; trois heures de marche depuis le village des enfants.
+- Baie des Anguanas : à une demi-journée de navigation, communauté reconnaissant Nuance comme reine.
+- Camp du Crocodile : baie, cabane et coffre ; diversion navale.
+- Camp elfique : organisation rigoureuse, environ cinquante elfes, bateaux en construction, portail, captivité de Forza.
+- Village des Enfants perdus : lieu du festin et des révélations ; Perdita reste initialement à bord.
+- Ekarolfe (graphie à confirmer) : cité sur les nuages, quartiers autour d'un lac étoilé, île centrale du rituel, château flottant au-dessus sur un nuage d'orage. Ne pas inventer le nombre de quartiers.
