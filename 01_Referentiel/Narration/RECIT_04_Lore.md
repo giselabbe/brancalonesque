@@ -138,3 +138,11 @@ Pour les illustrations, respecter l'état des personnages, les objets acquis et 
 - Machine de Quenotte : aide à localiser l'Enfant ; piste d'un fragment de Féerie chez Jonas à Sibara. Fonctionnement non établi. Panini emmène les enfants spéciaux ; Perdita prise à tort pour l'Enfant (spoiler).
 - Port-Trop-Loin : Scanzona puis île via dessins de Perdita ; ne pas généraliser cette capacité à toute image.
 - Tourette est opposée à l'Enfant : confirmation par le carnet de jeu de la joueuse (28/11). Elle révèle aux elfes le moyen de lever leur malédiction ; adhésion à tous les objectifs de Méliane non établie. Voir dossier confidentiel Guerre des Fées pour la chaussette et le moment des révélations.
+
+## VII–VIII — objets et magie (D, récit oral)
+- Sablier : fait grandir les enfants, matérialise leur âme d'enfant en objet ; amnésie des marins associée à cette perte. Autres expériences d'adultes possibles, modalités à vérifier.
+- Livre des Secrets : répond aux questions écrites, conserve la mémoire des questions précédentes, peut montrer des images ; disparu avec Nemo.
+- Baguette d'Uncino : appartient au Parrain la Bonne Fée ; volée puis rendue avec les lettres contre deux canons.
+- Bocal : fragments d'âme sous forme de babioles, dont coquillage et mouche de pêche volés par Personne ; retour de ces deux objets non établi.
+- Panini porte la conscience principale de l'Enfant ; Perdita et les autres enfants portent des fragments. Rituel sur l'île centrale d'Ekarolfe : Uncino devient Père Ternel, sort de Ternus inconnu. Ne pas affirmer de duel observé.
+- Liens féeriques : un point d'inspiration quotidien par PJ ; Marée de Nuit lié à Monaciello (graphie à confirmer).
