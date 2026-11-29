@@ -106,3 +106,24 @@ Monaciello (esprit de la Marmite), Philippe Etchebestial (énorme Morgon), Cyril
 - Tourette révèle aux elfes le moyen de revenir et rompre leur malédiction ; opposée à l'Enfant (confirmation par le carnet de jeu). Méliane veut reprendre le trône ; majorité elfique peu enthousiaste.
 - Panini emmène les enfants spéciaux ; identifié rétrospectivement comme le second enfant volant avec Jonas. Perdita retrouvée près de Scanzona ; hypothèse qu'elle est l'Enfant fausse (spoiler). Cosma et Spiroulin retrouvés au sanctuaire.
 - Candidats PNJ à arbitrer, sans nouvel identifiant stable : Billy the Kiki (mage cultivateur de Psilos, perpétuellement défoncé), elfe botaniste de la Serre du Délice Interdit, professeur non identifié, Sindarella (marraine), Jonas (enfant susceptible de porter un fragment de Féerie), farfadets et marionnettes géantes. Monaciello accompagne la marmite et indique son encrassement.
+
+## Complément VII–VIII — évolution finale (29/11/2026)
+Sans modifier la sélection maîtresse des PNJ ; nouveaux noms à arbitrer par l'autrice.
+
+| Identifiant | Évolution |
+|---|---|
+| PJ_PSODIA | Vole la baguette puis le Livre et les lettres ; récupère le sablier ; formule le moindre mal ; souhaite vivre plus longtemps. |
+| PJ_TITO | Infiltration du camp du Crocodile, puissance martiale au combat final ; vœu et avenir avec Ondine inconnus. |
+| PJ_MAREE_DE_NUIT | Interroge le Livre sur sa dernière question ; lié à Monaciello ; souhaite retourner au monastère et aider les réfugiés de la faim. |
+| PJ_PERSONNE | Vole coquillage et mouche de pêche ; Truffino reconnaît les camps ; vœu inconnu. |
+| PJ_SISPEO | Chouette mécanique, Marche sur l'eau, localisation du sablier, foudre ; renonce à devenir petit garçon, souhaite réintégrer son arbre. |
+| PNJ_UNCINO | Garçon-fée, Parrain la Bonne Fée ; laisse sciemment agir la clique ; devient Père Ternel. |
+| PNJ_HOMME_EN_BLANC | Identité confirmée : Uncino après le rituel ; alias visuel, non personnage distinct. |
+| PNJ_PANINI | Enfant elfe, conscience principale de l'Enfant ; vieilli au VII. |
+| PNJ_ENFANT | Âme fragmentée ; non reconstituée. |
+| PNJ_PERDITA | Dernier réceptacle recherché ; vieillie au VII. |
+| PNJ_FILS_MAUDIT_DE_CROCHET | Humain en armure d'écailles le jour, crocodile monstrueux la nuit ; sablier dérobé par la clique ; sort final inconnu. |
+| PNJ_NUANCE | Reconnue reine des Anguanas ; accompagne Uncino, Ondine et Carabosse avant Ekarolfe. |
+| PNJ_ONDINE / PNJ_CARABOSSE | Désaccord sur la péniche ; discussion avec Uncino ; sort ultérieur inconnu. |
+
+Nouveaux noms attestés dans la trame, en attente de sélection : Trompette (fée de la sucrière), Nemo (mémoire absolue, disparu avec le Livre), Fifi (force), Tagada (festin), Forza (hase humanoïde, vitesse), Matilda, Foletto, jeune ratonne invisible (identité avec Matilda incertaine), Monsieur Moche, Monsieur Poulpe, Anne Bony, Long John Silver, Rackham le Rouge. Ne pas créer de fiches sans arbitrage.
