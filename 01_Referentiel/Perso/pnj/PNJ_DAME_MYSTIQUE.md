@@ -7,11 +7,11 @@ classe: null
 taille_cm: null
 origine: null
 physique:
-  tenue_reference: null
-  age_apparent: null
-  morphologie: null
-  cheveux: null
-  peau: null
+  tenue_reference: Cape bordeaux rapiécée, vêtements superposés usés, bottes et besace
+  age_apparent: Femme mûre
+  morphologie: Silhouette élancée, port altier
+  cheveux: Boucles volumineuses gris argenté relevées, ruban bordeaux
+  peau: Claire, visage marqué par l'âge
   pelage: null
   yeux: null
   signes_distinctifs:
@@ -20,7 +20,7 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: a_valider
+  statut: valide
   references:
     portrait: null
     planche: null
@@ -45,10 +45,16 @@ relations:
   nature: condottière
   evolution: []
 statut_fiche: a_valider
-genre: null
+genre: feminin
 derniere_apparition: null
 statut_vital: inconnu
-variantes: []
+variantes:
+- id: roulotte
+  statut: valide
+  fichier_prevu: PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
+- id: doyenne
+  statut: valide
+  fichier_prevu: PNJ_DAME_MYSTIQUE_REF_DOYENNE.png
 ---
 
 # Dame Mystique
@@ -88,13 +94,13 @@ Ces deux dernières interprétations restent des hypothèses du personnage.
 
 ![Dame Mystique — croquis](../../../04_Illustrations/croquis/dame_mystique.png)
 
-Portrait définitif à produire.
+Deux portraits validés le 29/11/2026 ; dépôt des PNG restant à effectuer dans `04_Illustrations/references/`.
 
 ## Description graphique
 
 Femme reconnaissable à ses très grandes lunettes.
 
-L'apparence complète, la silhouette, la coiffure, le costume et les accessoires devront être précisés à partir du croquis original.
+Silhouette élancée, port altier, visage expressif et affirmé, grandes lunettes rondes et coiffure volumineuse bouclée. Cheveux gris argenté pendant la campagne, châtains dans la variante historique.
 
 ## Prompt graphique de référence
 
@@ -106,13 +112,19 @@ Condottière reconnaissable à ses très grandes lunettes. S'appuyer sur le croq
 
 Ne pas embellir ou moderniser le personnage.
 
-Prompt provisoire, à compléter après validation de la description graphique.
+### Variante roulotte (référence principale)
+
+Femme mûre, visage ridé expressif, grandes lunettes rondes, cheveux gris argenté en boucles volumineuses relevées avec ruban bordeaux. Cape bordeaux rapiécée, couches de tissus olive, écru et brun usés, ceinture de cuir, besace, parchemins, fiole, bottes lacées. Bâton rustique portant une lanterne. Posture assurée, une main sur la hanche. Portrait en pied, encre et aquarelle texturée, fond transparent.
+
+### Variante doyenne (historique)
+
+Même personnage plus jeune, cheveux châtains bouclés relevés, grandes lunettes rondes, visage fier, port altier. Robe universitaire Renaissance bordeaux et olive, galons et broderies or ancien, col écru, broche étoilée, grimoire relié, ceinture, fiole, parchemins et bottes. Portrait en pied, encre et aquarelle texturée, fond transparent.
 
 ## Variantes et continuité
 
 - Conserver les très grandes lunettes dans toutes les représentations.
 - Ne pas révéler son identité de Miranda Zardélia avant le chapitre V dans le récit.
-- Aucune variante graphique validée.
+- Deux variantes graphiques validées le 29/11/2026 : roulotte et doyenne. Les fichiers PNG restent à publier.
 
 ## Sources et validation
 
@@ -123,5 +135,5 @@ Prompt provisoire, à compléter après validation de la description graphique.
 - GRAPH_05_Prompts_CH01_Sourcemolle.md.
 - Croquis original : dame_mystique.png.
 
-Contenu narratif et fiche de travail approuvés le 25/11/2026 ; description graphique et portrait définitif à valider.
+Contenu narratif et fiche de travail approuvés le 25/11/2026 ; description graphique et deux portraits validés le 29/11/2026 ; publication des PNG en attente.
 Identifiant PNJ_MUSTRUM proposé.
