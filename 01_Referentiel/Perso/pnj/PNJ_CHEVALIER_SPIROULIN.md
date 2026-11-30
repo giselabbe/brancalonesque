@@ -23,7 +23,8 @@ premiere_apparition: CH_02
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg
+    portrait: ../../../04_Illustrations/references/PNJ_SPIROULIN_REF.png
+    inspiration: ../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -51,7 +52,9 @@ Garde de la cathédrale, petit (165 cm), maigre (55 kg), imbu de lui-même ; con
 
 ## Direction graphique
 
-Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Nouveau fichier prévu : `04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.png` (publication en attente). Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
+![Portrait de référence](../../../04_Illustrations/references/PNJ_SPIROULIN_REF.png)
+
+Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Fichier publié : `04_Illustrations/references/PNJ_SPIROULIN_REF.png`. Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
 
 ### Prompt définitif
 
