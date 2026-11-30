@@ -24,8 +24,9 @@ premiere_apparition: CH_02
 graphisme:
   statut: valide
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_ONDINE_REF.png
     planche: null
+    enluminure: ../../../04_Illustrations/references/PNJ_ONDINE_VERSION_ENLUMINURE_REF.png
     inspiration: ../../../04_Illustrations/references/PNJ_ONDINE.jpg
 relations:
 - id: PJ_TITO
@@ -70,9 +71,13 @@ Origine et passé personnel inconnus. Ondine connaît les enjeux de la guerre de
 
 ## Références visuelles
 
+![Portrait de référence](../../../04_Illustrations/references/PNJ_ONDINE_REF.png)
+
+![Version enluminure](../../../04_Illustrations/references/PNJ_ONDINE_VERSION_ENLUMINURE_REF.png)
+
 ![Ondine — inspiration morphologique et chromatique](../../../04_Illustrations/references/PNJ_ONDINE.jpg)
 
-La planche existante sert de référence d'identité physique et de couleurs, non de modèle stylistique définitif. Deux portraits validés le 29/11/2026. Planche prévue : `04_Illustrations/references/PNJ_ONDINE_REF_PLANCHE.png` ; publication en attente.
+La planche existante sert de référence d'identité physique et de couleurs, non de modèle stylistique définitif. Deux portraits validés le 29/11/2026. Deux fichiers publiés : portrait de référence et version enluminure.
 
 ## Description graphique
 
@@ -108,7 +113,7 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - Référence PNJ_ONDINE.jpg fournie et confirmée par l'autrice.
 - Direction artistique du portrait de présentation Mucha–Botticelli validée par l'autrice le 25/11/2026.
 
-Fiche narrative à relire. Deux portraits validés ; traitement des scènes collectives à valider ultérieurement. Publication de la planche en attente. Le type alliee, le champ inspiration et les identifiants PNJ_PERDITA et PNJ_QUENOTTE sont proposés.
+Fiche narrative à relire. Deux portraits validés ; traitement des scènes collectives à valider ultérieurement. Le type alliee, le champ inspiration et les identifiants PNJ_PERDITA et PNJ_QUENOTTE sont proposés.
 
 ## Continuité — chapitre VI Croc Chef
 
