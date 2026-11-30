@@ -34,8 +34,6 @@ statut_vital: mort
 variantes:
 - id: moine
   statut: valide
-- id: saint_nicolas
-  statut: valide
 ---
 
 # Père Bombance
@@ -70,7 +68,3 @@ Portrait en pied, fantasy picaresque italienne, encre fine et aquarelle texturé
 ## Continuité — chapitre VI Croc Chef (trame relue)
 
 Meurt lors du combat final de Croc Chef ; circonstances précises Q611.
-
-## Variante Saint Nicolas — validée le 30/11/2026
-
-Même physionomie et carrure que le portrait principal, expression bienveillante, bure et tablier rapiécés conservés. Mitre rouge à galons dorés, cape rouge, crosse dorée. Fausse barbe blanche bouclée portée par-dessus sa véritable barbe brune, visible sur les joues, avec élastique apparent. Main tendue offrant des pièces aux pauvres, petit coffre ouvert et bourse de pièces aux pieds. Aucun jouet ni hotte de cadeaux. Portrait en pied, encre fine et aquarelle texturée, fantasy picaresque italienne. Fichier prévu : `04_Illustrations/references/PNJ_PERE_BOMBANCE_REF_SAINT_NICOLAS.png` (publication en attente).
