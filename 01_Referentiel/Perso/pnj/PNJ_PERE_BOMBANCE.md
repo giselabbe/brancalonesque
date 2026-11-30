@@ -7,26 +7,28 @@ classe: null
 taille_cm: null
 origine: null
 physique:
-  tenue_reference: null
-  age_apparent: null
-  morphologie: null
-  cheveux: null
+  tenue_reference: Bure brune rapiécée, tablier écru, ceinture de corde, sandales
+  age_apparent: Environ 50 ans
+  morphologie: Massif, corpulent et robuste, type bear, non obèse
+  cheveux: Bruns grisonnants, tonsure
   peau: null
   pelage: null
   yeux: null
-  signes_distinctifs: []
+  signes_distinctifs:
+  - Barbe épaisse brune grisonnante
+  - Visage inspiré de Bud Spencer, expression bienveillante
   taille_precision: null
   taille_fin_cm: null
 premiere_apparition: null
 graphisme:
-  statut: a_documenter
+  statut: valide
   references:
     portrait: null
     planche: null
     croquis: null
 relations: []
 statut_fiche: a_completer
-genre: null
+genre: masculin
 derniere_apparition: CH_06
 statut_vital: mort
 variantes: []
@@ -45,11 +47,15 @@ Moine de la Faim Rassasiée, aide les réfugiés ; confie deux missions à la cl
 
 ## Physique, caractère et continuité
 
-À compléter à partir des trames, des références graphiques ou de confirmations ultérieures. Ne pas attribuer de traits, de pouvoirs ou de chronologie non établis.
+Portrait validé le 30/11/2026 : homme massif et robuste, corpulent sans être obèse, tonsure, barbe épaisse et expression chaleureuse.
 
 ## Direction graphique
 
-Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Aucune référence visuelle individuelle n'est validée dans cette fiche. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
+Portrait validé le 30/11/2026. Fichier prévu : `04_Illustrations/references/PNJ_PERE_BOMBANCE_REF.png` (publication en attente).
+
+### Prompt définitif
+
+Portrait en pied, fantasy picaresque italienne, encre fine et aquarelle texturée. Moine d’une cinquantaine d’années, visage inspiré de Bud Spencer, carrure massive et robuste de type bear, corpulent sans être obèse, tonsure, cheveux et barbe bruns grisonnants, sourire bienveillant. Bure brune humble et rapiécée, tablier de cuisine écru usé, ceinture de corde, sandales, louche en bois, torchon, besace et clés. Il tient un bol de soupe fumante. Accessoires graphiques validés, sans implication narrative supplémentaire. Fond transparent souhaité pour la référence. Taille exacte non définie.
 
 ## Sources et validation
 
