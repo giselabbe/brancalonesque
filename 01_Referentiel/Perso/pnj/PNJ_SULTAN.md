@@ -24,7 +24,7 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_SULTAN_REF.png
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_SULTAN_REF.png
     planche: null
 relations:
 - id: PJ_SISPEO
@@ -53,7 +53,7 @@ Origine inconnue.
 
 ## Références visuelles
 
-![Sultan — portrait](../../../04_Illustrations/references/PNJ_SULTAN_REF.png)
+![Sultan — portrait](../../../04_Illustrations/references/pnj/PNJ_SULTAN_REF.png)
 
 ## Description graphique
 

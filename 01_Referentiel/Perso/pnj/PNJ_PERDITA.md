@@ -22,9 +22,9 @@ premiere_apparition: null
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_PERDITTA_REF.png
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_PERDITA_REF.png
     planche: null
-    enluminure: ../../../04_Illustrations/references/PNJ_PERDITTA_VERSION_ENLUMINURE_REF.png
+    enluminure: ../../../04_Illustrations/illustrations/pnj/PNJ_PERDITA_ENLUMINURE.png
     croquis: null
 relations: []
 statut_fiche: a_completer
@@ -51,9 +51,9 @@ Apparence graphique validée : jeune fille de 10 à 12 ans environ, cheveux turq
 
 ## Direction graphique
 
-![Portrait de référence](../../../04_Illustrations/references/PNJ_PERDITTA_REF.png)
+![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_PERDITA_REF.png)
 
-![Version enluminure](../../../04_Illustrations/references/PNJ_PERDITTA_VERSION_ENLUMINURE_REF.png)
+![Version enluminure](../../../04_Illustrations/illustrations/pnj/PNJ_PERDITA_ENLUMINURE.png)
 
 Portrait éditorial validé le 29/11/2026. Portrait et version enluminure publiés (fichiers nommés PERDITTA sur Git).
 

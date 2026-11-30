@@ -21,7 +21,7 @@ premiere_apparition: null
 graphisme:
   statut: reference_mj_disponible
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_PADRE_COSMA_REF.jpg
+    portrait: ../../../04_Illustrations/sources/mj/PNJ_PADRE_COSMA_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -63,4 +63,4 @@ Visage sévère, nez rouge, épais sourcils blancs, longue barbe blanche et mous
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/references/PNJ_PADRE_COSMA_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_PADRE_COSMA_REF.jpg)

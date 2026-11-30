@@ -24,7 +24,7 @@ physique:
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PJ_PSODIA_REF.png
+    portrait: ../../../04_Illustrations/references/pj/PJ_PSODIA_REF.png
     planche: null
 
 relations:
@@ -86,7 +86,7 @@ Elle a notamment oublié l'emplacement de Pandosia, comme les autres ratons. Les
 
 ## Références visuelles
 
-![Psodia — portrait](../../../04_Illustrations/references/PJ_PSODIA_REF.png)
+![Psodia — portrait](../../../04_Illustrations/references/pj/PJ_PSODIA_REF.png)
 
 ## Description graphique
 

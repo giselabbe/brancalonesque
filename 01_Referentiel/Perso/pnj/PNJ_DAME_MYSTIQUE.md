@@ -22,9 +22,9 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
     planche: null
-    croquis: ../../../04_Illustrations/croquis/dame_mystique.png
+    croquis: ../../../04_Illustrations/sources/croquis/dame_mystique.png
 relations:
 - id: PNJ_MUSTRUM
   nature: ancien amour de jeunesse
@@ -51,10 +51,10 @@ statut_vital: inconnu
 variantes:
 - id: roulotte
   statut: valide
-  reference: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
+  reference: ../../../04_Illustrations/references/pnj/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
 - id: doyenne
   statut: valide
-  reference: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png
+  reference: ../../../04_Illustrations/references/pnj/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png
 ---
 
 # Dame Mystique
@@ -92,13 +92,13 @@ Ces deux dernières interprétations restent des hypothèses du personnage.
 
 ## Références visuelles
 
-![Dame Mystique — croquis](../../../04_Illustrations/croquis/dame_mystique.png)
+![Dame Mystique — croquis](../../../04_Illustrations/sources/croquis/dame_mystique.png)
 
 Deux portraits validés le 29/11/2026 et publiés.
 
-![Roulotte](../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png)
+![Roulotte](../../../04_Illustrations/references/pnj/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png)
 
-![Doyenne](../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png)
+![Doyenne](../../../04_Illustrations/references/pnj/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png)
 
 ## Description graphique
 

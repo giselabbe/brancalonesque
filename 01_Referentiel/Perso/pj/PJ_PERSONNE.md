@@ -24,7 +24,7 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PJ_PERSONNE_REF.png
+    portrait: ../../../04_Illustrations/references/pj/PJ_PERSONNE_REF.png
     planche: null
 relations:
 - id: PNJ_TRUFFINO
@@ -63,7 +63,7 @@ Apparu dans une malle de vêtements de Gisela sur la péniche, qu’il considèr
 
 ## Références visuelles
 
-![Personne — portrait](../../../04_Illustrations/references/PJ_PERSONNE_REF.png)
+![Personne — portrait](../../../04_Illustrations/references/pj/PJ_PERSONNE_REF.png)
 
 ## Description graphique
 

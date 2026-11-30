@@ -24,7 +24,7 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PJ_SISPEO_REF.png
+    portrait: ../../../04_Illustrations/references/pj/PJ_SISPEO_REF.png
     planche: null
 relations:
 - id: PNJ_SULTAN
@@ -61,7 +61,7 @@ Originaire du bois de Bologne selon le chapitre IV. Marionnette en bois de véti
 
 ## Références visuelles
 
-![Sispéo — portrait](../../../04_Illustrations/references/PJ_SISPEO_REF.png)
+![Sispéo — portrait](../../../04_Illustrations/references/pj/PJ_SISPEO_REF.png)
 
 ## Description graphique
 

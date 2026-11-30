@@ -23,7 +23,7 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PJ_MAREE_DE_NUIT_REF.png
+    portrait: ../../../04_Illustrations/references/pj/PJ_MAREE_DE_NUIT_REF.png
     planche: null
 relations:
 - id: PNJ_PERE_BOMBANCE
@@ -61,7 +61,7 @@ Origine non renseignée. Appartient à l’ordre de la Faim Rassasiée.
 
 ## Références visuelles
 
-![Marée de Nuit — portrait](../../../04_Illustrations/references/PJ_MAREE_DE_NUIT_REF.png)
+![Marée de Nuit — portrait](../../../04_Illustrations/references/pj/PJ_MAREE_DE_NUIT_REF.png)
 
 ## Description graphique
 

@@ -11,8 +11,13 @@
 Portrait collectif introductif des cinq héros en marche. Scène emblématique, sans rattachement à un événement précis. Tito est représenté dans sa version de début de campagne.
 
 ## Références
-Planche de référence : `REF_03_Clique_Echelle.png`.
-Les chemins exacts des fiches individuelles restent à renseigner.
+Planche de référence : [échelle collective](../../../references/technique/REF_03_Clique_Echelle.png).
+
+- [PSODIA](../../../references/pj/PJ_PSODIA_REF.png)
+- [MAREE_DE_NUIT](../../../references/pj/PJ_MAREE_DE_NUIT_REF.png)
+- [SISPEO](../../../references/pj/PJ_SISPEO_REF.png)
+- [PERSONNE](../../../references/pj/PJ_PERSONNE_REF.png)
+- [TITO](../../../references/pj/PJ_TITO_REF.png)
 
 | Personnage | Taille indicative | Placement |
 |---|---:|---|
@@ -48,5 +53,4 @@ Ce prompt est une reconstruction descriptive de la version retenue, non le promp
 
 ## Points ouverts
 - Déposer le PNG final sous le nom prévu.
-- Renseigner les liens exacts vers les références individuelles.
 - Confirmer la direction artistique commune du recueil avant une éventuelle reprise du rendu.

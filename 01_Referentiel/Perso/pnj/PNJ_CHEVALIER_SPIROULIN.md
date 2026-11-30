@@ -23,8 +23,8 @@ premiere_apparition: CH_02
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_SPIROULIN_REF.png
-    inspiration: ../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png
+    inspiration: ../../../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -52,9 +52,9 @@ Garde de la cathédrale, petit (165 cm), maigre (55 kg), imbu de lui-même ; con
 
 ## Direction graphique
 
-![Portrait de référence](../../../04_Illustrations/references/PNJ_SPIROULIN_REF.png)
+![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png)
 
-Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Fichier publié : `04_Illustrations/references/PNJ_SPIROULIN_REF.png`. Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
+Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Fichier publié : `04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png`. Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
 
 ### Prompt définitif
 
@@ -72,4 +72,4 @@ Cheveux bruns mi-longs, yeux bleus, moustache recourbée et barbiche, casque mé
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg)

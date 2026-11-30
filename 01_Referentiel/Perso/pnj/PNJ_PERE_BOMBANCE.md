@@ -23,7 +23,7 @@ premiere_apparition: null
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_PERE_BOMBANCE_REF.png
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png
     planche: null
     croquis: null
 relations: []
@@ -53,9 +53,9 @@ Portrait validé le 30/11/2026 : homme massif et robuste, corpulent sans être o
 
 ## Direction graphique
 
-![Portrait de référence](../../../04_Illustrations/references/PNJ_PERE_BOMBANCE_REF.png)
+![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png)
 
-Portrait validé le 30/11/2026. Fichier publié : `04_Illustrations/references/PNJ_PERE_BOMBANCE_REF.png`.
+Portrait validé le 30/11/2026. Fichier publié : `04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png`.
 
 ### Prompt définitif
 

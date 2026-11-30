@@ -165,29 +165,29 @@ Répertoire : [04_Illustrations/references/](../04_Illustrations/references/).
 
 | Personnage | Références individuelles |
 |---|---|
-| Psodia | [Portrait](../04_Illustrations/references/PJ_PSODIA_REF.png) · [Variantes](../04_Illustrations/references/REF_PSODIA_VARIANTES.png) |
+| Psodia | [Portrait](../04_Illustrations/references/pj/PJ_PSODIA_REF.png) · [Variantes](../04_Illustrations/references/REF_PSODIA_VARIANTES.png) |
 | Tito | [Début](../04_Illustrations/references/PJ_TITO_DEBUT_REF.png) · [Fin](../04_Illustrations/references/PJ_TITO_FIN_REF.png) |
-| Marée de Nuit | [Portrait](../04_Illustrations/references/PJ_MAREE_DE_NUIT_REF.png) |
-| Personne | [Portrait](../04_Illustrations/references/PJ_PERSONNE_REF.png) |
-| Sispéo | [Portrait](../04_Illustrations/references/PJ_SISPEO_REF.png) |
-| Sultan | [Portrait](../04_Illustrations/references/PNJ_SULTAN_REF.png) |
-| Truffino | [Portrait](../04_Illustrations/references/PNJ_TRUFFINO_REF.png) |
+| Marée de Nuit | [Portrait](../04_Illustrations/references/pj/PJ_MAREE_DE_NUIT_REF.png) |
+| Personne | [Portrait](../04_Illustrations/references/pj/PJ_PERSONNE_REF.png) |
+| Sispéo | [Portrait](../04_Illustrations/references/pj/PJ_SISPEO_REF.png) |
+| Sultan | [Portrait](../04_Illustrations/references/pnj/PNJ_SULTAN_REF.png) |
+| Truffino | [Portrait](../04_Illustrations/references/pnj/PNJ_TRUFFINO_REF.png) |
 
 Planches complémentaires : [Psodia](../04_Illustrations/references/REF_PSODIA.png), [Tito](../04_Illustrations/references/REF_TITO.png), [Marée de Nuit](../04_Illustrations/references/REF_MAREE_DE_NUIT.png), [Personne et Truffino](../04_Illustrations/references/REF_PERSONNE_TRUFFINO.png), [Sispéo et Sultan](../04_Illustrations/references/REF_SISPEO_SULTAN.png).
 
-Autres références : [échelle de la clique](../04_Illustrations/references/REF_03_Clique_Echelle.png), [Ondine](../04_Illustrations/references/PNJ_ONDINE.jpg), [reine des elfes](../04_Illustrations/references/PNJ_REINE_DES_ELFES.jpg), [croquis](../04_Illustrations/croquis/).
+Autres références : [échelle de la clique](../04_Illustrations/references/technique/REF_03_Clique_Echelle.png), [Ondine](../04_Illustrations/sources/mj/PNJ_ONDINE.jpg), [reine des elfes](../04_Illustrations/sources/mj/PNJ_REINE_DES_ELFES.jpg), [croquis](../04_Illustrations/croquis/).
 
 ### Références originales du MJ — lot du 28 novembre 2026
 
 | Sujet | Référence originale MJ |
 |---|---|
-| Nuance | [Image](../04_Illustrations/references/PNJ_NUANCE_MJ_REF.jpg) |
-| Panini | [Image](../04_Illustrations/references/PNJ_PANINI_REF.jpg) |
-| Uncino (spoiler final) | [Image](../04_Illustrations/references/PNJ_UNCINO_FINAL_REF.jpg) |
-| Padre Cosma | [Image](../04_Illustrations/references/PNJ_PADRE_COSMA_REF.jpg) |
-| Maïale | [Image](../04_Illustrations/references/PNJ_MAIALE_REF.jpg) |
-| Chevalier Spiroulin | [Image](../04_Illustrations/references/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
-| Fils maudit de Crochet et Méliane | [Image](../04_Illustrations/references/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
+| Nuance | [Image](../04_Illustrations/sources/mj/PNJ_NUANCE_MJ_REF.jpg) |
+| Panini | [Image](../04_Illustrations/sources/mj/PNJ_PANINI_REF.jpg) |
+| Uncino (spoiler final) | [Image](../04_Illustrations/sources/mj/PNJ_UNCINO_FINAL_REF.jpg) |
+| Padre Cosma | [Image](../04_Illustrations/sources/mj/PNJ_PADRE_COSMA_REF.jpg) |
+| Maïale | [Image](../04_Illustrations/sources/mj/PNJ_MAIALE_REF.jpg) |
+| Chevalier Spiroulin | [Image](../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
+| Fils maudit de Crochet et Méliane | [Image](../04_Illustrations/sources/mj/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
 | Rosso et Isabella (sans fiche) | [Image](../04_Illustrations/references/REF_ROSSO_ISABELLA.jpg) |
 | Fée non identifiée | [Image](../04_Illustrations/references/REF_FEE_NON_IDENTIFIEE.jpg) |
 | Scanzona (identification à confirmer) | [Image](../04_Illustrations/references/REF_SCANDOZA.jpg) |

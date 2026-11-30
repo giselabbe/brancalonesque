@@ -24,7 +24,7 @@ premiere_apparition: CH_02
 graphisme:
   statut: valide
   references:
-    portrait: ../../../04_Illustrations/references/PNJ_TRUFFINO_REF.png
+    portrait: ../../../04_Illustrations/references/pnj/PNJ_TRUFFINO_REF.png
     planche: null
 relations:
 - id: PJ_PERSONNE
@@ -54,7 +54,7 @@ Origine inconnue.
 
 ## Références visuelles
 
-![Truffino — portrait](../../../04_Illustrations/references/PNJ_TRUFFINO_REF.png)
+![Truffino — portrait](../../../04_Illustrations/references/pnj/PNJ_TRUFFINO_REF.png)
 
 ## Description graphique
 
