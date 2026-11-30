@@ -25,7 +25,7 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/PJ_SISPEO_REF.png
-    planche: ../../../04_Illustrations/references/REF_SISPEO_SULTAN.png
+    planche: null
 relations:
 - id: PNJ_SULTAN
   nature: compagnon
@@ -63,15 +63,13 @@ Originaire du bois de Bologne selon le chapitre IV. Marionnette en bois de véti
 
 ![Sispéo — portrait](../../../04_Illustrations/references/PJ_SISPEO_REF.png)
 
-![Sispéo — planche](../../../04_Illustrations/references/REF_SISPEO_SULTAN.png)
-
 ## Description graphique
 
 Marionnette vivante en bois de vétille brut, mal dégrossie, asymétrique, traces de taille et éclats, articulations apparentes. Menuisier manifestement inachevé. Uniquement un pantalon grossier rapiécé tenu par une corde, pieds de bois nus, aucun chapeau, cape ou chemise. Visage renfrogné, ne sourit jamais. Gourdin rustique long comme son bras. Druide.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement la planche validée jointe : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Marionnette vivante en bois de vétille brut, mal dégrossie, asymétrique, traces de taille et éclats, articulations apparentes. Menuisier manifestement inachevé. Uniquement un pantalon grossier rapiécé tenu par une corde, pieds de bois nus, aucun chapeau, cape ou chemise. Visage renfrogné, ne sourit jamais. Gourdin rustique long comme son bras. Druide.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Marionnette vivante en bois de vétille brut, mal dégrossie, asymétrique, traces de taille et éclats, articulations apparentes. Menuisier manifestement inachevé. Uniquement un pantalon grossier rapiécé tenu par une corde, pieds de bois nus, aucun chapeau, cape ou chemise. Visage renfrogné, ne sourit jamais. Gourdin rustique long comme son bras. Druide.
 
 ## Variantes et continuité
 
@@ -80,7 +78,7 @@ Apparence humaine au bal : magnifique jeune homme à la voix éraillée et aux m
 ## Sources et validation
 
 - Référentiel narratif : [RECIT_02_Personnages.md](../../Narration/RECIT_02_Personnages.md).
-- Prompt récupéré sur GitHub : `01_Referentiel/Graphisme/prompts/pj/PJ_SISPEO_PROMPT.txt` (emplacement au 25/11/2026).
+- Prompt historique du 25/11/2026, conservé dans la présente fiche ; fichier séparé supprimé.
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - [Chapitre V, partie 1](../../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) et [partie 2](../../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) ; [chronologie narrative](../../Narration/RECIT_01_Chronologie.md).
 - Fiche de travail actualisée au 25 novembre 2026 ; les événements ultérieurs au chapitre V restent provisoires. Le nom canonique est exclusivement Sispéo, conformément à la correction de l'utilisateur. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.

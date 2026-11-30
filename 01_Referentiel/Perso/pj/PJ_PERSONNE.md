@@ -25,7 +25,7 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/PJ_PERSONNE_REF.png
-    planche: ../../../04_Illustrations/references/REF_PERSONNE_TRUFFINO.png
+    planche: null
 relations:
 - id: PNJ_TRUFFINO
   nature: familier
@@ -65,15 +65,13 @@ Apparu dans une malle de vêtements de Gisela sur la péniche, qu’il considèr
 
 ![Personne — portrait](../../../04_Illustrations/references/PJ_PERSONNE_REF.png)
 
-![Personne — planche](../../../04_Illustrations/references/REF_PERSONNE_TRUFFINO.png)
-
 ## Description graphique
 
 Inexistant sans corps matériel. Visage entouré de bandelettes de tissu crème comme une momie, vide noir entre les rubans, aucune peau ni anatomie visible. Costume théâtral Renaissance bordeaux, or ancien et turquoise, chapeau à plumes, fraise, gants et bottes, masque en accessoire. Gestuelle flamboyante et expressive. Les masques acquis au fil de la campagne constituent des variantes distinctes.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement la planche validée jointe : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Inexistant sans corps matériel. Visage entouré de bandelettes de tissu crème comme une momie, vide noir entre les rubans, aucune peau ni anatomie visible. Costume théâtral Renaissance bordeaux, or ancien et turquoise, chapeau à plumes, fraise, gants et bottes, masque en accessoire. Gestuelle flamboyante et expressive. Les masques acquis au fil de la campagne constituent des variantes distinctes.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Inexistant sans corps matériel. Visage entouré de bandelettes de tissu crème comme une momie, vide noir entre les rubans, aucune peau ni anatomie visible. Costume théâtral Renaissance bordeaux, or ancien et turquoise, chapeau à plumes, fraise, gants et bottes, masque en accessoire. Gestuelle flamboyante et expressive. Les masques acquis au fil de la campagne constituent des variantes distinctes.
 
 ## Variantes et continuité
 
@@ -88,7 +86,7 @@ Les masques constituent des variantes distinctes, à dater selon leur acquisitio
 ## Sources et validation
 
 - Référentiel narratif : [RECIT_02_Personnages.md](../../Narration/RECIT_02_Personnages.md).
-- Prompt récupéré sur GitHub : `01_Referentiel/Graphisme/prompts/pj/PJ_PERSONNE_PROMPT.txt` (emplacement au 25/11/2026).
+- Prompt historique du 25/11/2026, conservé dans la présente fiche ; fichier séparé supprimé.
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - [Chapitre V, partie 1](../../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) et [partie 2](../../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) ; [chronologie](../../Narration/RECIT_01_Chronologie.md) ; [registre des illustrations](../../Graphisme/GRAPH_05_Prompts_CH05_Pandosia.md).
 - Fiche actualisée au 25 novembre 2026, à valider ; les événements ultérieurs au chapitre V restent provisoires. Les PDF du MJ n'ont pas été relus pour cette mise à jour. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.

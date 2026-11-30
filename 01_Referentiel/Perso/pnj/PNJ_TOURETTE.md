@@ -27,7 +27,7 @@ graphisme:
   statut: valide
   references:
     portrait: null
-    planche: null
+    planche: ../../../04_Illustrations/references/PNJ_TOURETTE_REF.png
     croquis: ../../../04_Illustrations/croquis/Fée baroque au goblet mousseux.png
 relations:
 - id: PNJ_DAME_MYSTIQUE
@@ -79,7 +79,9 @@ Originaire de Palla in Corso, Tourette est la gardienne d'un bosquet du bois de 
 
 ![Tourette guérie — croquis](../../../04_Illustrations/croquis/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png)
 
-Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `04_Illustrations/references/PNJ_TOURETTE_REF_PLANCHE.png` (publication par l’autrice en attente).
+Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `04_Illustrations/references/PNJ_TOURETTE_REF.png` (publiée).
+
+![Trois variantes](../../../04_Illustrations/references/PNJ_TOURETTE_REF.png)
 
 ## Description graphique
 
@@ -124,7 +126,7 @@ Conserver l'identité visuelle entre les états ; les trois états graphiques so
 - [GRAPH_05_Prompts_CH01_Sourcemolle.md](../../Graphisme/GRAPH_05_Prompts_CH01_Sourcemolle.md).
 - Croquis de Tourette guérie identifié par l'autrice le 25/11/2026.
 
-Croquis et trois variantes graphiques validés le 29/11/2026 ; prompts définitifs intégrés, publication du PNG en attente. Le type membre_compagnie, le statut croquis_valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille de 20 cm est confirmée par l’autrice le 29/11/2026. La palette individuelle est validée et intégrée aux prompts.
+Croquis et trois variantes graphiques validés le 29/11/2026 ; prompts définitifs intégrés, PNG publié. Le type membre_compagnie, le statut graphique valide et l'identifiant PNJ_MUSTRUM sont des propositions. La taille de 20 cm est confirmée par l’autrice le 29/11/2026. La palette individuelle est validée et intégrée aux prompts.
 
 ## Continuité — chapitre VI bis (confidentiel)
 

@@ -22,7 +22,7 @@ premiere_apparition: CH_01
 graphisme:
   statut: valide
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
     planche: null
     croquis: ../../../04_Illustrations/croquis/dame_mystique.png
 relations:
@@ -51,10 +51,10 @@ statut_vital: inconnu
 variantes:
 - id: roulotte
   statut: valide
-  fichier_prevu: PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
+  reference: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png
 - id: doyenne
   statut: valide
-  fichier_prevu: PNJ_DAME_MYSTIQUE_REF_DOYENNE.png
+  reference: ../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png
 ---
 
 # Dame Mystique
@@ -94,7 +94,11 @@ Ces deux dernières interprétations restent des hypothèses du personnage.
 
 ![Dame Mystique — croquis](../../../04_Illustrations/croquis/dame_mystique.png)
 
-Deux portraits validés le 29/11/2026 ; dépôt des PNG restant à effectuer dans `04_Illustrations/references/`.
+Deux portraits validés le 29/11/2026 et publiés.
+
+![Roulotte](../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_ROULOTTE.png)
+
+![Doyenne](../../../04_Illustrations/references/PNJ_DAME_MYSTIQUE_REF_DOYENNE.png)
 
 ## Description graphique
 
@@ -124,7 +128,7 @@ Même personnage plus jeune, cheveux châtains bouclés relevés, grandes lunett
 
 - Conserver les très grandes lunettes dans toutes les représentations.
 - Ne pas révéler son identité de Miranda Zardélia avant le chapitre V dans le récit.
-- Deux variantes graphiques validées le 29/11/2026 : roulotte et doyenne. Les fichiers PNG restent à publier.
+- Deux variantes graphiques validées le 29/11/2026 : roulotte et doyenne. Les fichiers PNG sont publiés.
 
 ## Sources et validation
 
@@ -135,5 +139,5 @@ Même personnage plus jeune, cheveux châtains bouclés relevés, grandes lunett
 - GRAPH_05_Prompts_CH01_Sourcemolle.md.
 - Croquis original : dame_mystique.png.
 
-Contenu narratif et fiche de travail approuvés le 25/11/2026 ; description graphique et deux portraits validés le 29/11/2026 ; publication des PNG en attente.
+Contenu narratif et fiche de travail approuvés le 25/11/2026 ; description graphique et deux portraits validés le 29/11/2026 ; PNG publiés.
 Identifiant PNJ_MUSTRUM proposé.

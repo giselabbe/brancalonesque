@@ -26,7 +26,7 @@ premiere_apparition: CH_05
 graphisme:
   statut: portrait_valide
   references:
-    portrait: null
+    portrait: ../../../04_Illustrations/references/PNJ_QUENOTTE_REF.png
     planche: null
     croquis: ../../../04_Illustrations/croquis/Souris fée couronnée aux ailes translucides-5.png
 relations:
@@ -68,7 +68,9 @@ Après sa libération de la statuette, Quenotte transforme le Malebranche flûti
 
 ![Croquis préparatoire](../../../04_Illustrations/croquis/Souris%20f%C3%A9e%20couronn%C3%A9e%20aux%20ailes%20translucides-5.png)
 
-Portrait retravaillé validé par l'autrice le 25/11/2026 : PNJ_QUENOTTE_REF.png à déposer dans 04_Illustrations/references/. Le champ portrait reste null jusqu'à confirmation du dépôt.
+Portrait retravaillé validé par l'autrice le 25/11/2026 : PNJ_QUENOTTE_REF.png publié.
+
+![Portrait validé](../../../04_Illustrations/references/PNJ_QUENOTTE_REF.png)
 
 ## Description graphique
 
@@ -97,4 +99,4 @@ Illustration originale de fantasy picaresque italienne, encre fine expressive et
 - Trames des chapitres I et V (Pandosia partie 2).
 - Croquis fournis par l'autrice et portrait de synthèse approuvé le 25/11/2026.
 
-Identité graphique validée. Portrait à déposer, variante lignifiée à réaliser. Fiche narrative à relire ; taille et origine inconnues. Type fee et statut portrait_valide repris comme conventions de travail.
+Identité graphique validée. Portrait publié, variante lignifiée à réaliser. Fiche narrative à relire ; taille et origine inconnues. Type fee et statut portrait_valide repris comme conventions de travail.

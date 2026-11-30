@@ -25,7 +25,7 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/PNJ_SULTAN_REF.png
-    planche: ../../../04_Illustrations/references/REF_SISPEO_SULTAN.png
+    planche: null
 relations:
 - id: PJ_SISPEO
   nature: compagnon
@@ -55,15 +55,13 @@ Origine inconnue.
 
 ![Sultan — portrait](../../../04_Illustrations/references/PNJ_SULTAN_REF.png)
 
-![Sultan — planche](../../../04_Illustrations/references/REF_SISPEO_SULTAN.png)
-
 ## Description graphique
 
 Chien presque nu inspiré des chiens chinois à crête du concours du chien le plus moche du monde : peau ridée, touffes de poils clairs éparses, grandes oreilles irrégulières, dents de travers, langue pendante. Port de tête fier et attitude royale : il se croit un lion. Ni crinière de lion, ni cape, ni couronne.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement la planche validée jointe : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chien presque nu inspiré des chiens chinois à crête du concours du chien le plus moche du monde : peau ridée, touffes de poils clairs éparses, grandes oreilles irrégulières, dents de travers, langue pendante. Port de tête fier et attitude royale : il se croit un lion. Ni crinière de lion, ni cape, ni couronne.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chien presque nu inspiré des chiens chinois à crête du concours du chien le plus moche du monde : peau ridée, touffes de poils clairs éparses, grandes oreilles irrégulières, dents de travers, langue pendante. Port de tête fier et attitude royale : il se croit un lion. Ni crinière de lion, ni cape, ni couronne.
 
 ## Variantes et continuité
 
@@ -72,6 +70,6 @@ Aucune variante renseignée. Taille exacte à confirmer.
 ## Sources et validation
 
 - Référentiel narratif : [RECIT_02_Personnages.md](../../Narration/RECIT_02_Personnages.md).
-- Prompt récupéré sur GitHub : `01_Referentiel/Graphisme/prompts/pnj/PNJ_SULTAN_PROMPT.txt` (emplacement au 25/11/2026).
+- Prompt historique du 25/11/2026, conservé dans la présente fiche ; fichier séparé supprimé.
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - Fiche de travail à valider ; les événements ultérieurs au chapitre IV restent provisoires. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.

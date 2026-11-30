@@ -24,9 +24,9 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/PJ_MAREE_DE_NUIT_REF.png
-    planche: ../../../04_Illustrations/references/REF_MAREE_DE_NUIT.png
+    planche: null
 relations:
-- id: PNJ_BOMBANCE
+- id: PNJ_PERE_BOMBANCE
   nature: même ordre
   evolution: []
 statut_fiche: a_valider
@@ -63,15 +63,13 @@ Origine non renseignée. Appartient à l’ordre de la Faim Rassasiée.
 
 ![Marée de Nuit — portrait](../../../04_Illustrations/references/PJ_MAREE_DE_NUIT_REF.png)
 
-![Marée de Nuit — planche](../../../04_Illustrations/references/REF_MAREE_DE_NUIT.png)
-
 ## Description graphique
 
 Chalupestre moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement la planche validée jointe : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chalupestre moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chalupestre moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
 
 ## Variantes et continuité
 
@@ -84,7 +82,7 @@ Conserver la silhouette ronde et les accessoires de la référence. Aucune nouve
 ## Sources et validation
 
 - Référentiel narratif : [RECIT_02_Personnages.md](../../Narration/RECIT_02_Personnages.md).
-- Prompt récupéré sur GitHub : `01_Referentiel/Graphisme/prompts/pj/PJ_MAREE_DE_NUIT_PROMPT.txt` (emplacement au 25/11/2026).
+- Prompt historique du 25/11/2026, conservé dans la présente fiche ; fichier séparé supprimé.
 - Bible graphique GRAPH_02, V1.0, 25/11/2026.
 - [Chapitre V, partie 1](../../../02_Manuscrits/Trames/CH5_chapitre5_Pandosia_partie_1_trame.md) et [partie 2](../../../02_Manuscrits/Trames/CH5_chapitre_05_Pandosia_partie_2_trame.md) ; [chronologie](../../Narration/RECIT_01_Chronologie.md) ; [registre des illustrations](../../Graphisme/GRAPH_05_Prompts_CH05_Pandosia.md).
 - Fiche actualisée au 25 novembre 2026, à valider ; les événements ultérieurs au chapitre V restent provisoires. Les PDF du MJ n'ont pas été relus pour cette mise à jour. Les identifiants des PNJ hors de cette série sont proposés, à créer ou confirmer.

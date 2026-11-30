@@ -24,8 +24,8 @@ physique:
 graphisme:
   statut: valide
   references:
-  - "../../../04_Illustrations/references/REF_PSODIA.png"
-  - "../../../04_Illustrations/references/REF_PSODIA_VARIANTES.png"
+    portrait: ../../../04_Illustrations/references/PJ_PSODIA_REF.png
+    planche: null
 
 relations:
   - id: PJ_TITO
@@ -88,17 +88,13 @@ Elle a notamment oublié l'emplacement de Pandosia, comme les autres ratons. Les
 
 ![Psodia — portrait](../../../04_Illustrations/references/PJ_PSODIA_REF.png)
 
-![Psodia — planche](../../../04_Illustrations/references/REF_PSODIA.png)
-
-![Psodia — variantes](../../../04_Illustrations/references/REF_PSODIA_VARIANTES.png)
-
 ## Description graphique
 
 Ratone adulte anthropomorphe, environ un mètre, pelage brun-gris, museau fin, grandes oreilles roses, longues moustaches, queue glabre. Foulard bordeaux, boucle d'oreille dorée, chemise claire, gilet olive, vêtements rapiécés, besace et bottines usées, touche rose coquette. Regard frondeur et malicieux. Respecter les proportions et la silhouette des références validées.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement la planche validée jointe : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Ratone adulte anthropomorphe, pelage brun-gris, museau fin, grandes oreilles roses, longues moustaches, queue glabre. Foulard bordeaux, boucle d’oreille dorée, chemise claire, gilet olive, vêtements rapiécés, besace et bottines usées, touche rose coquette. Regard frondeur et malicieux. Roublarde lettrée, sensible à la justice sociale. Variante de nuit : nuisette et pantoufles roses (à illustrer).
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Ratone adulte anthropomorphe, pelage brun-gris, museau fin, grandes oreilles roses, longues moustaches, queue glabre. Foulard bordeaux, boucle d’oreille dorée, chemise claire, gilet olive, vêtements rapiécés, besace et bottines usées, touche rose coquette. Regard frondeur et malicieux. Roublarde lettrée, sensible à la justice sociale. Variante de nuit : nuisette et pantoufles roses (à illustrer).
 
 ## Variantes et continuité
 
