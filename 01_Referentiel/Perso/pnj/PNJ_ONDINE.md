@@ -26,7 +26,7 @@ graphisme:
   references:
     portrait: ../../../04_Illustrations/references/pnj/PNJ_ONDINE_REF.png
     planche: null
-    enluminure: ../../../04_Illustrations/editions/personnages/pnj/PNJ_ONDINE_ENLUMINURE.png
+    enluminure: ../../../04_Illustrations/personnages/pnj/PNJ_ONDINE_ENLUMINURE.png
     inspiration: ../../../04_Illustrations/sources/mj/PNJ_ONDINE.jpg
 relations:
 - id: PJ_TITO
@@ -73,7 +73,7 @@ Origine et passé personnel inconnus. Ondine connaît les enjeux de la guerre de
 
 ![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_ONDINE_REF.png)
 
-![Version enluminure](../../../04_Illustrations/editions/personnages/pnj/PNJ_ONDINE_ENLUMINURE.png)
+![Version enluminure](../../../04_Illustrations/personnages/pnj/PNJ_ONDINE_ENLUMINURE.png)
 
 ![Ondine — inspiration morphologique et chromatique](../../../04_Illustrations/sources/mj/PNJ_ONDINE.jpg)
 

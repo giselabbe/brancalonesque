@@ -55,7 +55,7 @@ Portrait validé le 30/11/2026 : homme massif et robuste, corpulent sans être o
 
 ![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png)
 
-Portrait validé le 30/11/2026. Fichier publié : `04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png`.
+Portrait validé le 30/11/2026. Fichier publié : `../../../04_Illustrations/references/pnj/PNJ_PERE_BOMBANCE_REF.png`.
 
 ### Prompt définitif
 

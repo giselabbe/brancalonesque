@@ -79,7 +79,7 @@ Originaire de Palla in Corso, Tourette est la gardienne d'un bosquet du bois de 
 
 ![Tourette guérie — croquis](../../../04_Illustrations/sources/croquis/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png)
 
-Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `04_Illustrations/references/pnj/PNJ_TOURETTE_REF.png` (publiée).
+Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `../../../04_Illustrations/references/pnj/PNJ_TOURETTE_REF.png` (publiée).
 
 ![Trois variantes](../../../04_Illustrations/references/pnj/PNJ_TOURETTE_REF.png)
 

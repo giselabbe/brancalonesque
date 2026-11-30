@@ -54,7 +54,7 @@ Garde de la cathédrale, petit (165 cm), maigre (55 kg), imbu de lui-même ; con
 
 ![Portrait de référence](../../../04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png)
 
-Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Fichier publié : `04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png`. Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
+Portrait harmonisé en pied validé le 30/11/2026. Référence originale du MJ conservée. Fichier publié : `../../../04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png`. Fond parchemin sur le portrait validé ; transparence à préparer si nécessaire.
 
 ### Prompt définitif
 
