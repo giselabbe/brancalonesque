@@ -21,9 +21,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_DONA_VITALLI.png"
     planche: null
     croquis: null
 relations: []
@@ -57,7 +57,7 @@ Portrait validé le 3 décembre 2026.
 
 Croquis détaillé à l’encre et au graphite sépia sur papier beige texturé de carnet, hachures fines, touches bordeaux et or. Portrait d’une matriarche âgée, version féminine de Don Vito Corleone interprété par Marlon Brando : traits lourds, visage ridé, paupières pesantes, regard froid et excédé, menton légèrement relevé. Cheveux argentés ondulés, impeccablement coiffés, ornements précieux. Riche robe bourgeoise en brocart bordeaux et or, dentelles, colliers de perles, pierres rouges, boucles d’oreilles et bagues. Assise dans un fauteuil sculpté, mains posées sur une canne à pommeau doré (accessoire du portrait, non confirmé comme élément narratif). Autorité souveraine, impatience contenue. Fond neutre.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_DONA_VITALLI_REF.png` (à importer). Champs de référence laissés vides jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_DONA_VITALLI.png`.
 
 ## Sources et validation
 
