@@ -19,11 +19,12 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_AVENTURIER.png"
     planche: null
     croquis: null
+    portrait_bal: "04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_BAL.png"
 relations: []
 statut_fiche: a_completer
 genre: masculin
@@ -59,15 +60,13 @@ Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ress
 
 Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ressemblance volontaire. Cheveux bruns ondulés, sourcils marqués, mâchoire affirmée, regard posé et légèrement suffisant. Dessin graphite et encre sépia sur carnet beige, hachures détaillées, fond neutre. Tenue d’aventurier de mauvaise qualité, manteau effiloché et rapiécé, chemise froissée ouverte, bandoulière, ceinture, sacoche et dague. Cadrage jusqu’aux cuisses, mains dans les poches.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_REF_AVENTURIER.png` (à importer).
+Fichier publié : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_AVENTURIER.png`.
 
 ### Variante bal
 
 Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ressemblance volontaire. Cheveux bruns ondulés, sourcils marqués, mâchoire affirmée, regard posé et légèrement suffisant. Dessin graphite et encre sépia sur carnet beige, hachures détaillées, fond neutre. Même visage, cheveux soigneusement coiffés, riche habit de noblesse Renaissance, brocart, col haut, manches bouffantes, cravate, chaîne et médaillon, cape. Portrait rapproché, attitude aristocratique.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_REF_BAL.png` (à importer).
-
-Les champs de référence restent vides jusqu’à l’import des PNG.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_BAL.png`.
 
 ## Sources et validation
 
