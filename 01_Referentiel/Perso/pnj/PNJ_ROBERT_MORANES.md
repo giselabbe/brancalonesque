@@ -2,16 +2,16 @@
 id: PNJ_ROBERT_MORANES
 nom: "Robert Moranes"
 type: personnage
-espece: null
+espece: humain
 classe: null
 taille_cm: null
 origine: null
 physique:
-  tenue_reference: null
-  age_apparent: null
-  morphologie: null
-  cheveux: null
-  peau: null
+  tenue_reference: "Deux variantes validées, voir direction graphique"
+  age_apparent: "Jeune adulte"
+  morphologie: "Jeune homme de bonne famille, séduisant mais moins beau que Tâcheron"
+  cheveux: "Brun foncé, épais et ondulé"
+  peau: "Claire"
   pelage: null
   yeux: null
   signes_distinctifs: []
@@ -19,14 +19,14 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: a_documenter
+  statut: portrait_valide_a_importer
   references:
     portrait: null
     planche: null
     croquis: null
 relations: []
 statut_fiche: a_completer
-genre: null
+genre: masculin
 derniere_apparition: null
 statut_vital: inconnu
 variantes: []
@@ -45,14 +45,32 @@ Fils du baron, rêve d'aventure ; retrouvé dans le nid ; remet le plan de la cr
 
 ## Physique, caractère et continuité
 
-À compléter à partir des trames, des références graphiques ou de confirmations ultérieures. Ne pas attribuer de traits, de pouvoirs ou de chronologie non établis.
+Jeune homme de bonne famille, séduisant mais moins beau que Tâcheron. Brun foncé, épais et ondulé. Conserver le même visage entre les deux variantes.
 
 ## Direction graphique
 
-Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Aucune référence visuelle individuelle n'est validée dans cette fiche. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
+Deux croquis validés par l’autrice le 3 décembre 2026. Les prompts ci-dessous sont reconstruits à partir des consignes et des illustrations validées, et non une transcription du prompt interne du générateur.
+
+### Prompt commun
+
+Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ressemblance volontaire. Cheveux bruns ondulés, sourcils marqués, mâchoire affirmée, regard posé et légèrement suffisant. Dessin graphite et encre sépia sur carnet beige, hachures détaillées, fond neutre.
+
+### Variante aventurier
+
+Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ressemblance volontaire. Cheveux bruns ondulés, sourcils marqués, mâchoire affirmée, regard posé et légèrement suffisant. Dessin graphite et encre sépia sur carnet beige, hachures détaillées, fond neutre. Tenue d’aventurier de mauvaise qualité, manteau effiloché et rapiécé, chemise froissée ouverte, bandoulière, ceinture, sacoche et dague. Cadrage jusqu’aux cuisses, mains dans les poches.
+
+Fichier prévu : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_REF_AVENTURIER.png` (à importer).
+
+### Variante bal
+
+Jeune aristocrate riche, frère de Kali, inspiré de Kyle MacLachlan jeune, ressemblance volontaire. Cheveux bruns ondulés, sourcils marqués, mâchoire affirmée, regard posé et légèrement suffisant. Dessin graphite et encre sépia sur carnet beige, hachures détaillées, fond neutre. Même visage, cheveux soigneusement coiffés, riche habit de noblesse Renaissance, brocart, col haut, manches bouffantes, cravate, chaîne et médaillon, cape. Portrait rapproché, attitude aristocratique.
+
+Fichier prévu : `04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_REF_BAL.png` (à importer).
+
+Les champs de référence restent vides jusqu’à l’import des PNG.
 
 ## Sources et validation
 
 - [Référentiel narratif — liste maîtresse choisie par l'autrice](../../Narration/RECIT_02_Personnages.md).
 - Fiche initiale créée pour propager la sélection de PNJ publiée le 26 novembre 2026 (commit `ddb51f3`).
-- Informations reprises du référentiel sans ajout de faits ; descriptions et choix graphiques à compléter et valider.
+- Informations narratives conservées ; direction graphique validée le 3 décembre 2026.
