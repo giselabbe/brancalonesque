@@ -21,9 +21,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_BARON_MORALES.png"
     planche: null
     croquis: null
 relations: []
@@ -59,7 +59,7 @@ Portrait validé le 3 décembre 2026, dérivé du croquis de l’autrice.
 
 Portrait de fantasy narrative à l’encre et à l’aquarelle, hachures détaillées sur fond de papier beige chaud. Baron vieillissant et replet, teint légèrement rubicond, visage ridé, paupières tombantes, sourcils épais, large moustache et barbe grises. Expression débonnaire, blasée et fatiguée, sans méchanceté. Bonnet bordeaux décoloré à galon doré, pourpoint de brocart rouge et or élimé, dentelles effilochées, cape bleue rapiécée aux bordures usées. Médaillon et bague à pierre rouge. Assis dans un fauteuil sculpté, tenant un gobelet de métal gravé. Ces accessoires relèvent du choix graphique, non de faits narratifs. Faire sentir la noblesse ruinée derrière les vestiges du luxe.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_BARON_MORANES_REF.png` (à importer). Champs de référence laissés vides jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_BARON_MORALES.png`.
 
 ## Sources et validation
 
