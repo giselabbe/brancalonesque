@@ -16,5 +16,14 @@ Conserver l'effet parchemin et aquarelle, les lavis délicats, l'encre fine et l
 ## Application aux prompts
 Cette distinction chromatique prime sur les anciennes consignes génériques de palette lorsqu'une grande scène est produite. Les registres de chapitres et prompts originaux sont conservés ; adapter le style au moment de la génération, sans modifier les faits narratifs ni les références des personnages. Consigner le prompt final réellement utilisé et validé dans le registre du chapitre après validation de l'image. La publication des PNG définitifs est réalisée manuellement par l'utilisateur ; les références Markdown sont actualisées ensuite sur autorisation.
 
+## Iconographie religieuse — Credo du Calendrier
+
+La religion de Brancalonia est le Credo du Calendrier, autour du Père Ternel et des saints du Calendrier ; ne pas assimiler automatiquement son iconographie au catholicisme historique. Éviter les croix chrétiennes sur les pendentifs, habits, bannières, livres, reliques et décors religieux, sauf justification narrative explicite.
+
+- **Ordre de Sainte Nitouche :** cœur rouge entouré de rayons dorés, sans croix. Emblème validé le 3 décembre 2026 pour les broderies, bannières et pendentifs de Sœur Cornelia.
+- **Autres ordres et religieux :** définir des emblèmes adaptés à leur saint ou à leur fonction. La main divine (cinq doigts évoquant les cinq archanges) et la roue du Calendrier sont des pistes graphiques, non des emblèmes officiels attestés ni des conventions définitivement validées.
+- Ces motifs sont des conventions propres à la campagne, et non une affirmation du canon iconographique officiel.
+- Vérifier les symboles lors de chaque génération narrative, même si les portraits de référence anciens comportent encore des croix. Corriger les croix résiduelles dans les illustrations définitives ; ne pas imposer une régénération immédiate des portraits déjà validés.
+
 ## Impression
 Format fini validé : carré 20 × 20 cm. Intérieur couleur ; couverture rigide mate souhaitée. Papier, reliure et fond perdu selon imprimeur, à confirmer. Viser 300 ppp à la taille finale et contrôler la définition réelle des images ; conserver les originaux. Dimensions indicatives hors fond perdu : pleine page 2362 × 2362 px ; double page 4724 × 2362 px ; demi-page horizontale 2362 × 1181 px ; vignette de 8 cm 945 × 945 px. Prévoir une marge de sécurité et éviter les éléments essentiels dans le pli central. Vérifier les couleurs, le contraste et les marges sur un exemplaire test.
