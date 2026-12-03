@@ -20,9 +20,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_AGNEAU_UNIQUE.png"
     planche: null
     croquis: null
 relations: []
@@ -56,7 +56,7 @@ Illustration validée le 3 décembre 2026.
 
 Illustration fantasy narrative, rendu pictural texturé mêlant aquarelle et peinture à l’huile, lumière chaude. Petit agneau blanc crème à la laine bouclée, yeux marron expressifs, oreilles écartées, debout en pied, tête légèrement relevée. Grand ruban de satin rose noué autour du cou, médaillon rond doré finement orné, portant l’inscription parfaitement lisible « Unique ». Apparence naturelle, innocente et attendrissante, sans manifestation magique visible. Sol pierreux avec herbes et petites fleurs, arrière-plan de village rustique et arbres. Le décor est un choix graphique et non un lieu narratif établi.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_AGNEAU_UNIQUE_REF.png` (à importer). Champs de référence laissés vides jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_AGNEAU_UNIQUE.png`.
 
 ## Sources et validation
 
