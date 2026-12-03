@@ -24,9 +24,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_FRERE_VITALLI.png"
     planche: null
     croquis: null
 relations: []
@@ -58,7 +58,7 @@ Croquis graphite et encre sépia sur papier beige texturé de carnet, hachures d
 
 Portrait de trois quarts jusqu'aux cuisses. Tunique sombre, plastron ou tabard de cuir riveté, emblème de gerbes de blé, brassard, large ceinture, clés, rouleau de parchemin et lame courte au fourreau. Posture rigide, mains derrière le dos. Accessoires graphiques propres à cette variante, sans leur attribuer de rôle narratif supplémentaire.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_FRERES_VITALLI_REF_BAILLI.png` (à importer).
+Fichier publié : `04_Illustrations/references/pnj/PNJ_FRERE_VITALLI.png`.
 
 ### Autres variantes
 
@@ -69,4 +69,4 @@ Quatre costumes à définir ultérieurement, sans modifier le visage ni la morph
 - Croquis original de l’autrice et illustration dérivée validée le 3 décembre 2026.
 - Prompt reconstitué à partir des consignes et du rendu validé.
 - Poids calculé : 32 × 1,75² = 98 kg.
-- Références PNG laissées vides jusqu’à l’import effectif.
+- Référence PNG publiée.
