@@ -21,8 +21,10 @@ Cette distinction chromatique prime sur les anciennes consignes génériques de 
 La religion de Brancalonia est le Credo du Calendrier, autour du Père Ternel et des saints du Calendrier ; ne pas assimiler automatiquement son iconographie au catholicisme historique. Éviter les croix chrétiennes sur les pendentifs, habits, bannières, livres, reliques et décors religieux, sauf justification narrative explicite.
 
 - **Ordre de Sainte Nitouche :** cœur rouge entouré de rayons dorés, sans croix. Emblème validé le 3 décembre 2026 pour les broderies, bannières et pendentifs de Sœur Cornelia.
-- **Autres ordres et religieux :** définir des emblèmes adaptés à leur saint ou à leur fonction. La main divine (cinq doigts évoquant les cinq archanges) et la roue du Calendrier sont des pistes graphiques, non des emblèmes officiels attestés ni des conventions définitivement validées.
-- Ces motifs sont des conventions propres à la campagne, et non une affirmation du canon iconographique officiel.
+- **Père Ternel :** main à trois doigts levés (pouce, index, majeur ; annulaire et auriculaire repliés). Symbole officiel identifié lors de la recherche du 3 décembre 2026 ; à privilégier pour son culte. Sources signalées : *The Daily Jinx* nº 3 et *Almanacco del Menagramo* (références bibliographiques précises à compléter).
+- **Symbolique du Credo :** inspirée de la tombola italienne : Ambo (deux jumeaux divins), Terno (Père Ternel), Quaterna (quatre Mères des éléments), Cinquina (cinq archanges), Tombolone (90 gouverneurs célestes). Le Père Ternel protège notamment les joueurs de hasard ; les fidèles font le signe de la Tombola plutôt que le signe de croix.
+- **Autres ordres et religieux :** définir des emblèmes adaptés à leur saint ou à leur fonction. Le cœur rayonnant de Sainte Nitouche est une convention propre à la campagne, non un emblème officiel attesté.
+- **Roue du Calendrier / roue de la Fortune :** association au Père Ternel non confirmée ; ne pas la présenter comme son symbole officiel. La main à cinq doigts proposée précédemment n’est pas retenue comme symbole du Père Ternel.
 - Vérifier les symboles lors de chaque génération narrative, même si les portraits de référence anciens comportent encore des croix. Corriger les croix résiduelles dans les illustrations définitives ; ne pas imposer une régénération immédiate des portraits déjà validés.
 
 ## Impression
