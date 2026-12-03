@@ -4,7 +4,7 @@ nom: "Baron Moranes"
 type: personnage
 espece: humain
 classe: null
-taille_cm: 1m85
+taille_cm: 165
 origine: null
 physique:
   tenue_reference: "Habit noble usé, brocart bordeaux et or, cape bleue rapiécée, dentelles effilochées, bonnet bordeaux"
@@ -49,7 +49,7 @@ Noble local ; succession conditionnée au premier mariage de ses enfants ; ruin�
 
 Homme replet et débonnaire, blasé et épuisé par l’organisation de mille bals. Ses habits autrefois luxueux sont usés et rapiécés, indice de sa ruine. Visage rond, barbe et moustache grisonnantes, regard las mais bienveillant.
 
-**Taille à confirmer :** le YAML existant indique 1m85, tandis que le chapitre I le décrit comme un petit homme replet. Valeur conservée en attendant arbitrage.
+Taille de 165 cm validée le 3 décembre 2026, en cohérence avec la description du chapitre I.
 
 ## Direction graphique
 
