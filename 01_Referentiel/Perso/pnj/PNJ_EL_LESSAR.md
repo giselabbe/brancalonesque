@@ -19,10 +19,10 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: a_documenter
+  statut: planche_validee
   references:
     portrait: null
-    planche: null
+    planche: "04_Illustrations/references/pnj/PNJ_COMMUNAUTE_DE_LAGNEAU.png"
     croquis: null
 relations: []
 statut_fiche: a_completer
@@ -45,11 +45,11 @@ Cuisinier, mystérieux rôdeur de l'auberge ; Communauté.
 
 ## Physique, caractère et continuité
 
-À compléter à partir des trames, des références graphiques ou de confirmations ultérieures. Ne pas attribuer de traits, de pouvoirs ou de chronologie non établis.
+Rôdeur-cuisinier inspiré librement d’Aragorn : cheveux longs bruns, barbe courte, chemise claire usée, tablier taché, poêle à la ceinture, bras croisés. Quatrième personnage en partant de la gauche. Description graphique, non donnée narrative.
 
 ## Direction graphique
 
-Portrait ou planche à définir selon l'importance du personnage dans les illustrations. Aucune référence visuelle individuelle n'est validée dans cette fiche. Ne pas générer de détails physiques non attestés comme s'ils étaient canoniques.
+Planche collective publiée : `04_Illustrations/references/pnj/PNJ_COMMUNAUTE_DE_LAGNEAU.png`. Fantasy picturale, pose héroïque solennelle, vêtements usés et équipement de seconde main, parodie des films de Peter Jackson. De gauche à droite : Maître Gim Lee, Le Gros Lars, Grand Alf Guiscard, El Lessar, Le Beau Romir. Bannière à l’agneau, décor italien rustique. Accessoires et apparences sont des choix graphiques. Pas de portrait individuel publié.
 
 ## Sources et validation
 
