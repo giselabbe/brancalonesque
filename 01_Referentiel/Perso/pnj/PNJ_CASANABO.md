@@ -22,9 +22,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_CASANABO.png"
     planche: null
     croquis: null
 relations: []
@@ -54,7 +54,7 @@ Courtisan vieillissant, coquet, affecté et sûr de son pouvoir de séduction. V
 
 Portrait en pied validé par l’autrice le 3 décembre 2026, à partir de son croquis. Style fantasy pictural, fond neutre chaud, costume de cour française du XVIIe siècle, brocart bordeaux et or, dentelles, perruque poudrée, moustache et barbiche. Pose théâtrale, une main à la hanche et l’autre sur un escabeau en bois placé à côté de lui. Conserver les proportions humaines de petite taille et le contraste entre sensualité affectée et vieillissement visible.
 
-Fichier de référence à importer : `04_Illustrations/references/pnj/PNJ_CASANABO_REF.png`. Le champ portrait reste vide jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_CASANABO.png`.
 
 ## Sources et validation
 
