@@ -22,9 +22,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_ROUSPETTE.png"
     planche: null
     croquis: null
 relations: []
@@ -60,7 +60,7 @@ Croquis validé par l’autrice le 3 décembre 2026, à partir de son dessin ori
 
 Croquis au graphite et à l’encre sépia sur papier beige texturé de carnet, cadrage de face jusqu’à mi-cuisse, hachures expressives. Vieille paysanne acariâtre et autoritaire, visage très ridé, regard sévère, sourcils froncés, nez marqué et bouche pincée. Cheveux gris tirés en chignon serré avec deux épingles croisées, petites boucles d’oreilles. Blouse rurale, châle tricoté, jupe et tablier rapiécé. Elle tricote un ouvrage de laine avec deux aiguilles en bois ; pelote dans la poche du tablier. Au cou, pendentif délicat en forme d’aile de fée, serti de métal ouvragé, avec de discrets reflets bleutés irisés, seul accent coloré. Contraste entre la rudesse de la paysanne et la finesse du bijou. Ne pas lui donner une allure de sorcière.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_VIEILLE_ROUSPETE_REF.png` (à importer). Les champs de référence restent vides jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_ROUSPETTE.png`.
 
 ## Sources et validation
 
