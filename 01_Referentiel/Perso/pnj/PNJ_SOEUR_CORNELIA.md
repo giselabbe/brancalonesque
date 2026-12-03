@@ -22,9 +22,9 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_SOEUR_CORNELIA.png"
     planche: null
     croquis: null
 relations: []
@@ -58,7 +58,7 @@ Portrait final rajeuni validé le 3 décembre 2026, puis pendentif corrigé en c
 
 Portrait fantasy narrative à l’encre et à l’aquarelle texturée, lumière chaude, cadrage trois quarts jusqu’aux hanches. Religieuse d’âge mûr, environ 45–50 ans en apparence, robuste sans obésité caricaturale, inspirée de Sœur Marie-Thérèse des Batignolles (Maëster). Visage ferme, nez marqué, teint légèrement rubicond, taches de rousseur, sourcils expressifs, regard sévère et menton relevé. Quelques mèches brunes bouclées et grisonnantes sous une coiffe blanche. Habit noir et blanc impeccable, tablier propre portant l’emblème brodé de l’ordre de Sainte Nitouche : cœur rouge rayonnant entouré de rayons dorés, sans croix. Pendentif en forme de cœur rouge rayonnant, livre relié de cuir aux coins dorés, ceinture de corde, clés, bourse et bague à pierre rouge. Arrière-plan de cloître en pierre avec bannière « Ordre de Sainte Nitouche » ornée du même cœur rayonnant sans croix. Aucune croix chrétienne, y compris sur les broderies, bijoux et bannière. Pas de cigare, de chope, de salissures ni d’expression d’ivresse. Autorité austère mais crédible, sans révéler d’emblée sa duplicité. Les accessoires et le décor sont des choix graphiques, non des faits narratifs établis.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_SOEUR_CORNELIA_REF.png` (à importer). Champs de référence laissés vides jusqu’à l’import effectif.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_SOEUR_CORNELIA.png`.
 
 ## Sources et validation
 
