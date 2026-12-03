@@ -19,11 +19,12 @@ physique:
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
-  statut: portrait_valide_a_importer
+  statut: portrait_valide
   references:
-    portrait: null
+    portrait: "04_Illustrations/references/pnj/PNJ_TACHERON.png"
     planche: null
     croquis: null
+    portrait_bal: "04_Illustrations/references/pnj/PNJ_TACHERON_BAL.png"
 relations: []
 statut_fiche: a_completer
 genre: masculin
@@ -59,15 +60,13 @@ Jeune prince magnifiquement beau, inspiré de Jude Law jeune, clin d’œil volo
 
 Jeune prince magnifiquement beau, inspiré de Jude Law jeune, clin d’œil volontaire et reconnaissable à Olivier. Visage fin, mâchoire nette, regard intense, cheveux ondulés. Portrait en pied, dessin graphite et encre sépia sur carnet beige, hachures expressives, fond neutre. Cheveux sales et ébouriffés, visage marqué de grime, chemise ouverte déchirée, manteau élimé, pantalon troué et rapiécé, bottes usées. Attitude lasse mais digne.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_TACHERON_REF_HAILLONS.png` (à importer).
+Fichier publié : `04_Illustrations/references/pnj/PNJ_TACHERON.png`.
 
 ### Variante bal
 
 Jeune prince magnifiquement beau, inspiré de Jude Law jeune, clin d’œil volontaire et reconnaissable à Olivier. Visage fin, mâchoire nette, regard intense, cheveux ondulés. Portrait en pied, dessin graphite et encre sépia sur carnet beige, hachures expressives, fond neutre. Même visage, cheveux propres et coiffés, pourpoint Renaissance richement brodé, col haut, cravate à volants, cape ouvragée, bijoux, bottes et épée de cour. Allure princière éclatante.
 
-Fichier prévu : `04_Illustrations/references/pnj/PNJ_TACHERON_REF_BAL.png` (à importer).
-
-Les champs de référence restent vides jusqu’à l’import des PNG.
+Fichier publié : `04_Illustrations/references/pnj/PNJ_TACHERON_BAL.png`.
 
 ## Sources et validation
 
