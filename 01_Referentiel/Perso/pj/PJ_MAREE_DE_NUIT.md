@@ -4,7 +4,7 @@ nom: Marée de Nuit
 type: PJ
 espece: chalupestre
 classe: moine
-taille_cm: 80
+taille_cm: 120
 origine: null
 physique:
   tenue_reference: null
@@ -17,7 +17,7 @@ physique:
   signes_distinctifs:
   - moustaches
   - silhouette ronde
-  taille_precision: légèrement moins de 1 m
+  taille_precision: 1,20 m (confirmé par Rémi, 04/12/2026)
   taille_fin_cm: null
 premiere_apparition: CH_01
 graphisme:
@@ -65,11 +65,11 @@ Origine non renseignée. Appartient à l’ordre de la Faim Rassasiée.
 
 ## Description graphique
 
-Chalupestre moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
+Chalupestre de 1,20 m, moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
 
 ## Prompt graphique de référence
 
-Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chalupestre moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
+Illustration originale de fantasy picaresque italienne, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, détails de matières, vêtements usés, couleurs sourdes (encre #30261F, bordeaux #843A32, olive #546047, or ancien #AC8949). Respecter strictement le portrait de référence publié : visage, silhouette, costume et accessoires. Portrait en pied, personnage isolé, fond réellement transparent, sans décor, texte ni cadre. Ne pas embellir ou moderniser le personnage. Chalupestre de 1,20 m, moine de la Faim Rassasiée, pelage gris sombre, yeux jaune-vert, moustaches, silhouette ronde avec gros petit bedon bien visible sous la robe. Robe brune, capuche olive, corde à la taille, besace, cuillère, livre et motif de bol fumant selon la référence. Expression attentive, réfléchie et légèrement ironique. Ne pas l’amincir.
 
 ## Variantes et continuité
 
