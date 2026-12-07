@@ -90,7 +90,7 @@ Sources : les deux trames du chapitre V. L'ordre suit ces trames ; les scènes d
 | V.07 | Tito construit une cabane de livres ; réussite critique | Reconnaît Chez Gargantua dans une illustration de l'ancien temple de la Faim Rassasiée ; piste de la Marmite de Saint Glaude. |
 | V.08 | Consultation de Ronce Aînée, professeure de botanique | Oriente vers Humus, doyen de la Faculté de Paysagisme Arcanique et de Jardinage Nécromantique. |
 | V.09 | Au réfectoire, Destin demande un remplacement de professeur | Marée de Nuit réussit son cours sur la résurrection d'un guerrier vêtu de cuir dans une vache ; contenu exact oublié. |
-| V.10 | Consultation d'Humus | Conseille Belle-Mère la Bonne Fée (marraine de Sispéo) ou Ondine. |
+| V.10 | Consultation d'Humus | Conseille Belle-Mère la Bonne Fée (que Sispéo peut solliciter) ou Ondine. |
 | V.11 | Retour à la péniche ; discussion avec Dame Mystique | Hypothèses seulement : les elfes voudraient emprisonner les fées ; Destin craindrait la vengeance de Tarantasio. |
 | V.12 | Le lendemain, Hulc dénonce les Canailles | Arrestation sur la péniche ; détention à l'Académie en attendant la Chasse Royale. |
 | V.13 | Bagarre dans la cellule ; rencontre du Malebranche flûtiste | Tito contribue à imposer la clique ; bulle de silence résistante ; Marée de Nuit communique par dessins dans la poussière. Le flûtiste a entraîné les ratons hors de leur cité. |
