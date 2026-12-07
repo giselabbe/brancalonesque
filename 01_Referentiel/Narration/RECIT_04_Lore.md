@@ -45,7 +45,7 @@ Royaume d'État-lie, univers picaresque ; les héros forment une clique de Canai
 
 ### Continuité — formes humaines au bal de Saint-Glinglin
 
-Belle Mère transforme Psodia et Sispéo en humains le temps du bal. Sispéo apparaît comme un magnifique jeune homme mais garde sa voix éraillée et sa vulgarité. La scène où ses camarades le reconnaissent est une **reconstitution littéraire signalée**, non une citation de table. Ne pas en déduire de règle générale de métamorphose (Q108).
+Belle-Mère la Bonne Fée transforme Psodia et Sispéo en humains le temps du bal. Sispéo apparaît comme un magnifique jeune homme mais garde sa voix éraillée et sa vulgarité. La scène où ses camarades le reconnaissent est une **reconstitution littéraire signalée**, non une citation de table. Ne pas en déduire de règle générale de métamorphose (Q108). Convention narrative validée le 7 décembre 2026 : Sispéo, marionnette animée, possède une affinité avec toutes les Marraines la Bonne Fée et peut solliciter leurs services ; Carabosse est spécifiquement sa créatrice, distincte de Belle-Mère.
 
 ## 4. Magie, Féérie et histoire ancienne
 - D : réveil de Tarantasio, déchirure de la trame magique et disparition de l'Enfant ; Ondine raconte la guerre des Fées dite guerre de Saussisson/Sausisson (graphie à confirmer).
