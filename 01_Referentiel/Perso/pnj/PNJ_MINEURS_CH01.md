@@ -22,6 +22,32 @@ L'attribution des rôles des deux fées aux silhouettes n'est pas confirmée.
 
 Les deux autres membres disposent déjà de fiches individuelles : [Grand Alf Guiscard](PNJ_GRAND_ALF_GUISCARD.md) et [El Lessar](PNJ_EL_LESSAR.md). L'ordre sur la planche est repris de ces fiches.
 
+## PNJ restant à illustrer
+
+Inventaire tiré de la trame du chapitre I. Les entrées ci-dessous n'ont pas de modèle validé identifié ; elles ne constituent pas une commande systématique de portraits.
+
+| Personnage ou groupe | Passage | Besoin graphique |
+|---|---|---|
+| Sanchez | Prologue | Cuisinier du campement ; portrait facultatif. |
+| Autres compagnons du campement | Prologue | Figuration collective, sans individualisation nécessaire. |
+| Musiciens du Doux Fumet | § 2 et 8 | Planche collective de l'orchestre épuisé ; [fiche existante](PNJ_MUSICIENS_DOUX_FUMET.md). |
+| Clients, concurrents et spectateurs du gueuleton | § 3 | Figuration de taverne et de la bagarre. |
+| Assaillants du guet-apens de Sœur Cornelia | § 4 | Figuration ; nombre et apparences non documentés. |
+| Quatre porteurs disparus de l'Agneau | § 4–5 | Quatre petits squelettes dans le nid ; identification probable, aucun portrait vivant nécessaire. |
+| Ancêtres de Rouspète | § 6 | Gisants de la crypte, plutôt étude de décor que portraits. |
+| Chaterpillar | § 6 | Statue de chalupestre portant une pelle ; étude de statue. |
+| Squelettes de la crypte | § 6 | Adversaires anonymes ; ne pas les identifier aux ancêtres sans confirmation. |
+| Personnel des cuisines du château | § 8 | Figuration collective. |
+| Belle Mère la bonne fée | § 8 | Marraine de Sispéo ; déterminer si l'une des deux silhouettes déjà validées du bal lui correspond avant de créer un modèle supplémentaire. |
+| Nobles, bourgeois et prétendants du bal | § 8–9 | Figuration collective ; costumes de réception. |
+
+### Références à compléter dans les fiches individuelles
+
+- [Cracoucass](PNJ_CRACOUCASS.md) : vautour géant, aucune référence validée renseignée.
+- [Kali Moranes / Kali Jones](PNJ_KALI_MORANES.md) : aucune référence validée renseignée dans la fiche ; vérifier les éventuels portraits déjà produits avant toute nouvelle illustration.
+
+Le tavernier du Doux Fumet appartient aux cinq frères Vitalli : utiliser leur fiche collective plutôt que créer un nouveau personnage. Les variantes humaines de Psodia et Sispéo relèvent des fiches PJ, non du présent inventaire.
+
 ## Source narrative
 
 [Chapitre I — Sourcemolle](../../../02_Manuscrits/Trames/CH01_chapitre01_Sourcemolle_trame.md).
