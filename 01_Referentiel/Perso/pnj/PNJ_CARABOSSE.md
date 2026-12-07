@@ -32,6 +32,9 @@ graphisme:
     planche: null
     croquis: ../../../04_Illustrations/sources/croquis/Jeune aventurière steampunk en armure.png
 relations:
+- id: PJ_SISPEO
+  nature: créatrice et marraine féérique
+  evolution: []
 - id: PJ_TITO
   nature: transformation temporaire en nain lors du concours (souvenir à documenter)
   evolution: []
@@ -51,6 +54,8 @@ Fée acariâtre, à l'allure de motarde rebelle. Elle se distingue des autres f�
 ## Histoire personnelle
 
 Origine, âge exact et passé inconnus. Le référentiel narratif emploie la graphie Carrabsosse mais c'est une erreur à corriger : Carabosse est la graphie employée par l'autrice dans les échanges récents.
+
+Carabosse appartient aux Marraines la Bonne Fée et a donné vie à Sispéo. Au début de la campagne, celui-ci lui reproche sa laideur, de ne pas l'avoir transformé en petit garçon et de l'avoir arraché à son environnement natal. Elle est distincte de Belle-Mère la Bonne Fée, qui intervient à Sourcemolle. Convention narrative validée par l'autrice le 7 décembre 2026.
 
 ## Évolution pendant la campagne
 
