@@ -180,7 +180,7 @@
 
 ### CH01-ILL-25 — Belle-Mère donne un coup de baguette
 - **Priorité A · § 8 · Demi-page féerique.**
-- **Prompt :** Belle-Mère la Bonne Fée, marraine de Sispéo, intervient dans une pièce attenante aux cuisines ou dans un espace discret du château (lieu précis à confirmer). Psodia la ratone et Sispéo la marionnette sont sur le point de prendre une **apparence humaine provisoire** pour entrer au bal ; suggérer la transformation par des silhouettes ou un effet de tissu et de lumière, sans figer les traits exacts des variantes humaines non validées. Fée forte en personnalité, merveilleux teinté d'ironie. **Il s'agit de la marraine de Sispéo, ne pas confondre avec la fée qui présente Cendrillon.**
+- **Prompt :** Belle-Mère la Bonne Fée (fée acariâtre à lunettes, à gauche sur la planche validée), intervient dans une pièce attenante aux cuisines ou dans un espace discret du château (lieu précis à confirmer). Psodia la ratone et Sispéo la marionnette sont sur le point de prendre une **apparence humaine provisoire** pour entrer au bal ; suggérer la transformation par des silhouettes ou un effet de tissu et de lumière, sans figer les traits exacts des variantes humaines non validées. Fée forte en personnalité, merveilleux teinté d'ironie. **Sispéo peut solliciter toutes les Marraines la Bonne Fée ; ne pas confondre Belle-Mère avec Carabosse, sa créatrice. L'attribution du rôle de marraine de Cendrillon reste à confirmer.**
 - **Références :** `CH01-POR-11`, fiches Psodia et Sispéo ; palette féerie de la charte en usage ponctuel.
 
 ### CH01-ILL-38 — Le récital des faux musiciens
@@ -201,7 +201,7 @@
 ### CH01-ILL-27 — Deux fées pour un seul bal
 - **Priorité B · § 9 · Bandeau horizontal.**
 - **Prompt :** au sein d'une assemblée de nobles et de bourgeois, deux fées se querellent avec une véhémence peu digne d'une réception ; l'une accompagne une jeune fille élégante présentée comme Cendrillon, l'autre tente d'imposer son point de vue. Les Canailles assistent à la querelle sans en comprendre les enjeux. Saturation de gestes et robes au milieu de l'apparat défraîchi. **Ne pas révéler que Cendrillon est Rouspète avant minuit, ne pas identifier des factions féeriques ou parentés secrètes qui seront révélées plus tard.**
-- **Références :** modèles des deux marraines à confirmer ; Cendrillon apparence enchantée seulement.
+- **Références :** [planche validée des deux marraines](../Perso/pnj/PNJ_MINEURS_CH01.md) ; Cendrillon apparence enchantée seulement.
 
 ### CH01-ILL-28 — La présentation du beau Tâcheron
 - **Priorité B · § 9 · Demi-page.**
@@ -271,7 +271,7 @@ Les fiches et études ci-dessous servent à assurer la cohérence des scènes ; 
 | CH01-POR-08 | Vieille Rouspète | Femme très acariâtre ; **un seul visage** utilisé aussi pour la révélation à minuit. Apparence temporaire de Cendrillon à concevoir sans divulgâcher. |
 | CH01-POR-09 | Sœur Cornelia | Religieuse de Sainte Nitouche ; conserver même silhouette au Doux Fumet et au guet-apens. |
 | CH01-POR-10 | La Communauté de l'Agneau | Grand Alf Guiscard (Sylvain artificier), Gim Lee (nain), Gros Lars (Morgant), El Lessar/Grands Plats (cuisinier, même homme mystérieux à la pipe), Beau Romir (barbier). **Cinq** modèles distincts, équipement usé. |
-| CH01-POR-11 | Belle-Mère la Bonne Fée et la fée de Cendrillon | Deux modèles séparés ; liens et traits définitifs à confirmer. Ne pas anticiper leurs enjeux futurs. |
+| CH01-POR-11 | Belle-Mère la Bonne Fée et la fée aquatique | Planche validée : Belle-Mère à gauche, fée aquatique à droite. Rôle auprès de Cendrillon à confirmer. Ne pas anticiper leurs enjeux futurs. |
 | CH01-POR-12 | Casanabo | Nain séducteur, **escabeau** indissociable du personnage ; silhouette à définir. |
 | CH01-POR-13 | Cracoucass | Énorme vautour ; pouvoir emporter un cheval ; forme et plumage à fixer, **pas un griffon**. |
 | CH01-POR-14 | Agneau Unique | Petit agneau vivant, médaille « Unique » réservée à la maquette, bêlements suggérés par l'expression ; modèle stable jusqu'à sa mort. |
@@ -312,7 +312,7 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 ## Points à confirmer avant illustrations définitives
 
 - **Porteur de l'Agneau** lors de la découverte de l'invisibilité : « probablement Psodia » dans le récit, pas une certitude.
-- **Aspect des PNJ sans portrait validé**, notamment Tourette, Belle-Mère, Rouspète, Tâcheron, les cinq membres de la Communauté et le Cracoucass.
+- **Aspect des PNJ sans portrait validé**, notamment Tourette, Rouspète, Tâcheron, les cinq membres de la Communauté et le Cracoucass.
 - **Expédition de Sœur Cornelia** : assaillants, emplacement du piège et gestes précis non décrits ; ne pas en faire une bataille précisément documentée.
 - **Rouspète et sa clé** : raison du jardinage de Tito et lien de la vieille femme à la crypte inconnus ; ne pas construire une explication visuelle.
 - **Variantes humaines de Psodia et Sispéo** : leurs apparences exactes au bal ne sont pas établies.
