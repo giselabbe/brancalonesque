@@ -78,7 +78,7 @@ Les faux professeurs, incapables de convaincre les gardes quelques heures plus t
 
 ## 9. Du côté des fées
 
-Les Canailles consultent enfin Humus. Celui-ci leur apprend peu de choses sur la lignification, mais leur conseille de s'adresser à deux fées : Belle-Mère la Bonne Fée, marraine de Sispéo, ou Ondine, la fée dont Tito est amoureux.
+Les Canailles consultent enfin Humus. Celui-ci leur apprend peu de choses sur la lignification, mais leur conseille de s'adresser à deux fées : Belle-Mère la Bonne Fée, que Sispéo peut solliciter grâce à son affinité avec les Marraines, ou Ondine, la fée dont Tito est amoureux.
 
 ## 10. Les inquiétudes de Dame Mystique
 
