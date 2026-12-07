@@ -457,11 +457,11 @@ Cette opération est quelque peu inutile, puisque l'accès des cuisines se trouv
 
 Les deux compagnons parviennent néanmoins à entrer.
 
-### L'intervention de la marraine de Sispéo
+### L'intervention de Belle-Mère la Bonne Fée
 
 Sispéo considère cependant que leur présence risque de devenir suspecte.
 
-Il décide de faire appel à sa marraine féérique, Belle Mère la bonne fée.Il lui demande de transformer provisoirement son apparence et celle de Psodia afin qu'ils puissent participer au bal sans attirer l'attention.
+Grâce à son affinité avec les Marraines la Bonne Fée, il décide de faire appel à Belle-Mère la Bonne Fée. Il lui demande de transformer provisoirement son apparence et celle de Psodia afin qu'ils puissent participer au bal sans attirer l'attention.
 
 La magie opère.
 
@@ -505,7 +505,7 @@ La ratonne, qui ne manifeste aucun intérêt pour ses avances, s'efforce de le r
 
 ### La querelle des marraines
 
-Deux fées sont également présentes dans la salle.
+Deux fées sont également présentes dans la salle : Belle-Mère la Bonne Fée et une fée aquatique dont le nom demeure inconnu.
 
 Elles se disputent violemment.
 
