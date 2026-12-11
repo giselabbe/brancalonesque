@@ -107,4 +107,4 @@ Carabosse le transforme en nain passe-partout pour éviter sa mère ; odeur et d
 
 ## Témoignage de Rémi — 11 décembre 2026
 
-Rémi se souvient d'un combat contre un élémentaire de fromage après une compétition fromagère : la troupe manque d'être balayée, mais le sacrifice de Tito la sauve ; Tito survit de justesse. Chapitre et circonstances à confirmer, sans assimilation au combat contre l'élémentaire de viande de Croc Chef.
+Rémi se souvient d'un combat contre un élémentaire de fromage après une compétition fromagère : la troupe manque d'être balayée, mais le sacrifice de Tito la sauve ; Tito survit de justesse. Ce souvenir relève d'un interlude officiel non poursuivi, exclu du récit du livre par décision de Thierry et de l'autrice. À conserver uniquement comme souvenir de table, sans assimilation à Croc Chef.

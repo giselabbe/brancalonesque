@@ -146,3 +146,7 @@ Pour les illustrations, respecter l'état des personnages, les objets acquis et 
 - Bocal : fragments d'âme sous forme de babioles, dont coquillage et mouche de pêche volés par Personne ; retour de ces deux objets non établi.
 - Panini porte la conscience principale de l'Enfant ; Perdita et les autres enfants portent des fragments. Rituel sur l'île centrale d'Ekarolfe : Uncino devient Père Ternel, sort de Ternus inconnu. Ne pas affirmer de duel observé.
 - Liens féeriques : un point d'inspiration quotidien par PJ ; Marée de Nuit lié à Monaciello (graphie à confirmer).
+
+## Fromages AlteMand — provisions de voyage
+
+Lot remporté lors d'un autre concours culinaire (interlude officiel non poursuivi, exclu du récit). Cubes de fromage peu savoureux, faciles à empiler et à ranger. Les Canailles les consomment en dépannage lorsqu'elles n'ont rien d'autre à manger pendant leurs voyages. Aucun trajet précis ni quantité ne sont établis. Détail de continuité utilisable ponctuellement, sans raconter le concours. Source : précision de l'autrice, 11/12/2026.

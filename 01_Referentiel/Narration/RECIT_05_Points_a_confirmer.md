@@ -204,7 +204,7 @@ Les versions Git permettent de conserver l'historique ; ne pas laisser une ancie
 
 ## Compléments — témoignage de Rémi (11/12/2026)
 
-- Identifier et situer le combat contre l'élémentaire de fromage (Tito sauve la troupe et survit de justesse), distinct dans les souvenirs du combat contre l'élémentaire de viande de Croc Chef ; vérifier s'il s'agit de deux événements.
+- Résolu : le combat contre l'élémentaire de fromage appartient à un autre concours, interlude officiel non poursuivi et exclu du récit par décision de Thierry et de l'autrice. Seul le lot de fromages AlteMand reste dans la continuité narrative.
 - Identifier l'autre moine mort face à un élémentaire de nourriture ; ne pas l'assimiler à Padre Cosma sans preuve.
 - Confirmer la graphie Monaciello / Monacello / Monachello, l'épreuve des lasagnes de polenta et les circonstances de la mort de Bombance.
 - Dernier vœu de Marée de Nuit précisé : reconstruire l'ordre et accueillir les affamés ; réalisation concrète inconnue. Les autres questions communes restent ouvertes.
