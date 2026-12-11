@@ -64,3 +64,7 @@ SPOILER FINAL — après avoir pris la place du Père Ternel : homme aux longs c
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
 ![Référence originale du MJ](../../../04_Illustrations/ATELIER/dessins_mj/PNJ_UNCINO_FINAL_REF.jpg)
+
+## Témoignage de Rémi — 11 décembre 2026
+
+Marée de Nuit soutenait Uncino pour succéder au Père Ternel, ne pouvant pardonner le mal fait par l'Enfant. Ce motif personnel ne préjuge pas de celui des autres Canailles.

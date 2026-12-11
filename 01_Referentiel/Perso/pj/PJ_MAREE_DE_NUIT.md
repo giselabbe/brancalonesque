@@ -31,7 +31,7 @@ relations:
   evolution: []
 statut_fiche: a_valider
 genre: masculin
-derniere_apparition: CH_06
+derniere_apparition: CH_08
 statut_vital: vivant
 variantes: []
 ---
@@ -44,7 +44,9 @@ Moine de la Faim Rassasiée, érudit, observateur et réfléchi, avec une expres
 
 ## Histoire personnelle
 
-Origine non renseignée. Appartient à l’ordre de la Faim Rassasiée.
+Lieu d'origine non renseigné. Moine et cuisinier de l’ordre de la Faim Rassasiée, dont la devise proposée par Rémi est « Point de faim que nous ne comblerons ! ». Sa conviction : « Le monde irait mieux le ventre plein ! ».
+
+Selon Rémi, le Monaciello lui parle depuis l'enfance ; il le prenait pour un ami imaginaire. Averti par lui lors d'une attaque nocturne du monastère, Marée de Nuit s'enfuit, laissant le bâtiment brûler et croyant ses frères perdus. Aventurier maladroit à ses débuts, il rejoint ensuite la troupe.
 
 ## Évolution pendant la campagne
 
@@ -56,7 +58,7 @@ Origine non renseignée. Appartient à l’ordre de la Faim Rassasiée.
 - **CH_05 — La résurrection en milieu bovin** : À la demande du guiscard Destin, remplace un professeur absent et dispense avec succès un cours magistral sur la question : « Si on lance un sort de résurrection à un guerrier vêtu d'une veste en cuir, revient-il à la vie DANS une vache ? » Le contenu exact de sa démonstration n'est pas retrouvé.
 - **CH_05 — Les geôles de Sibara** : Après plusieurs tentatives infructueuses pour dissiper la bulle de silence du Malebranche flûtiste, trouve le moyen de communiquer avec lui par des dessins tracés dans la poussière du sol. Cette conversation éclaire l'exode des ratons de Pandosia.
 - **CH_05 — Pandosia** : Participe à l'expédition et à la libération de Quenotte avec les Canailles. Dans la reconstitution littéraire, c'est lui qui fait le rapprochement décisif entre les machines à polir et le Liber Vetillæ (« Bon sang, mais c'est bien sûr ! », choix de la joueuse, Q511). Combat les golems tandis que Psodia polit la statuette, puis participe à l'affrontement collectif contre les cinq elfes (Q515).
-- **CH_05 — Croc Chef** : Apprend qu'un concours culinaire est organisé à Sibara, avec une marmite magique comme premier prix. S'engage à y participer, dans le cadre de sa quête pour le père Bombance. L'identité du prix n'est pas encore confirmée.
+- **CH_05 — Croc Chef** : Apprend qu'un concours culinaire est organisé à Sibara, avec une marmite magique comme premier prix. S'engage à y participer, dans le cadre de sa quête pour le père Bombance. Le chapitre VI confirme qu'il s'agit de la Marmite de Saint Glaude.
 - **CH_06 — Suite à documenter** : Concours culinaire et quête de la marmite de Saint Glaude. Une herbe poussant chez les elfes sert à nettoyer la Marmite ; nom exact et moment de récupération à confirmer (Q502).
 
 ## Références visuelles
@@ -90,3 +92,11 @@ Conserver la silhouette ronde et les accessoires de la référence. Aucune nouve
 ## Continuité — chapitre VI Croc Chef (trame relue)
 
 Chef de 50 Nuances de Brie ; gagne les trois épreuves (secondo ex æquo avec Ortie et le Rock). Reconnaît Monaciello ; récupère la Marmite encrassée. Bombance meurt ; quête non achevée.
+
+## Témoignage de Rémi — 11 décembre 2026
+
+- Apprécie tous ses compagnons. Sa soupe aux choux est célèbre ; il se souvient aussi de lasagnes de polenta préparées pour impressionner la patronne de Chez Gargantua (épreuve inconnue).
+- Le Monaciello, lié à la marmite et enchaîné par la patronne, retrouve après cet arc son rôle de conseiller occasionnel ; il reste son compagnon féerique jusqu'à la fin.
+- CH_06 bis et épilogue : la marmite est restaurée et sert à nourrir les réfugiés, selon les trames.
+- CH_08 : favorable à Uncino, car il ne pardonne pas le mal fait par l'Enfant. Dernier moine de son ordre selon Rémi, il souhaite reconstruire le monastère et accueillir les affamés grâce à la soupe inépuisable. L'avenir concret reste inconnu.
+- Rémi se souvient d'un autre frère mort face à un élémentaire de nourriture et d'un combat contre un élémentaire de fromage où Tito sauve la troupe de justesse. Nom, date et circonstances à recouper ; ne pas confondre avec l'élémentaire de viande du chapitre VI.

@@ -70,3 +70,7 @@ Portrait en pied, fantasy picaresque italienne, encre fine et aquarelle texturé
 ## Continuité — chapitre VI Croc Chef (trame relue)
 
 Meurt lors du combat final de Croc Chef ; circonstances précises Q611.
+
+## Témoignage de Rémi — 11 décembre 2026
+
+Rémi confirme la mort de Bombance lors de l'affrontement autour de la marmite. Il rapporte qu'un autre frère de la Faim Rassasiée est mort face à un élémentaire de nourriture, sans retrouver son nom. Ne pas identifier ce frère à Bombance ni à Padre Cosma sans confirmation. Les circonstances précises de la mort de Bombance restent ouvertes.

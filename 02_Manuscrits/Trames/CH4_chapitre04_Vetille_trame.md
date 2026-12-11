@@ -432,3 +432,7 @@ supposition comme un fait.
 ======================================================================
 FIN DU DOCUMENT
 ======================================================================
+
+## Complément de source — témoignage de Rémi (11/12/2026)
+
+La rencontre avec Bombance prend un relief particulier : Marée de Nuit avait fui son monastère incendié après l'avertissement nocturne du Monaciello, son compagnon depuis l'enfance, et croyait ses frères morts. Ce passé est rapporté par le joueur ; le moment où il a été raconté aux autres Canailles n'est pas établi. Devise proposée de l'ordre : « Point de faim que nous ne comblerons ! ».

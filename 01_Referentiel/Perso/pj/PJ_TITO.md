@@ -104,3 +104,7 @@ Croissance : 200 à 250 cm. Après la croissance, représenter la cotte de maill
 ## Continuité — chapitre VI Croc Chef (trame relue)
 
 Carabosse le transforme en nain passe-partout pour éviter sa mère ; odeur et durée à confirmer. Pollicino révèle que son père ogre a dévoré ses propres enfants après échange des coiffes ; sa mère a tenté de l’en empêcher. Survie et fuite à préciser (Q603, Q609). Variante graphique : croquis existant, non portrait définitif.
+
+## Témoignage de Rémi — 11 décembre 2026
+
+Rémi se souvient d'un combat contre un élémentaire de fromage après une compétition fromagère : la troupe manque d'être balayée, mais le sacrifice de Tito la sauve ; Tito survit de justesse. Chapitre et circonstances à confirmer, sans assimilation au combat contre l'élémentaire de viande de Croc Chef.

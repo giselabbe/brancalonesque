@@ -177,3 +177,10 @@ La quête de Marée de Nuit n'est donc pas encore terminée.
 - Le Monaciello poussant la Marmite de Saint Glaude sur son chariot.
 - La fée prisonnière de la sucrière.
 - L'élémentaire de viande et de graisse.
+
+## Complément de source — témoignage de Rémi (11/12/2026)
+
+- Q605 : Rémi nomme le compagnon « Monacello » ; conserver provisoirement la graphie Monaciello de la trame. Il le connaît depuis l'enfance et rapporte qu'il était enchaîné par la patronne.
+- Q608 : lasagnes de polenta préparées pour impressionner la patronne ; épreuve non retrouvée.
+- Q611 : décès de Bombance confirmé par Rémi ; marmite corrompue et utilisée pour préparer de la viande humaine selon son souvenir. Le Monaciello redevient ensuite son compagnon et conseiller occasionnel.
+- À recouper séparément : Rémi se souvient d'un élémentaire de fromage après une compétition fromagère et du sacrifice salvateur de Tito, survivant de justesse. Il évoque aussi un autre moine mort face à un élémentaire de nourriture. Ne pas remplacer l'élémentaire de viande attesté dans cette trame ni situer ces souvenirs ici sans confirmation.

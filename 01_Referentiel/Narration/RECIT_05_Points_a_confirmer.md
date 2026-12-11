@@ -201,3 +201,10 @@ Les versions Git permettent de conserver l'historique ; ne pas laisser une ancie
 - [ ] Q802 — Exaucement des cinq vœux, durée supplémentaire de Psodia, retour de Sispéo, aide de Marée de Nuit, éventuels adieux.
 - [ ] Q803 — Sort de Ternus inconnu ; éviction simple = hypothèse de la clique. Devenir des fées et de Nuance.
 - [ ] Q804 — Graphie Ekarolfe, illustration du cygne géant et de la cité, caractéristiques exactes du cygne si utiles.
+
+## Compléments — témoignage de Rémi (11/12/2026)
+
+- Identifier et situer le combat contre l'élémentaire de fromage (Tito sauve la troupe et survit de justesse), distinct dans les souvenirs du combat contre l'élémentaire de viande de Croc Chef ; vérifier s'il s'agit de deux événements.
+- Identifier l'autre moine mort face à un élémentaire de nourriture ; ne pas l'assimiler à Padre Cosma sans preuve.
+- Confirmer la graphie Monaciello / Monacello / Monachello, l'épreuve des lasagnes de polenta et les circonstances de la mort de Bombance.
+- Dernier vœu de Marée de Nuit précisé : reconstruire l'ordre et accueillir les affamés ; réalisation concrète inconnue. Les autres questions communes restent ouvertes.

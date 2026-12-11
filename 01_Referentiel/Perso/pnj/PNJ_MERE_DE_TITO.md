@@ -60,3 +60,7 @@ Portrait ou planche à définir selon l'importance du personnage dans les illust
 ## Continuité — chapitre VI Croc Chef (trame relue)
 
 Tito la croit dévoreuse d’enfants ; le récit de Pollicino indique qu’elle tenta d’empêcher son époux de dévorer ses propres enfants. Devenir après le concours inconnu.
+
+## Témoignage de Rémi — 11 décembre 2026
+
+Selon Rémi, la patronne de Chez Gargantua maintenait le Monaciello enchaîné ; la marmite de Saint Glaude avait été corrompue et utilisée pour préparer de la viande humaine. Marée de Nuit se souvient avoir préparé des lasagnes de polenta pour impressionner la patronne. Ne pas en déduire de circonstances supplémentaires ni l'épreuve exacte.

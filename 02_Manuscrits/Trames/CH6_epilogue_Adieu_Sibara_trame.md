@@ -51,3 +51,7 @@ Les dessins de Perdita permettent au Port-Trop-Loin de rejoindre son île. La p�
 [Q517 : une représentation visuelle suffit dans ce cas ; ne pas généraliser à toutes les images ou destinations. Présence de Perdita à bord et modalités exactes du voyage à confirmer.]
 
 *Fin de l'arc de Sibara. Suite : [chapitre VII — L'île des Enfants perdus](CH7_chapitre07_Ile_des_enfants_perdus_trame.md).*
+
+## Complément de source — témoignage de Rémi (11/12/2026)
+
+La soupe aux choux de l'ordre, déjà réputée pour son fumet, l'est davantage après la récupération de la relique. Le Monaciello retrouve son rôle de compagnon presque imaginaire et de conseiller occasionnel. Le dernier vœu de Marée de Nuit (chapitre VIII) précise la destination souhaitée de la marmite : nourrir les affamés dans le monastère reconstruit.
