@@ -1,13 +1,22 @@
 # Organisation des illustrations
 
-Une référence définit le personnage. Une illustration le met en scène. Une source documente son origine graphique.
+Une référence définit le personnage ; une illustration le met en scène ; une source documente son origine. Le style graphique ne détermine pas le classement.
 
-- `sources/mj` : images originales du MJ.
-- `sources/croquis` : études et croquis.
-- `references/pj`, `references/pnj`, `references/technique` : canon graphique validé ; suffixe `_REF` pour les portraits.
-- `references/lieux`, `references/objets` : à créer au besoin.
-- `editions/personnages/pj`, `editions/personnages/pnj` : portraits éditoriaux, sans suffixe `_REF`.
-- `editions/narratives/CH_XX` : scènes destinées au livre.
-- `editions/ornements` : décoration éditoriale.
+| Dossier | Usage |
+|---|---|
+| `references/pj`, `references/pnj` | Portraits et références graphiques canoniques, y compris les groupes de PNJ |
+| `references/pj/variantes`, `references/pnj/variantes` | Variantes de référence établies : expressions, tenues, transformations |
+| `references/technique` | Planches d'échelles et références techniques |
+| `personnages/pj`, `personnages/pnj` | Portraits éditoriaux, sans implication de validation définitive |
+| `narratives/CH_XX` | Scènes du recueil classées par chapitre ; CH_00 = ouverture |
+| `narratives/CH_XX/essais` | Versions de travail d'une scène narrative |
+| `essais/personnages/pj/ID`, `essais/personnages/pnj/ID` | Variantes provisoires et recherches, regroupées par personnage |
+| `essais/ornements` | Recherches décoratives |
+| `sources/mj`, `sources/croquis` | Sources originales du MJ, croquis et études d'origine |
+| `a_trier` | Images dont le statut ou le sujet reste à confirmer |
 
-Le style (enluminure, aquarelle, etc.) ne détermine pas le classement. Une illustration ne devient référence qu'après validation explicite. Les dossiers vides seront créés au premier fichier.
+Une variante ne devient référence qu'après validation explicite. Ne pas supprimer les essais et ne pas dupliquer les images pour les classer. Les liens doivent pointer vers les emplacements réels. Créer les dossiers au besoin (Git ne conserve pas les dossiers vides).
+
+## Archivage
+
+La fiche de la Clique en marche est dans [narratives/CH_00/ILL_001_La_Clique.md](narratives/CH_00/ILL_001_La_Clique.md). Le PNG final original reste à déposer depuis la conversation du 29 novembre 2026 ; ne pas le remplacer par une génération différente sans validation.

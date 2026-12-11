@@ -26,7 +26,7 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/pj/PJ_TITO_REF.png
-    variante: ../../../04_Illustrations/references/pj/PJ_TITO_VAR_REF.png
+    variante: ../../../04_Illustrations/references/pj/variantes/PJ_TITO_VAR_REF.png
     planche: null
 relations:
 - id: PJ_PSODIA
@@ -70,7 +70,7 @@ Origine non précisée. Sa mère est la patronne de Chez Gargantua ; les soupço
 
 ![Tito — portrait](../../../04_Illustrations/references/pj/PJ_TITO_REF.png)
 
-![Tito — variante](../../../04_Illustrations/references/pj/PJ_TITO_VAR_REF.png)
+![Tito — variante](../../../04_Illustrations/references/pj/variantes/PJ_TITO_VAR_REF.png)
 
 ## Description graphique
 
