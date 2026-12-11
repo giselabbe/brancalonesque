@@ -6,6 +6,8 @@
 
 Les Canailles apprennent qu'un grand concours de cuisine, Croc Chef, est organisé à Sibara. Le premier prix est précisément la Marmite de Saint Glaude, que le père Bombance a chargé Marée de Nuit de retrouver. Capable de produire de la soupe aux choux à volonté, elle constitue un enjeu autrement plus important qu'un simple trophée gastronomique.
 
+[Rappel narratif autorisé par l'autrice, 11/12/2026 : la clique s'était déjà illustrée en remportant — presque sans tricher — un concours de mangeaille terminé par un combat contre un élémentaire de fromage. Elle en avait rapporté des fromages AlteMand, cubes peu savoureux mais faciles à empiler et à ranger. Évoquer cet épisode comme un souvenir bref, sans raconter l'interlude officiel ni en faire un chapitre.]
+
 Seuls cinq restaurants pourront participer au concours. Les Canailles doivent donc passer une sélection.
 
 Au retour de la forêt de vétille, elles entreprennent d'aménager leur péniche, encore en cale sèche, en restaurant. Elles possèdent déjà une cuisine acquise lors d'une précédente montée de niveau et demandent à Guiseppe et à son fils de fabriquer le mobilier.

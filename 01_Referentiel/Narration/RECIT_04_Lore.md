@@ -150,3 +150,5 @@ Pour les illustrations, respecter l'état des personnages, les objets acquis et 
 ## Fromages AlteMand — provisions de voyage
 
 Lot remporté lors d'un autre concours culinaire (interlude officiel non poursuivi, exclu du récit). Cubes de fromage peu savoureux, faciles à empiler et à ranger. Les Canailles les consomment en dépannage lorsqu'elles n'ont rien d'autre à manger pendant leurs voyages. Aucun trajet précis ni quantité ne sont établis. Détail de continuité utilisable ponctuellement, sans raconter le concours. Source : précision de l'autrice, 11/12/2026.
+
+Précision éditoriale (11/12/2026) : le concours antérieur peut être évoqué brièvement comme souvenir (victoire presque sans tricher, combat contre un élémentaire de fromage), notamment en ouverture de Croc Chef. L'interlude lui-même reste hors récit. Les AlteMand peuvent servir de gag récurrent : provisions à bord, repas de dépannage en voyage, éventuelle distribution au camp de réfugiés. Ces emplacements sont des propositions de rédaction, non des scènes attestées individuellement.
