@@ -22,7 +22,7 @@ Planche de référence : [échelle collective](../../references/technique/03_REF
 | Personnage | Taille indicative | Placement |
 |---|---:|---|
 | Psodia | 1 m | Premier plan, gauche |
-| Marée de Nuit | 0,90 m | Premier plan, centre |
+| Marée de Nuit | 1,20 m | Premier plan, centre |
 | Sispéo | 0,90 m | Premier plan, droite |
 | Personne | 1,70 m | Arrière-plan, gauche |
 | Tito (début) | 2 m | Arrière-plan, droite |

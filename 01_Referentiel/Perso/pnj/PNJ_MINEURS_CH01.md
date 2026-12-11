@@ -6,9 +6,9 @@ Registre de continuité graphique : personnages sans fiche individuelle et varia
 
 | Personnage | Illustration validée | Repère |
 |---|---|---|
-| Belle-Mère la Bonne Fée | [Planche des deux fées](../../../04_Illustrations/personnages/pnj/F%C3%A9es%20qui%20se%20disputent%20au%20bal%20de%20sourcemolle.png) | À gauche ; fée acariâtre à lunettes. Transforme Psodia et Sispéo en humains. |
-| Fée aquatique du bal | [Planche des deux fées](../../../04_Illustrations/personnages/pnj/F%C3%A9es%20qui%20se%20disputent%20au%20bal%20de%20sourcemolle.png) | À droite. |
-| Fausse Cendrillon | [Portrait validé](../../../04_Illustrations/personnages/pnj/Cendrillon%20raffin%C3%A9e%20au%20sourire%20malicieux.png) | Apparence enchantée de la [Vieille Rouspète](PNJ_VIEILLE_ROUSPETE.md), avant minuit. |
+| Belle-Mère la Bonne Fée | [Planche des deux fées](../../../04_Illustrations/ATELIER/pnj/F%C3%A9es%20qui%20se%20disputent%20au%20bal%20de%20sourcemolle.png) | À gauche ; fée acariâtre à lunettes. Transforme Psodia et Sispéo en humains. |
+| Fée aquatique du bal | [Planche des deux fées](../../../04_Illustrations/ATELIER/pnj/F%C3%A9es%20qui%20se%20disputent%20au%20bal%20de%20sourcemolle.png) | À droite. |
+| Fausse Cendrillon | [Portrait validé](../../../04_Illustrations/ATELIER/pnj/Cendrillon%20raffin%C3%A9e%20au%20sourire%20malicieux.png) | Apparence enchantée de la [Vieille Rouspète](PNJ_VIEILLE_ROUSPETE.md), avant minuit. |
 
 Belle-Mère est distincte de [Carabosse](PNJ_CARABOSSE.md), créatrice de Sispéo. Sispéo peut solliciter toutes les Marraines la Bonne Fée. L'identité de la fée aquatique et les enjeux de la dispute restent inconnus. Convention narrative validée par l'autrice le 7 décembre 2026.
 

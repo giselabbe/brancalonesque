@@ -28,7 +28,7 @@ graphisme:
   references:
     portrait: ../../../04_Illustrations/references/pnj/PNJ_QUENOTTE_REF.png
     planche: null
-    croquis: ../../../04_Illustrations/sources/croquis/Souris fée couronnée aux ailes translucides-5.png
+    croquis: ../../../04_Illustrations/ATELIER/croquis_originaux/Souris fée couronnée aux ailes translucides-5.png
 relations:
 - id: PJ_PSODIA
   nature: porteuse de sa baguette et participante à sa libération
@@ -66,7 +66,7 @@ Après sa libération de la statuette, Quenotte transforme le Malebranche flûti
 
 ## Références visuelles
 
-![Croquis préparatoire](../../../04_Illustrations/sources/croquis/Souris%20f%C3%A9e%20couronn%C3%A9e%20aux%20ailes%20translucides-5.png)
+![Croquis préparatoire](../../../04_Illustrations/ATELIER/croquis_originaux/Souris%20f%C3%A9e%20couronn%C3%A9e%20aux%20ailes%20translucides-5.png)
 
 Portrait retravaillé validé par l'autrice le 25/11/2026 : PNJ_QUENOTTE_REF.png publié.
 

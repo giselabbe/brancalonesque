@@ -23,9 +23,9 @@ premiere_apparition: null
 graphisme:
   statut: reference_mj_disponible
   references:
-    portrait: ../../../04_Illustrations/sources/mj/PNJ_NUANCE_MJ_REF.jpg
+    portrait: ../../../04_Illustrations/ATELIER/dessins_mj/PNJ_NUANCE_MJ_REF.jpg
     planche: null
-    croquis: ../../../04_Illustrations/sources/croquis/Esprit des eaux aux cheveux ondoyants.png
+    croquis: ../../../04_Illustrations/ATELIER/croquis_originaux/Esprit des eaux aux cheveux ondoyants.png
 relations:
 - id: PNJ_MAMAN
   nature: ancienne figure de proue de la péniche
@@ -55,7 +55,7 @@ La libération de Nuance est distincte du réveil de la péniche elle-même (V.2
 
 ## Références visuelles
 
-![Nuance — croquis de référence](../../../04_Illustrations/sources/croquis/Esprit%20des%20eaux%20aux%20cheveux%20ondoyants.png)
+![Nuance — croquis de référence](../../../04_Illustrations/ATELIER/croquis_originaux/Esprit%20des%20eaux%20aux%20cheveux%20ondoyants.png)
 
 Choix du croquis confirmé par l'autrice. Référence originale du MJ disponible ; portrait définitif harmonisé et planche des variantes à produire.
 
@@ -98,4 +98,4 @@ Chevelure longue vert émeraude, buste féminin vêtu d'un corset végétal vert
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_NUANCE_MJ_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/ATELIER/dessins_mj/PNJ_NUANCE_MJ_REF.jpg)

@@ -175,19 +175,19 @@ Répertoire : [04_Illustrations/references/](../04_Illustrations/references/).
 
 Anciennes planches complémentaires : retirées du dépôt ; utiliser les portraits de référence actuels.
 
-Autres références : [échelle de la clique](../04_Illustrations/references/technique/REF_03_Clique_Echelle.png), [Ondine](../04_Illustrations/sources/mj/PNJ_ONDINE.jpg), [reine des elfes](../04_Illustrations/sources/mj/PNJ_REINE_DES_ELFES.jpg), [croquis](../04_Illustrations/sources/croquis/).
+Autres références : [échelle de la clique](../04_Illustrations/references/technique/REF_03_Clique_Echelle.png), [Ondine](../04_Illustrations/ATELIER/dessins_mj/PNJ_ONDINE.jpg), [reine des elfes](../04_Illustrations/ATELIER/dessins_mj/PNJ_REINE_DES_ELFES.jpg), [croquis](../04_Illustrations/ATELIER/croquis_originaux/).
 
 ### Références originales du MJ — lot du 28 novembre 2026
 
 | Sujet | Référence originale MJ |
 |---|---|
-| Nuance | [Image](../04_Illustrations/sources/mj/PNJ_NUANCE_MJ_REF.jpg) |
-| Panini | [Image](../04_Illustrations/sources/mj/PNJ_PANINI_REF.jpg) |
-| Uncino (spoiler final) | [Image](../04_Illustrations/sources/mj/PNJ_UNCINO_FINAL_REF.jpg) |
-| Padre Cosma | [Image](../04_Illustrations/sources/mj/PNJ_PADRE_COSMA_REF.jpg) |
-| Maïale | [Image](../04_Illustrations/sources/mj/PNJ_MAIALE_REF.jpg) |
-| Chevalier Spiroulin | [Image](../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
-| Fils maudit de Crochet et Méliane | [Image](../04_Illustrations/sources/mj/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
+| Nuance | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_NUANCE_MJ_REF.jpg) |
+| Panini | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_PANINI_REF.jpg) |
+| Uncino (spoiler final) | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_UNCINO_FINAL_REF.jpg) |
+| Padre Cosma | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_PADRE_COSMA_REF.jpg) |
+| Maïale | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_MAIALE_REF.jpg) |
+| Chevalier Spiroulin | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
+| Fils maudit de Crochet et Méliane | [Image](../04_Illustrations/ATELIER/dessins_mj/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
 | Rosso et Isabella (sans fiche) | Source non présente dans le dépôt |
 | Fée non identifiée | Source non présente dans le dépôt |
 | Scanzona (identification à confirmer) | Source non présente dans le dépôt |

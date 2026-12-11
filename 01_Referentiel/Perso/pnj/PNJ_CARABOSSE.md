@@ -30,7 +30,7 @@ graphisme:
   references:
     portrait: ../../../04_Illustrations/references/pnj/PNJ_CARABOSSE_REF.png
     planche: null
-    croquis: ../../../04_Illustrations/sources/croquis/Jeune aventurière steampunk en armure.png
+    croquis: ../../../04_Illustrations/a_trier/Jeune aventurière steampunk en armure.png
 relations:
 - id: PJ_SISPEO
   nature: créatrice et marraine féérique
@@ -63,7 +63,7 @@ Carabosse appartient aux Marraines la Bonne Fée et a donné vie à Sispéo. Au 
 
 ## Références visuelles
 
-![Croquis steampunk initial](../../../04_Illustrations/sources/croquis/Jeune%20aventuri%C3%A8re%20steampunk%20en%20armure.png)
+![Croquis steampunk initial](../../../04_Illustrations/a_trier/Jeune%20aventuri%C3%A8re%20steampunk%20en%20armure.png)
 
 ![Carabosse — portrait validé](../../../04_Illustrations/references/pnj/PNJ_CARABOSSE_REF.png)
 

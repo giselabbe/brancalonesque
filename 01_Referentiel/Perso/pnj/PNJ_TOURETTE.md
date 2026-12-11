@@ -28,7 +28,7 @@ graphisme:
   references:
     portrait: null
     planche: ../../../04_Illustrations/references/pnj/PNJ_TOURETTE_REF.png
-    croquis: ../../../04_Illustrations/sources/croquis/Fée baroque au goblet mousseux.png
+    croquis: ../../../04_Illustrations/ATELIER/croquis_originaux/Fée baroque au goblet mousseux.png
 relations:
 - id: PNJ_DAME_MYSTIQUE
   nature: condottière de la compagnie
@@ -77,7 +77,7 @@ Originaire de Palla in Corso, Tourette est la gardienne d'un bosquet du bois de 
 
 ## Références visuelles
 
-![Tourette guérie — croquis](../../../04_Illustrations/sources/croquis/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png)
+![Tourette guérie — croquis](../../../04_Illustrations/ATELIER/croquis_originaux/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png)
 
 Identification du croquis comme Tourette guérie confirmée par l'autrice le 25/11/2026. Planche des trois variantes validée le 29/11/2026 : `../../../04_Illustrations/references/pnj/PNJ_TOURETTE_REF.png` (publiée).
 

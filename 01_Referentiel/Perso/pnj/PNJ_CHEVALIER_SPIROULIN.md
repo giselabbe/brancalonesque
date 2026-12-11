@@ -24,7 +24,7 @@ graphisme:
   statut: valide
   references:
     portrait: ../../../04_Illustrations/references/pnj/PNJ_CHEVALIER_SPIROULIN_REF.png
-    inspiration: ../../../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg
+    inspiration: ../../../04_Illustrations/ATELIER/dessins_mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -72,4 +72,4 @@ Cheveux bruns mi-longs, yeux bleus, moustache recourbée et barbiche, casque mé
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/ATELIER/dessins_mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg)

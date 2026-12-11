@@ -21,7 +21,7 @@ premiere_apparition: null
 graphisme:
   statut: reference_mj_disponible
   references:
-    portrait: ../../../04_Illustrations/sources/mj/PNJ_PANINI_REF.jpg
+    portrait: ../../../04_Illustrations/ATELIER/dessins_mj/PNJ_PANINI_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -63,4 +63,4 @@ PNJ du chapitre VII, L’Île des enfants perdus. Jeune garçon aux cheveux blon
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_PANINI_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/ATELIER/dessins_mj/PNJ_PANINI_REF.jpg)

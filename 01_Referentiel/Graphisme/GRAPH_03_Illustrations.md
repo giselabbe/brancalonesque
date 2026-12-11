@@ -48,13 +48,13 @@ Fiche : ID / document source / description / prompt / usage / statut.
 
 | Sujet | Référence originale MJ |
 |---|---|
-| Nuance | [Image](../../04_Illustrations/sources/mj/PNJ_NUANCE_MJ_REF.jpg) |
-| Panini | [Image](../../04_Illustrations/sources/mj/PNJ_PANINI_REF.jpg) |
-| Uncino (spoiler final) | [Image](../../04_Illustrations/sources/mj/PNJ_UNCINO_FINAL_REF.jpg) |
-| Padre Cosma | [Image](../../04_Illustrations/sources/mj/PNJ_PADRE_COSMA_REF.jpg) |
-| Maïale | [Image](../../04_Illustrations/sources/mj/PNJ_MAIALE_REF.jpg) |
-| Chevalier Spiroulin | [Image](../../04_Illustrations/sources/mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
-| Fils maudit de Crochet et Méliane | [Image](../../04_Illustrations/sources/mj/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
+| Nuance | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_NUANCE_MJ_REF.jpg) |
+| Panini | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_PANINI_REF.jpg) |
+| Uncino (spoiler final) | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_UNCINO_FINAL_REF.jpg) |
+| Padre Cosma | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_PADRE_COSMA_REF.jpg) |
+| Maïale | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_MAIALE_REF.jpg) |
+| Chevalier Spiroulin | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_CHEVALIER_SPIROULIN_REF.jpg) |
+| Fils maudit de Crochet et Méliane | [Image](../../04_Illustrations/ATELIER/dessins_mj/PNJ_FILS_MAUDIT_DE_CROCHET_REF.jpg) |
 | Rosso et Isabella (sans fiche) | Source non présente dans le dépôt |
 | Fée non identifiée | Source non présente dans le dépôt |
 | Scanzona (identification à confirmer) | Source non présente dans le dépôt |

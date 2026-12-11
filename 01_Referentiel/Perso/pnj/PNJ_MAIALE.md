@@ -21,7 +21,7 @@ premiere_apparition: null
 graphisme:
   statut: reference_mj_disponible
   references:
-    portrait: ../../../04_Illustrations/sources/mj/PNJ_MAIALE_REF.jpg
+    portrait: ../../../04_Illustrations/ATELIER/dessins_mj/PNJ_MAIALE_REF.jpg
     planche: null
     croquis: null
 relations: []
@@ -63,4 +63,4 @@ La référence MJ montre un masque de cochon en bois sculpté, avec grandes orei
 
 Identification confirmée par l’autrice. Illustration originale du MJ déposée dans le référentiel GitHub.
 
-![Référence originale du MJ](../../../04_Illustrations/sources/mj/PNJ_MAIALE_REF.jpg)
+![Référence originale du MJ](../../../04_Illustrations/ATELIER/dessins_mj/PNJ_MAIALE_REF.jpg)
