@@ -1,7 +1,7 @@
 # Registre des illustrations narratives
 
 **Version 0.1 — 25 novembre 2026 — proposition pour le chapitre I, à valider.**  
-**Chapitre I — Sourcemolle** · Registre de propositions ; première vignette validée dans ce registre le 12 décembre 2026 (`CH01-ILL-40`).
+**Chapitre I — Sourcemolle** · Registre de propositions ; deux illustrations validées dans ce registre le 12 décembre 2026 (`CH01-ILL-40` et `CH01-ILL-13`).
 
 ## Sources et méthode
 
@@ -16,7 +16,7 @@
 
 **Révision du 26/11/2026 :** ajouts `CH01-ILL-37` à `39` placés près des scènes concernées sans renumérotation. Souvenir confirmé pour les musiciens, reconstitution assumée pour les retrouvailles.
 
-**Révision du 12/12/2026 :** ajout de `CH01-ILL-40`, vignette validée de la tour du Cracoucass, avant `CH01-ILL-12`.
+**Révision du 12/12/2026 :** ajout de `CH01-ILL-40`, vignette validée de la tour du Cracoucass, avant `CH01-ILL-12` ; actualisation de `CH01-ILL-13`, illustration majeure validée du nid.
 
 ### Préfixe commun à joindre à chaque prompt
 
@@ -116,10 +116,13 @@
 - **Prompt :** vieille tour de pierre isolée, nid monumental de vautour au sommet, parois dangereuses et prises de fortune. Les Canailles progressent avec une agilité inégale parmi les aspérités de pierre ; Tito, jeune ogre encore **sans pelle**, doit se frayer une voie adaptée à son gabarit. Vertige, jeu des hauteurs, point de vue en contre-plongée. **Ne pas inventer d'échelles mécaniques, de ponts suspendus ou de dispositif de sauvetage absent du récit.**
 - **Références :** PJ et Cracoucass.
 
-### CH01-ILL-13 — Robert dans le nid du géant
-- **Priorité A · § 5 · Demi-page ou pleine largeur.**
-- **Prompt :** immense nid de branchages au sommet de la tour, ossements et objets disparates témoignant de précédentes captures. Les Canailles y découvrent un jeune Robert Moranes vivant, visiblement secoué, un agneau portant une **médaille** et quatre squelettes de petite taille parmi les débris. Éclaircie dramatique au-dessus du nid, contraste entre sauvetage héroïque et récupération grotesque. L'agneau bêle ; garder la médaille sans inscription lisible (ajouter « Unique » en maquette si nécessaire). **Ne pas attribuer aux quatre squelettes une identité personnelle inventée.**
-- **Références :** Robert, Agneau, vieille tour ; portraits PJ.
+### CH01-ILL-13 — Robert dans le nid du géant (Le nid du Cracoucass)
+- **Priorité A · § 5 · Illustration narrative majeure, paysage horizontal (4:3) · Demi-page ou pleine largeur selon maquette · Validée le 12/12/2026.**
+- **Intention :** découverte de Robert Moranes et de l'Agneau Unique au sommet de la vieille tour ; contraste picaresque entre la surprise du jeune aristocrate, l'innocence de l'agneau, l'arrivée discrète de Psodia et les restes des quatre hobbits. Illustration complémentaire de la vignette du pied de la tour `CH01-ILL-40`.
+- **Prompt de référence (reconstitué d'après l'illustration validée) :** illustration originale de fantasy picaresque italienne en couleur, encre fine et rendu pictural texturé mêlant aquarelle et peinture, détails de matières, composition horizontale immersive. Vue légèrement plongeante sur l'immense nid de branchages, de paille et de grandes plumes installé au sommet de la tour irrégulière du Cracoucass ; un fragment de maçonnerie et des créneaux apparaissent au premier plan sous les branches. Arrière-plan panoramique évoquant les Alpes italiennes de moyenne altitude : montagnes boisées, vallées, reliefs rocheux, lointains bleutés, quelques crêtes plus élevées et nuages lumineux. Lumière naturelle chaude, contraste entre ocres et bruns du nid, bleus et verts du paysage, accents roses et bordeaux. À droite, Robert Moranes, jeune aristocrate très séduisant inspiré du jeune Kyle MacLachlan, visage fidèle à son portrait aventurier : peau claire, cheveux brun foncé épais et ondulés, sourcils marqués, mâchoire affirmée ; manteau effiloché et rapiécé, chemise froissée ouverte, bandoulière, ceinture et bottes usées. Assis dans le nid, un genou relevé, une main posée sur les branchages, il tourne la tête vers la gauche, bouche légèrement entrouverte, très surpris par l'arrivée de Psodia. À l'extrême gauche, seuls le haut de la tête et les mains de Psodia, ratone adulte aux grandes oreilles, foulard bordeaux et moustaches, dépassent du rebord de branchages qu'elle agrippe en terminant son ascension. Robert regarde vers elle, pas vers le spectateur. Au centre-gauche, un petit Agneau Unique blanc crème (50 cm debout selon sa fiche), couché paisiblement dans la paille, nettement plus petit que Robert ; tête de face regardant le spectateur, oreilles écartées, laine bouclée, yeux marron, grand ruban rose et médaillon doré rond gravé « Unique », expression innocente. Dans le coin inférieur gauche, exactement quatre petits squelettes de hobbits adultes, ossements anciens sans sang ni chair, partiellement enveloppés de capes et vêtements de voyage usés, ceintures et petits accessoires médiévaux ; quatre crânes distincts rendent leur nombre lisible. Les restes sont secondaires et traités avec humour noir, sans gore ni identité individuelle attribuée. Le Cracoucass lui-même est absent de l'image ; aucun autre héros visible. Aucun titre, cartouche ou bordure ajoutés.
+- **Continuité :** conserver le visage et la tenue aventurier de Robert (et non sa variante de bal), ainsi que le modèle validé de l'Agneau. Aucune manifestation d'invisibilité à cet instant. Le médaillon porte exceptionnellement l'inscription « Unique », conformément au portrait de référence et au visuel validé ; contrôler sa lisibilité à l'impression. L'agneau est au repos dans cet instantané. Le paysage et la disposition des restes sont des choix de mise en scène, non des précisions nouvelles du récit.
+- **Références :** [Robert — fiche et prompts](../Perso/pnj/PNJ_ROBERT_MORANES.md), [portrait aventurier](../../04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_AVENTURIER.png), [Agneau Unique — fiche et prompt](../Perso/pnj/PNJ_AGNEAU_UNIQUE.md), [portrait de l'Agneau](../../04_Illustrations/references/pnj/PNJ_AGNEAU_UNIQUE.png), [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png), composition de la tour `CH01-ILL-40`.
+- **Suivi :** seconde version de l'illustration, validée le 12/12/2026 ; PNG généré sous le nom `surprise_au_nid_de_cracoucass.png`, à transférer manuellement dans Réalisation, chapitre 01. Le format de mise en page définitif reste à choisir.
 
 ### CH01-ILL-14 — L'invisibilité la moins discrète du monde
 - **Priorité B · § 5 · Vignette humoristique.**
@@ -333,10 +336,11 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 
 | Ensemble | Statut | Observation |
 |---|---|---|
-| 39 scènes narratives `CH01-ILL-01` à `39` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
+| 38 autres scènes narratives `CH01-ILL-01` à `39` hors `13` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
+| `CH01-ILL-13` — Le nid du Cracoucass | **validée** | Illustration majeure horizontale en couleur ; fichier final à déposer. |
 | `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final à déposer. |
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
-| Images générées / fichiers finaux | **une vignette validée dans ce registre** | `CH01-ILL-40` ; fichier image non déposé lors de cette mise à jour. |
+| Images générées / fichiers finaux | **deux illustrations validées dans ce registre** | `CH01-ILL-40` et `CH01-ILL-13` ; fichiers image à transférer manuellement. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
