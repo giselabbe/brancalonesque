@@ -1,7 +1,7 @@
 # Registre des illustrations narratives
 
 **Version 0.1 — 25 novembre 2026 — proposition pour le chapitre I, à valider.**  
-**Chapitre I — Sourcemolle** · Aucun visuel généré ni format final arrêté.
+**Chapitre I — Sourcemolle** · Registre de propositions ; première vignette validée dans ce registre le 12 décembre 2026 (`CH01-ILL-40`).
 
 ## Sources et méthode
 
@@ -12,9 +12,11 @@
 
 **Hiérarchie :** le récit V2 fixe les événements représentables ; les fiches PJ et références validées fixent leur apparence ; la charte propose la direction artistique. Les figurants, angles de vue, expressions, lumières et formats ci-dessous sont des **propositions de mise en scène**, non des faits supplémentaires du récit. Les images du dépôt ont été recensées par leurs noms et par les descriptions des fiches, sans considérer que chaque croquis est un modèle validé. Ne pas transformer les révélations des chapitres suivants en indices explicatifs dans le chapitre I.
 
-**Nomenclature :** `CH01-ILL-xx` pour les scènes, `CH01-POR-xx` pour les modèles de personnages, `CH01-ACC-xx` pour les accessoires. Priorité **A** = image forte / structurante ; **B** = vignette ou scène secondaire recommandée ; **C** = option selon pagination. **Tous les éléments sont au statut brouillon ; aucun fichier final attribué.** Les propositions de format restent à adapter au livre imprimé.
+**Nomenclature :** `CH01-ILL-xx` pour les scènes, `CH01-POR-xx` pour les modèles de personnages, `CH01-ACC-xx` pour les accessoires. Priorité **A** = image forte / structurante ; **B** = vignette ou scène secondaire recommandée ; **C** = option selon pagination. **Statut par défaut : brouillon, sauf validation explicitement indiquée ; aucun fichier final attribué dans ce registre.** Les propositions de format restent à adapter au livre imprimé.
 
 **Révision du 26/11/2026 :** ajouts `CH01-ILL-37` à `39` placés près des scènes concernées sans renumérotation. Souvenir confirmé pour les musiciens, reconstitution assumée pour les retrouvailles.
+
+**Révision du 12/12/2026 :** ajout de `CH01-ILL-40`, vignette validée de la tour du Cracoucass, avant `CH01-ILL-12`.
 
 ### Préfixe commun à joindre à chaque prompt
 
@@ -100,6 +102,14 @@
 - **Personnages :** Grand Alf Guiscard, Maître Gim Lee, Gros Lars, El Lessar (Grands Plats), Beau Romir, en face de quelques Canailles.
 - **Prompt :** rencontre sur la route forestière avec cinq aventuriers convaincus de leur prestige, alors que leurs vêtements sont élimés et leurs armes ébréchées. Grand Alf, Sylvain artificier, conduit la troupe ; Gim Lee nain ancien moine trafiquant de reliques, Gros Lars Morgant homme à tout faire, El Lessar cuisinier au port de rôdeur mystérieux et Beau Romir barbier. Les cinq Canailles les regardent avec respect, **ignorant qu'il s'agit de héros de second ordre**. Évoquer avec humour une communauté épique déclassée sans reproduire des costumes reconnaissables de personnages sous droits. Le grand agneau est absent de leur groupe à ce moment.
 - **Références :** silhouettes PNJ à créer ; l'homme à la pipe de `CH01-ILL-06` est **le même El Lessar**.
+
+### CH01-ILL-40 — La tour du Cracoucass, au pied de la tour
+- **Priorité B · § 5 · Vignette narrative verticale intégrée au texte · Illustration validée le 12/12/2026.**
+- **Intention :** montrer la tour et la discussion précédant l'ascension ; scène complémentaire de `CH01-ILL-12` (escalade proprement dite). Mise en scène humoristique d'après le croquis original de la joueuse, non une nouvelle source canonique.
+- **Prompt de référence :** dessin de carnet de voyage en crayon brun sépia sur papier beige légèrement texturé, traits libres, hachures et contours esquissés, sans cadre, texte ni légende. Composition verticale : une très haute tour de Brancalonia occupe presque toute la hauteur du dessin, sur la droite ; les trois aventuriers sont groupés en bas à gauche, sur le même plan de sol. Tour ancienne d'environ 16 m (échelle de conception graphique), légèrement évasée à la base, maçonnerie irrégulière, réparations de fortune, fenêtres et ouvertures toutes différentes par leurs dimensions, leurs formes et leur emplacement, sans alignement ni symétrie. Au sommet, un nid monumental de Cracoucass déborde de la couronne de la tour, avec branchages, grandes plumes et éléments de bois bricolés. Rochers et quelques débris au pied du mur ; montagnes et végétation esquissées en arrière-plan, sans concurrencer la tour. Au pied de celle-ci, Tito (ogre paladin de 2 m, cheveux bouclés, silhouette massive, courte cotte de mailles laissant le ventre apparent, cape sur une épaule, pantalon rapiécé et grosses bottes, bouche fermée) pointe du doigt une voie d'escalade possible. Psodia (ratone anthropomorphe d'environ 1 m, grandes oreilles, museau fin, moustaches, queue, foulard, chemise ample, gilet, pantalon rapiécé et besace) examine les prises en réfléchissant, une main au menton. Sispéo (marionnette de bois brut d'environ 1 m debout, visage anguleux, cheveux en éclats de bois, articulations visibles, torse nu en bois, pantalon rapiécé et gourdin noueux posé à côté) est assis à l'écart de la discussion, tête et regard orientés **vers le bord gauche de l'image, à l'opposé de la tour**, expression neutre, rêveuse et indifférente, sans grimace. Marée de Nuit et Personne sont hors champ dans la version validée. Cracoucass absent du cadre. Tito ne porte pas encore la pelle de Chaterpillar. Aucun accessoire moderne, aucun personnage humain à la place de Sispéo, aucun tablier de cuisine sur Tito.
+- **Échelle cible :** tour 16 m ; Tito 2 m (1/8 de la hauteur de la tour) ; Psodia et Sispéo 1 m chacun debout (1/16), Sispéo étant plus bas visuellement puisqu'il est assis. La version retenue conserve une légère à notable amplification graphique des personnages pour leur lisibilité ; ne pas prendre ses proportions dessinées pour une mesure canonique. La tour demeure le sujet principal.
+- **Références :** [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png), [Sispéo](../../04_Illustrations/references/pj/PJ_SISPEO_REF.png), [Tito, portrait principal](../../04_Illustrations/references/pj/PJ_TITO_REF.png), [Tito, variante fournie pour cette scène](../../04_Illustrations/references/pj/variantes/PJ_TITO_VAR_REF.png) (visage et tenue seulement ; ni pelle ni taille de fin de campagne). Croquis de composition original `Tour.png` fourni dans la conversation du 12/12/2026.
+- **Suivi :** composition et dernière version validées par la joueuse le 12/12/2026 ; fichier image final à déposer dans le dossier du chapitre I de Réalisation. Le présent prompt est la synthèse éditoriale de la version retenue, pas la transcription technique du prompt de génération.
 
 ### CH01-ILL-12 — L'escalade de la vieille tour
 - **Priorité B · § 5 · Grande image verticale.**
@@ -323,9 +333,10 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 
 | Ensemble | Statut | Observation |
 |---|---|---|
-| 39 scènes narratives `CH01-ILL-01` à `39` | **brouillon** | Priorités proposées, choix final soumis à la maquette. |
+| 39 scènes narratives `CH01-ILL-01` à `39` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
+| `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final à déposer. |
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
-| Images générées / fichiers finaux | **aucun** | Aucun fichier d'illustration n'est produit par ce registre. |
+| Images générées / fichiers finaux | **une vignette validée dans ce registre** | `CH01-ILL-40` ; fichier image non déposé lors de cette mise à jour. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
