@@ -63,6 +63,8 @@
 ## I — Les eaux, l'œuf et l'expédition
 
 ### CH01-ILL-05 — Le bain forcé du bailli
+
+- **Réalisation :** [CH01_SK_Bailli_avec_arbalete.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Bailli_avec_arbalete.png) — Croquis du bailli visant le spectateur à l’arbalète ; vignette associée à la scène, et non illustration de la scène complète.
 - **Priorité A · § 2 · Demi-page, cadrage dynamique.**
 - **Prompt :** au bord de la rivière de Sourcemolle, les cinq Canailles émergent trempées de l'eau, furieuses et hagardes ; un bailli impassible pêche à l'arbalète et les houspille depuis la rive. En arrière-plan s'aperçoivent les décombres du toit percé du Doux Fumet et les passerelles hautes. Contraste absurde entre l'indifférence du fonctionnaire et la stupeur des héros. Personne reste anatomiquement vide sous ses vêtements, les fibres de Sispéo ont pris l'eau. **Ce n'est pas le Cracoucass qui les précipite dans l'auberge selon le récit V2 : ne pas le représenter comme cause de la chute.**
 - **Références :** PJ, bailli (fils Vitalli), lieu Sourcemolle.
@@ -73,6 +75,8 @@
 - **Références :** auberge, PNJ à développer.
 
 ### CH01-ILL-37 — Mille bals et dix tendinites
+
+- **Réalisation :** [CH01_ILL_Musiciens_fatigues.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_ILL_Musiciens_fatigues.png) — Illustration déposée : musiciens fatigués dans la taverne.
 - **Priorité B · § 2 · Vignette ou demi-page.**
 - **Prompt :** au Doux Fumet, les musiciens épuisés par mille bals : mandolinistes aux doigts entaillés, lèvres gercées, poignets douloureux et tendinites ; instruments anciens et gestes las. Les Canailles entrevoyent une opportunité. Humour de situation Renaissance à l'encre et aquarelle, sans blessures graphiques ; effectif et instruments autres que les mandolines non attestés.
 - **Références :** Doux Fumet, portraits PJ, `CH01-POR-17`, `CH01-ACC-13`.
@@ -104,12 +108,14 @@
 - **Références :** silhouettes PNJ à créer ; l'homme à la pipe de `CH01-ILL-06` est **le même El Lessar**.
 
 ### CH01-ILL-40 — La tour du Cracoucass, au pied de la tour
+
+- **Réalisation :** [CH01_SK_Tour_Cracoucass.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tour_Cracoucass.png) — Croquis validé déposé.
 - **Priorité B · § 5 · Vignette narrative verticale intégrée au texte · Illustration validée le 12/12/2026.**
 - **Intention :** montrer la tour et la discussion précédant l'ascension ; scène complémentaire de `CH01-ILL-12` (escalade proprement dite). Mise en scène humoristique d'après le croquis original de la joueuse, non une nouvelle source canonique.
 - **Prompt de référence :** dessin de carnet de voyage en crayon brun sépia sur papier beige légèrement texturé, traits libres, hachures et contours esquissés, sans cadre, texte ni légende. Composition verticale : une très haute tour de Brancalonia occupe presque toute la hauteur du dessin, sur la droite ; les trois aventuriers sont groupés en bas à gauche, sur le même plan de sol. Tour ancienne d'environ 16 m (échelle de conception graphique), légèrement évasée à la base, maçonnerie irrégulière, réparations de fortune, fenêtres et ouvertures toutes différentes par leurs dimensions, leurs formes et leur emplacement, sans alignement ni symétrie. Au sommet, un nid monumental de Cracoucass déborde de la couronne de la tour, avec branchages, grandes plumes et éléments de bois bricolés. Rochers et quelques débris au pied du mur ; montagnes et végétation esquissées en arrière-plan, sans concurrencer la tour. Au pied de celle-ci, Tito (ogre paladin de 2 m, cheveux bouclés, silhouette massive, courte cotte de mailles laissant le ventre apparent, cape sur une épaule, pantalon rapiécé et grosses bottes, bouche fermée) pointe du doigt une voie d'escalade possible. Psodia (ratone anthropomorphe d'environ 1 m, grandes oreilles, museau fin, moustaches, queue, foulard, chemise ample, gilet, pantalon rapiécé et besace) examine les prises en réfléchissant, une main au menton. Sispéo (marionnette de bois brut d'environ 1 m debout, visage anguleux, cheveux en éclats de bois, articulations visibles, torse nu en bois, pantalon rapiécé et gourdin noueux posé à côté) est assis à l'écart de la discussion, tête et regard orientés **vers le bord gauche de l'image, à l'opposé de la tour**, expression neutre, rêveuse et indifférente, sans grimace. Marée de Nuit et Personne sont hors champ dans la version validée. Cracoucass absent du cadre. Tito ne porte pas encore la pelle de Chaterpillar. Aucun accessoire moderne, aucun personnage humain à la place de Sispéo, aucun tablier de cuisine sur Tito.
 - **Échelle cible :** tour 16 m ; Tito 2 m (1/8 de la hauteur de la tour) ; Psodia et Sispéo 1 m chacun debout (1/16), Sispéo étant plus bas visuellement puisqu'il est assis. La version retenue conserve une légère à notable amplification graphique des personnages pour leur lisibilité ; ne pas prendre ses proportions dessinées pour une mesure canonique. La tour demeure le sujet principal.
 - **Références :** [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png), [Sispéo](../../04_Illustrations/references/pj/PJ_SISPEO_REF.png), [Tito, portrait principal](../../04_Illustrations/references/pj/PJ_TITO_REF.png), [Tito, variante fournie pour cette scène](../../04_Illustrations/references/pj/variantes/PJ_TITO_VAR_REF.png) (visage et tenue seulement ; ni pelle ni taille de fin de campagne). Croquis de composition original `Tour.png` fourni dans la conversation du 12/12/2026.
-- **Suivi :** composition et dernière version validées par la joueuse le 12/12/2026 ; fichier image final à déposer dans le dossier du chapitre I de Réalisation. Le présent prompt est la synthèse éditoriale de la version retenue, pas la transcription technique du prompt de génération.
+- **Suivi :** composition et dernière version validées par la joueuse le 12/12/2026 ; fichier image final déposé dans le dossier du chapitre I de Réalisation. Le présent prompt est la synthèse éditoriale de la version retenue, pas la transcription technique du prompt de génération.
 
 ### CH01-ILL-12 — L'escalade de la vieille tour
 - **Priorité B · § 5 · Grande image verticale.**
@@ -117,12 +123,14 @@
 - **Références :** PJ et Cracoucass.
 
 ### CH01-ILL-13 — Robert dans le nid du géant (Le nid du Cracoucass)
+
+- **Réalisation :** [CH01_ILL_Le_nid.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_ILL_Le_nid.png) — Illustration validée déposée.
 - **Priorité A · § 5 · Illustration narrative majeure, paysage horizontal (4:3) · Demi-page ou pleine largeur selon maquette · Validée le 12/12/2026.**
 - **Intention :** découverte de Robert Moranes et de l'Agneau Unique au sommet de la vieille tour ; contraste picaresque entre la surprise du jeune aristocrate, l'innocence de l'agneau, l'arrivée discrète de Psodia et les restes des quatre hobbits. Illustration complémentaire de la vignette du pied de la tour `CH01-ILL-40`.
 - **Prompt de référence (reconstitué d'après l'illustration validée) :** illustration originale de fantasy picaresque italienne en couleur, encre fine et rendu pictural texturé mêlant aquarelle et peinture, détails de matières, composition horizontale immersive. Vue légèrement plongeante sur l'immense nid de branchages, de paille et de grandes plumes installé au sommet de la tour irrégulière du Cracoucass ; un fragment de maçonnerie et des créneaux apparaissent au premier plan sous les branches. Arrière-plan panoramique évoquant les Alpes italiennes de moyenne altitude : montagnes boisées, vallées, reliefs rocheux, lointains bleutés, quelques crêtes plus élevées et nuages lumineux. Lumière naturelle chaude, contraste entre ocres et bruns du nid, bleus et verts du paysage, accents roses et bordeaux. À droite, Robert Moranes, jeune aristocrate très séduisant inspiré du jeune Kyle MacLachlan, visage fidèle à son portrait aventurier : peau claire, cheveux brun foncé épais et ondulés, sourcils marqués, mâchoire affirmée ; manteau effiloché et rapiécé, chemise froissée ouverte, bandoulière, ceinture et bottes usées. Assis dans le nid, un genou relevé, une main posée sur les branchages, il tourne la tête vers la gauche, bouche légèrement entrouverte, très surpris par l'arrivée de Psodia. À l'extrême gauche, seuls le haut de la tête et les mains de Psodia, ratone adulte aux grandes oreilles, foulard bordeaux et moustaches, dépassent du rebord de branchages qu'elle agrippe en terminant son ascension. Robert regarde vers elle, pas vers le spectateur. Au centre-gauche, un petit Agneau Unique blanc crème (50 cm debout selon sa fiche), couché paisiblement dans la paille, nettement plus petit que Robert ; tête de face regardant le spectateur, oreilles écartées, laine bouclée, yeux marron, grand ruban rose et médaillon doré rond gravé « Unique », expression innocente. Dans le coin inférieur gauche, exactement quatre petits squelettes de hobbits adultes, ossements anciens sans sang ni chair, partiellement enveloppés de capes et vêtements de voyage usés, ceintures et petits accessoires médiévaux ; quatre crânes distincts rendent leur nombre lisible. Les restes sont secondaires et traités avec humour noir, sans gore ni identité individuelle attribuée. Le Cracoucass lui-même est absent de l'image ; aucun autre héros visible. Aucun titre, cartouche ou bordure ajoutés.
 - **Continuité :** conserver le visage et la tenue aventurier de Robert (et non sa variante de bal), ainsi que le modèle validé de l'Agneau. Aucune manifestation d'invisibilité à cet instant. Le médaillon porte exceptionnellement l'inscription « Unique », conformément au portrait de référence et au visuel validé ; contrôler sa lisibilité à l'impression. L'agneau est au repos dans cet instantané. Le paysage et la disposition des restes sont des choix de mise en scène, non des précisions nouvelles du récit.
 - **Références :** [Robert — fiche et prompts](../Perso/pnj/PNJ_ROBERT_MORANES.md), [portrait aventurier](../../04_Illustrations/references/pnj/PNJ_ROBERT_MORANES_AVENTURIER.png), [Agneau Unique — fiche et prompt](../Perso/pnj/PNJ_AGNEAU_UNIQUE.md), [portrait de l'Agneau](../../04_Illustrations/references/pnj/PNJ_AGNEAU_UNIQUE.png), [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png), composition de la tour `CH01-ILL-40`.
-- **Suivi :** seconde version de l'illustration, validée le 12/12/2026 ; PNG généré sous le nom `surprise_au_nid_de_cracoucass.png`, à transférer manuellement dans Réalisation, chapitre 01. Le format de mise en page définitif reste à choisir.
+- **Suivi :** seconde version de l'illustration, validée le 12/12/2026 ; PNG final déposé dans Réalisation, chapitre 01. Le format de mise en page définitif reste à choisir.
 
 ### CH01-ILL-14 — L'invisibilité la moins discrète du monde
 - **Priorité B · § 5 · Vignette humoristique.**
@@ -158,11 +166,15 @@
 ## III — Le manoir Vitalli
 
 ### CH01-ILL-19 — Le cambriolage de la maison la plus riche
+
+- **Réalisation :** [CH01_005_ILL_Famille_Vitalli.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_005_ILL_Famille_Vitalli.png) — Illustration associée : portraits de la famille Vitalli dans la salle à manger ; distincte de la scène complète du cambriolage.
 - **Priorité B · § 7 · Demi-page.**
 - **Prompt :** intérieur ostentatoire du manoir Vitalli pendant qu'une partie de la bonne société assiste au bal du baron. Les Canailles inspectent les salles presque vides et mettent de côté des chandeliers, vases et assiettes prétendument précieux ; les boiseries, tentures et bibelots paraissent fastueux mais légèrement faux. Psodia examine les serrures, Personne juge la décoration avec un sens théâtral. **Ne pas montrer de lingots ou une véritable fortune ; il s'agit de pacotille.**
 - **Références :** PJ, manoir de Sourcemolle.
 
 ### CH01-ILL-20 — Le secret dans la malle du grenier
+
+- **Réalisation :** [CH01_006_SK_Tacheron_dans_le_grenier.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_006_SK_Tacheron_dans_le_grenier.png) — Croquis validé de Tâcheron découvert par Personne et Marée de Nuit, couvercle de la malle corrigé.
 - **Priorité A · § 7 · Demi-page tendue.**
 - **Prompt :** petit grenier sous les tuiles, meubles recouverts de poussière, une malle entrouverte. Tâcheron, jeune homme couvert de suie, est surpris par les Canailles alors qu'il cherche à y cacher le corps inerte de sa belle-mère Dona Vitalli. Visages consternés, tension comique légèrement macabre, aucune blessure graphique ni détail sanglant. **L'accident s'est produit avant l'entrée des Canailles : ne pas représenter Tâcheron en train de frapper ou tuer Dona.**
 - **Références :** Tâcheron et Dona à caractériser ; personnages PJ.
@@ -337,10 +349,14 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 | Ensemble | Statut | Observation |
 |---|---|---|
 | 38 autres scènes narratives `CH01-ILL-01` à `39` hors `13` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
-| `CH01-ILL-13` — Le nid du Cracoucass | **validée** | Illustration majeure horizontale en couleur ; fichier final à déposer. |
-| `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final à déposer. |
+| `CH01-ILL-13` — Le nid du Cracoucass | **validée** | Illustration majeure horizontale en couleur ; fichier final déposé. |
+| `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final déposé. |
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
 | Images générées / fichiers finaux | **deux illustrations validées dans ce registre** | `CH01-ILL-40` et `CH01-ILL-13` ; fichiers image à transférer manuellement. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
+
+### Réalisation complémentaire — Le mariage de Robert et Tâcheron
+
+- **Réalisation :** [CH01_ILL_Le_mariage.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_ILL_Le_mariage.png) — cérémonie distincte du coup de foudre au bal (CH01-ILL-29) ; bénédiction par le baron Moranes.
