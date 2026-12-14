@@ -9,7 +9,7 @@ Version 0.1 — 25 novembre 2026 — proposition pour le chapitre IV, à valider
 - [Trame principale du chapitre IV](../../02_Manuscrits/Trames/CH4_chapitre04_Vetille_trame.md) : **source prioritaire des événements et de leur ordre**.
 - [Chronologie](../Narration/RECIT_01_Chronologie.md), [personnages](../Narration/RECIT_02_Personnages.md), [lieux](../Narration/RECIT_03_Lieux.md), [lore](../Narration/RECIT_04_Lore.md) et [points à confirmer](../Narration/RECIT_05_Points_a_confirmer.md).
 - [Charte graphique](GRAPH_01_Charte.md), [prompts maîtres](GRAPH_03_Prompts_maitres.md), [registre du chapitre V](GRAPH_05_Prompts_CH05_Pandosia.md).
-- [Fiches PJ](../Perso/pj/), [références des personnages](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/croquis/).
+- [Fiches PJ](../Perso/pj/), [références des personnages](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/ATELIER/croquis_originaux/).
 
 Ce document suit la structure du registre graphique du chapitre V : scènes numérotées, priorités A/B/C, formats proposés, prompt, références, puis portraits, accessoires et contrôles de continuité. Il ne remplace ni les dessins originaux, ni d'éventuels prompts déjà validés.
 
@@ -23,7 +23,7 @@ Ce document suit la structure du registre graphique du chapitre V : scènes num�
 
 > Illustration originale pour un recueil de campagne de fantasy picaresque italienne, inspiration Renaissance, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, matières patinées, vêtements usés, anatomies et attitudes expressives, humour de situation, satire sociale et féerie rustique. Palette parchemin #EADDC3, encre #30261F, bordeaux #843A32, or ancien #AC8949 et olive #546047, modulée selon le lieu ; féerie turquoise #319C9E, bleu profond #234C60 et sauge #829C85 au besoin. Respecter strictement les portraits et planches de référence joints, les différences d'échelle et les costumes en vigueur au chapitre IV. Composition lisible pour l'impression, profondeur et gestes naturels, sans photoréalisme, 3D, logos, signatures, lettrage généré ni objets modernes non justifiés. Réserver les emplacements destinés au texte pour la maquette. Ne pas ajouter des Canailles qui ne participent pas à la scène, ni dupliquer les personnages.
 
-**Continuité des cinq PJ :** Psodia, ratone d'environ 1 m, pelage brun-gris, grandes oreilles roses, foulard bordeaux ; Marée de Nuit, chalupestre moine de moins d'1 m, pelage gris sombre, silhouette ronde, robe brune et capuche olive ; Tito, jeune ogre paladin massif, cheveux bruns bouclés, petites défenses, pelle de Chaterpillar, taille et armure selon variante chronologique validée ; PERSONNE, Inexistant au visage de bandelettes crème sur un vide noir, costume Renaissance théâtral, masque de Dona Vitalli disponible depuis le chapitre I ; Sispéo, marionnette de bois de vétille mal dégrossie, articulations apparentes, pantalon grossier, pieds nus de bois, gourdin, toujours renfrogné. Respecter REF_03_Clique_Echelle.png ; ne pas donner de peau humaine à PERSONNE ni habiller Sispéo d'une chemise ou d'un chapeau hors circonstance attestée.
+**Continuité des cinq PJ :** Psodia, ratone d'environ 1 m, pelage brun-gris, grandes oreilles roses, foulard bordeaux ; Marée de Nuit, chalupestre moine de 1,20 m, pelage gris sombre, silhouette ronde, robe brune et capuche olive ; Tito, jeune ogre paladin massif, cheveux bruns bouclés, petites défenses, pelle de Chaterpillar, taille et armure selon variante chronologique validée ; PERSONNE, Inexistant au visage de bandelettes crème sur un vide noir, costume Renaissance théâtral, masque de Dona Vitalli disponible depuis le chapitre I ; Sispéo, marionnette de bois de vétille mal dégrossie, articulations apparentes, pantalon grossier, pieds nus de bois, gourdin, toujours renfrogné. Respecter 03_REF_CLIQUE_ECHELLE.png ; ne pas donner de peau humaine à PERSONNE ni habiller Sispéo d'une chemise ou d'un chapeau hors circonstance attestée.
 
 **Règles de révélation du chapitre IV :**
 - Ne pas représenter comme réalité établie l'idée que la mère de Tito assassine des clients : il ne s'agit que du soupçon des héros. La nature réelle des boulettes reste inconnue.
@@ -43,7 +43,7 @@ Ce document suit la structure du registre graphique du chapitre V : scènes num�
 - Priorité A · IV.01 · Pleine largeur ou demi-page.
 - PJ : Psodia, Marée de Nuit ; autres Canailles selon cadrage.
 - Prompt : à l'extérieur d'une grande cité portuaire Renaissance, camp de fortune occupé par des familles de ratons et d'autres réfugiés, abris de toile usée, ballots et vaisselle de récupération. Psodia observe les siens, émue et déterminée ; Marée de Nuit reconnaît quelqu'un dans la foule. Dignité des visages et sentiment de précarité ; éviter l'exotisme pittoresque et la foule indistincte.
-- Références : PJ_PSODIA_REF.png, PJ_MAREE_DE_NUIT_REF.png, REF_03_Clique_Echelle.png ; tenues des réfugiés à définir. Préserver la possibilité de réutiliser ce décor au chapitre V.
+- Références : PJ_PSODIA_REF.png, PJ_MAREE_DE_NUIT_REF.png, 03_REF_CLIQUE_ECHELLE.png ; tenues des réfugiés à définir. Préserver la possibilité de réutiliser ce décor au chapitre V.
 
 ### CH04-ILL-02 — Le père Bombance et les deux missions
 - Priorité A · IV.01 · Demi-page.
@@ -267,7 +267,7 @@ Ces portraits sont des **besoins de production**, non des identités déjà grap
 | CH04-POR-13 | Guerriers elfes | Grands, raffinés, inquiétants ; repartir des croquis du dépôt sans inventer leur identité ultérieure. |
 | CH04-POR-14 | Dona Vitalli | Masque et apparence déjà employés au chapitre I : réutiliser ce modèle, ne pas inventer une nouvelle vieille dame. |
 
-Ondine : utiliser obligatoirement PNJ_ONDINE.jpg ; Dame Mystique : croquis dame_mystique.png. Pour la clique, les références individuelles PJ et REF_03_Clique_Echelle.png font foi.
+Ondine : utiliser obligatoirement PNJ_ONDINE.jpg ; Dame Mystique : croquis dame_mystique.png. Pour la clique, les références individuelles PJ et 03_REF_CLIQUE_ECHELLE.png font foi.
 
 ## Accessoires, plans et documents
 

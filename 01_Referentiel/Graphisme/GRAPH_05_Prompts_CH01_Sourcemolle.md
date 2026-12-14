@@ -8,7 +8,7 @@
 - [Chapitre I — récit V2 présent au dépôt](../../02_Manuscrits/Trames/CH01_chapitre01_Sourcemolle_trame.md), lui-même repris de `Brancalonia_Chapitre_I_Sourcemolle_V2.txt`.
 - [Chronologie](../Narration/RECIT_01_Chronologie.md), [personnages](../Narration/RECIT_02_Personnages.md), [lieux](../Narration/RECIT_03_Lieux.md), [lore](../Narration/RECIT_04_Lore.md), [questions ouvertes](../Narration/RECIT_05_Points_a_confirmer.md).
 - [Charte graphique](GRAPH_01_Charte.md), [prompts maîtres](GRAPH_03_Prompts_maitres.md) et [modèle du chapitre V](GRAPH_05_Prompts_CH05_Pandosia.md).
-- [Fiches des cinq PJ](../Perso/pj/), [Sultan](../Perso/pnj/PNJ_SULTAN.md), [références visuelles](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/croquis/).
+- [Fiches des cinq PJ](../Perso/pj/), [Sultan](../Perso/pnj/PNJ_SULTAN.md), [références visuelles](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/ATELIER/croquis_originaux/).
 
 **Hiérarchie :** le récit V2 fixe les événements représentables ; les fiches PJ et références validées fixent leur apparence ; la charte propose la direction artistique. Les figurants, angles de vue, expressions, lumières et formats ci-dessous sont des **propositions de mise en scène**, non des faits supplémentaires du récit. Les images du dépôt ont été recensées par leurs noms et par les descriptions des fiches, sans considérer que chaque croquis est un modèle validé. Ne pas transformer les révélations des chapitres suivants en indices explicatifs dans le chapitre I.
 
@@ -25,8 +25,8 @@
 **Continuité des Canailles (début de campagne) :**
 
 - **Psodia** : ratone adulte anthropomorphe d'environ 1 m, pelage brun-gris, grandes oreilles roses et longues moustaches ; foulard bordeaux, tenue rapiécée olive/crème et besace. Voleuse discrète, coquette malgré l'hygiène. **Pas de baguette de Quenotte avant `CH01-ILL-18`**. Son apparence humaine au bal est une variante temporaire **à définir**, pas une deuxième identité permanente.
-- **Tito** : jeune ogre paladin à visage juvénile, cheveux bruns bouclés, petites défenses, armure patinée. **Utiliser `PJ_TITO_DEBUT_REF.png`, environ 2 m**, et non sa variante de fin de campagne à 2,50 m. **Pas de pelle avant `CH01-ILL-17`** ; ensuite reprendre toujours le même modèle de pelle de Chaterpillar.
-- **Marée de Nuit** : chalupestre moine d'un peu moins d'un mètre, rond, pelage gris sombre, yeux jaune-vert, robe brune, capuche olive et bedon visible ; ne pas l'amincir.
+- **Tito** : jeune ogre paladin à visage juvénile, cheveux bruns bouclés, petites défenses, armure patinée. **Utiliser `PJ_TITO_REF.png`, environ 2 m**, et non sa variante de fin de campagne à 2,50 m. **Pas de pelle avant `CH01-ILL-17`** ; ensuite reprendre toujours le même modèle de pelle de Chaterpillar.
+- **Marée de Nuit** : chalupestre moine de 1,20 m, rond, pelage gris sombre, yeux jaune-vert, robe brune, capuche olive et bedon visible ; ne pas l'amincir.
 - **Sispéo** : marionnette vivante de vétille brut, petit gabarit, bois mal dégrossi, asymétrie et articulations apparentes ; pantalon rustique rapiécé uniquement, visage renfrogné, gourdin. Son compagnon **Sultan** est un chien presque nu, ridicule d'apparence mais fier comme un lion : ne pas lui ajouter de crinière ni couronne. **Ne pas confondre Sispéo avec un robot métallique sous prétexte de son surnom C3PO.** Apparence humaine seulement pendant l'enchantement du bal.
 - **Personne** : Inexistant sans corps matériel, bandelettes crème entourant le vide noir, costume Renaissance théâtral bordeaux/or/turquoise, chapeau à plumes, gants ; pas de peau, d'yeux ou de visage sous les bandelettes. **Aucun masque de Dona Vitalli avant `CH01-ILL-22`**. Ne pas attribuer à Personne des capacités alimentaires d'un humain.
 - **Dame Mystique** : Condottière aux très grandes lunettes, croquis `dame_mystique.png` à vérifier avant génération. **Tourette** : petite fée ailée, ivre et injurieuse dès l'ouverture ; **vivante et volante** pendant le chapitre I, pas encore statuette de bois. Le croquis `Fée baroque au goblet mousseux.png` n'est qu'un candidat possible, non une identification validée.
@@ -41,7 +41,7 @@
 - **Priorité A · Prologue · Pleine largeur ou demi-page d'ouverture.**
 - **Personnages :** les cinq Canailles, Dame Mystique ; Tourette et Sultan seulement si la composition reste lisible.
 - **Prompt :** camp de roulottes itinérant sur une route de campagne d'État-lie, atmosphère de départ, herbes foulées, pièces de tissu tendues entre les chariots et ustensiles de cuisine rustiques. Les cinq Canailles, de tailles et silhouettes très contrastées, forment un groupe déjà familier plutôt qu'une troupe héroïque prenant la pose. Dame Mystique surveille la scène depuis sa roulotte, énormes lunettes immédiatement reconnaissables ; quelques détails amusants suggèrent les tensions quotidiennes entre Psodia et Personne. Vue à hauteur humaine, lumière douce du matin, humour tendre et misérable. **La rencontre initiale des PJ n'étant pas établie, ne pas illustrer une première réunion solennelle.**
-- **Références :** cinq portraits PJ, `REF_03_Clique_Echelle.png`, `dame_mystique.png`, Sultan.
+- **Références :** cinq portraits PJ, `03_REF_CLIQUE_ECHELLE.png`, `dame_mystique.png`, Sultan.
 
 ### CH01-ILL-02 — Tourette, fée de mauvais augure
 - **Priorité B · Prologue · Vignette verticale.**
@@ -141,7 +141,7 @@
 ### CH01-ILL-16 — Tito et la vieille Rouspète
 - **Priorité B · § 6 · Vignette tendre et absurde.**
 - **Prompt :** dans un petit jardin populaire, l'imposant jeune Tito bêche patiemment une parcelle sous l'œil intraitable de la vieille Rouspète. La vieille femme lui remet finalement une vieille clé, disproportionnée dans ses doigts d'ogre. Un potager de fortune et l'aqueduc au loin situent la scène à Sourcemolle. **La raison de ce service n'est pas établie : ne pas illustrer un accord, un chantage ou une punition précis.**
-- **Références :** `PJ_TITO_DEBUT_REF.png`, modèle de Rouspète à fixer, clé.
+- **Références :** `PJ_TITO_REF.png`, modèle de Rouspète à fixer, clé.
 
 ### CH01-ILL-17 — La pelle de Chaterpillar
 - **Priorité A · § 6 · Demi-page.**
@@ -291,7 +291,7 @@ Les fiches et études ci-dessous servent à assurer la cohérence des scènes ; 
 | CH01-POR-15 | Chaterpillar | Statue de chalupestre portant la pelle ; traits de statue originaux à valider, distincts de Marée de Nuit. |
 | CH01-POR-16 | Psodia et Sispéo humains | Deux variantes **strictement provisoires** pour le bal, puis retour aux silhouettes originales à minuit ; visage et tenue à valider avant images de bal. |
 
-**Déjà fixés dans le dépôt :** `PJ_PSODIA_REF.png`, `PJ_TITO_DEBUT_REF.png`, `PJ_MAREE_DE_NUIT_REF.png`, `PJ_PERSONNE_REF.png`, `PJ_SISPEO_REF.png`, `PNJ_SULTAN_REF.png`, `REF_03_Clique_Echelle.png`. Les fiches individuelles restent maîtresses pour les personnages joueurs : ne pas dupliquer leurs prompts définitifs dans ce registre.
+**Déjà fixés dans le dépôt :** `PJ_PSODIA_REF.png`, `PJ_TITO_REF.png`, `PJ_MAREE_DE_NUIT_REF.png`, `PJ_PERSONNE_REF.png`, `PJ_SISPEO_REF.png`, `PNJ_SULTAN_REF.png`, `03_REF_CLIQUE_ECHELLE.png`. Les fiches individuelles restent maîtresses pour les personnages joueurs : ne pas dupliquer leurs prompts définitifs dans ce registre.
 
 ## Accessoires, objets et décors récurrents
 

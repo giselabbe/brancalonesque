@@ -27,8 +27,8 @@ graphisme:
   statut: valide
   references:
     portrait: null
-    planche: ../../../04_Illustrations/references/pnj/PNJ_CRACOUCASS_REF_02.png
-    croquis: ../../../04_Illustrations/references/pnj/PNJ_CRACOUCASS_REF_01.png
+    planche: ../../../04_Illustrations/references/pnj/PNJ_CRACOUCASS.png
+    croquis: null
 relations: []
 statut_fiche: a_completer
 genre: null
@@ -62,7 +62,7 @@ Le contraste graphique fait partie du design validé : majestueux et inquiétant
 
 ## Références visuelles
 
-Noms de fichiers proposés pour le dépôt manuel dans `04_Illustrations/references/pnj/` ; les liens YAML ci-dessus sont préparés, mais les PNG ne sont pas encore déposés.
+Une image a été déposée le 14/12/2026 : [PNJ_CRACOUCASS.png](../../../04_Illustrations/references/pnj/PNJ_CRACOUCASS.png). Son identification parmi les deux planches reste à vérifier visuellement ; les deux noms ci-dessous désignent les planches prévues, non des fichiers disponibles.
 
 - `PNJ_CRACOUCASS_REF_01.png` : première planche, dix études de proportions et d'attitudes ; silhouette n° 2 retenue.
 - `PNJ_CRACOUCASS_REF_02.png` : seconde planche, profil majestueux, face ridicule, vol menaçant, marche et protection du nid ; variations d'expressions.

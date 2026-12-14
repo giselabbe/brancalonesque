@@ -10,7 +10,7 @@
 - [Trame narrative du chapitre III](../../02_Manuscrits/Trames/CH3_chapitre03_les_Pirates_trame.md) — version de travail 3.
 - [Chronologie](../Narration/RECIT_01_Chronologie.md), [personnages](../Narration/RECIT_02_Personnages.md), [lieux](../Narration/RECIT_03_Lieux.md) et [questions ouvertes](../Narration/RECIT_05_Points_a_confirmer.md).
 - [Charte graphique](GRAPH_01_Charte.md), [prompts maîtres](GRAPH_03_Prompts_maitres.md) et [registre du chapitre V](GRAPH_05_Prompts_CH05_Pandosia.md).
-- [Fiches des PJ](../Perso/pj/) ; [portraits de référence](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/croquis/).
+- [Fiches des PJ](../Perso/pj/) ; [portraits de référence](../../04_Illustrations/references/) et [croquis](../../04_Illustrations/ATELIER/croquis_originaux/).
 - **Source complémentaire hors dépôt** : `Brancalonia_Chapitre_03_Prompts_Illustrations_V1.txt`, première série de quatre prompts établie avec l'utilisatrice ; ses intentions sont reprises et harmonisées ici.
 
 Ce document suit la méthode du registre graphique du chapitre V : identifier les scènes, formuler des prompts exploitables, préciser les références à joindre et préserver la frontière entre **fait joué**, **choix graphique proposé** et **point à confirmer**. Les quatre demandes de l'utilisatrice sont conservées dans leur ordre d'origine. L'interlude doit rester court : on ne présume pas que toutes les vignettes seront utilisées.
@@ -30,7 +30,7 @@ Ce document suit la méthode du registre graphique du chapitre V : identifier le
 - **Sispéo** : marionnette vivante de vétille mal dégrossie, un peu moins d'un mètre, articulations visibles, pantalon grossier et pieds de bois nus ; pas de chemise ni chapeau dans sa tenue ordinaire. Il répare la cale après l'incident.
 - **Marée de Nuit** : chalupestre moine rond, pelage gris sombre, robe brune, capuche olive, silhouette trapue et ventre visible.
 - **Tito** : jeune ogre paladin, armure métallique usée, cheveux bruns bouclés, petites défenses et pelle de Chaterpillar ; **choisir la variante de taille adaptée à ce début de campagne**, sans utiliser automatiquement son apparence finale.
-- Utiliser [REF_03_Clique_Echelle.png](../../04_Illustrations/references/technique/REF_03_Clique_Echelle.png) pour les rapports de taille ; les fiches individuelles priment sur ces résumés.
+- Utiliser [03_REF_CLIQUE_ECHELLE.png](../../04_Illustrations/references/technique/03_REF_CLIQUE_ECHELLE.png) pour les rapports de taille ; les fiches individuelles priment sur ces résumés.
 
 **Continuité narrative et secrets :** Tourette **accompagne la clique sur La Brigantine** : c'est confirmé par l'utilisatrice. Elle est alors une petite fée **encore vivante et malade d'une ivresse persistante**, non une statuette de bois ; la lignification et la guérison appartiennent aux chapitres suivants. La prophétie de Psodia ne doit pas être représentée comme une preuve de pouvoir divin. Ne pas montrer Pandosia retrouvée, Quenotte libérée, les secrets des elfes ou un événement des chapitres IV–V comme déjà acquis. Les références à *Dune* et *Pirates des Caraïbes* décrivent des intentions d'atmosphère et de costume, non des scènes à reproduire à l'identique.
 
@@ -72,7 +72,7 @@ Ce document suit la méthode du registre graphique du chapitre V : identifier le
 - **Priorité : B** · **Chronologie : III.05** · **Format proposé :** panorama horizontal, pleine largeur ; éventuellement ouverture du chapitre IV.
 - **Sujet :** débarquement de la clique, de Tourette et des réfugiés hors du port bloqué.
 - **Prompt :** Depuis une petite crique du **Piccadore**, vue panoramique sur une côte rocheuse et une plage étroite où les **Canailles et les réfugiés ratons débarquent**. Quelques ballots, vêtements de voyage et silhouettes soulagées rendent leur arrivée tangible ; la petite **Tourette les accompagne**, toujours vivante et éprouvée par sa maladie. À une certaine distance, domine **Sibara**, vaste ville portuaire de fantasy italienne Renaissance : volumes serrés, remparts, toitures, tours et quais suggérés dans les brumes marines, **silhouette architecturale proposée et non canonique**. Le port est **sous blocus** : des navires au large ou une présence maritime dissuasive le signalent avec sobriété, sans inventer une bataille navale ni un dispositif de défense précis. La petite crique reste clairement distincte de la grande rade ; les personnages au premier plan gardent une échelle modeste face à la ville. Lumière de fin de traversée, mélange de soulagement et de curiosité devant les prochaines aventures.
-- **Références à joindre :** [chronologie des lieux](../Narration/RECIT_03_Lieux.md), portraits PJ, [planche d'échelle](../../04_Illustrations/references/technique/REF_03_Clique_Echelle.png). Design de Tourette non définitivement fixé ; [Fée baroque au goblet mousseux](../../04_Illustrations/ATELIER/croquis_originaux/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png) est **une candidate à vérifier**, pas un portrait validé.
+- **Références à joindre :** [chronologie des lieux](../Narration/RECIT_03_Lieux.md), portraits PJ, [planche d'échelle](../../04_Illustrations/references/technique/03_REF_CLIQUE_ECHELLE.png). Design de Tourette non définitivement fixé ; [Fée baroque au goblet mousseux](../../04_Illustrations/ATELIER/croquis_originaux/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png) est **une candidate à vérifier**, pas un portrait validé.
 - **Contraintes :** Tourette n'est **pas encore lignifiée** ; la crique de débarquement du chapitre III ne doit pas être confondue avec la plage de sortie des égouts du chapitre V. Aucun tracé précis du port, du blocus ou de la baie n'a été établi dans les sources. Si La Brigantine apparaît, conserver le même modèle que dans les scènes 01 et 02. Ne pas représenter le retour des réfugiés à Pandosia, encore inconnu.
 - **À valider :** point de vue et heure, ville plus ou moins lointaine, silhouette de Tourette, personnages effectivement identifiables, bateaux du blocus.
 
@@ -107,8 +107,8 @@ Ces besoins ne créent pas de nouvelles fiches canoniques ; ils identifient les 
 
 - [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png) · [variantes](../../04_Illustrations/references/REF_PSODIA_VARIANTES.png).
 - [Personne](../../04_Illustrations/references/pj/PJ_PERSONNE_REF.png) · [Sispéo](../../04_Illustrations/references/pj/PJ_SISPEO_REF.png).
-- [Marée de Nuit](../../04_Illustrations/references/pj/PJ_MAREE_DE_NUIT_REF.png) · [Tito début](../../04_Illustrations/references/PJ_TITO_DEBUT_REF.png).
-- [Échelle de la clique](../../04_Illustrations/references/technique/REF_03_Clique_Echelle.png).
+- [Marée de Nuit](../../04_Illustrations/references/pj/PJ_MAREE_DE_NUIT_REF.png) · [Tito début](../../04_Illustrations/references/pj/PJ_TITO_REF.png).
+- [Échelle de la clique](../../04_Illustrations/references/technique/03_REF_CLIQUE_ECHELLE.png).
 - [Croquis de costumes](../../04_Illustrations/ATELIER/croquis_originaux/Croquis%20de%20costumes%20elfes%20et%20pirates.png) et [fée baroque candidate](../../04_Illustrations/ATELIER/croquis_originaux/F%C3%A9e%20baroque%20au%20goblet%20mousseux.png) : examiner les images avant usage, ne pas supposer qu'elles représentent Kali ou Tourette.
 
 ## Ordre de production proposé

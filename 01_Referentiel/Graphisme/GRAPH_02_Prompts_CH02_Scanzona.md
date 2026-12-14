@@ -9,7 +9,7 @@ Version 0.1 — 25 novembre 2026 — proposition de préparation pour le chapitr
 - [Trame du chapitre II](../../02_Manuscrits/Trames/CH2_chapitre02_Scandoza_trame.md) — graphie du nom de fichier conservée ; le lieu est appelé *Scanzona* dans le référentiel narratif.
 - [Chronologie](../Narration/RECIT_01_Chronologie.md), [personnages](../Narration/RECIT_02_Personnages.md), [lieux](../Narration/RECIT_03_Lieux.md), [lore](../Narration/RECIT_04_Lore.md).
 - [Charte graphique](GRAPH_01_Charte.md), [prompts maîtres](GRAPH_03_Prompts_maitres.md), [modèle de registre du chapitre V](GRAPH_05_Prompts_CH05_Pandosia.md).
-- [Fiches des PJ](../Perso/pj/), [fiche de Truffino](../Perso/pnj/PNJ_TRUFFINO.md), [références graphiques](../../04_Illustrations/references/), [croquis](../../04_Illustrations/croquis/).
+- [Fiches des PJ](../Perso/pj/), [fiche de Truffino](../Perso/pnj/PNJ_TRUFFINO.md), [références graphiques](../../04_Illustrations/references/), [croquis](../../04_Illustrations/ATELIER/croquis_originaux/).
 - Sélection éditoriale de **six scènes formulées par l'utilisatrice** dans les échanges sur le chapitre II. Ces demandes priment sur d'éventuelles suggestions anciennes non validées.
 
 **Méthode :** conserver la différence entre événements vécus, représentation symbolique et informations connues seulement du MJ. Les cadrages, niveaux de priorité et formats ci-dessous sont proposés pour préparer la maquette ; ils ne sont pas des choix validés. Les références nommées dans le dépôt ont été inventoriées, **mais les fichiers d'images n'ont pas été interprétés visuellement dans cette passe** : joindre les véritables portraits à chaque génération et contrôler leur ressemblance. Les portraits annoncés de Maïale et Spiroulin ne sont pas présents sous ces noms dans le répertoire `04_Illustrations/references/` consulté ; les récupérer dans les autres Sources avant de les utiliser.
@@ -24,7 +24,7 @@ Version 0.1 — 25 novembre 2026 — proposition de préparation pour le chapitr
 
 - **Psodia** : ratone d'environ 1 m, pelage brun-gris, grandes oreilles roses, foulard bordeaux, gilet olive, regard frondeur ; son empathie pour les pauvres motive la protection de Cosma.
 - **Tito** : jeune ogre paladin massif, environ 2 m au début, boucles brunes, grandes oreilles, petites défenses, armure patinée, pelle de Chaterpillar acquise au chapitre I. Ne pas lui attribuer arbitrairement sa stature de fin de campagne (2,50 m).
-- **Marée de Nuit** : chalupestre moine gris sombre, de moins d'1 m, silhouette ronde et petit ventre visible, robe brune, capuche olive, expression érudite et posée.
+- **Marée de Nuit** : chalupestre moine gris sombre, de 1,20 m, silhouette ronde et petit ventre visible, robe brune, capuche olive, expression érudite et posée.
 - **Personne** : Inexistant de taille humaine, **sans visage ni corps matériel** ; bandelettes crème séparées par du vide noir ; costume théâtral Renaissance bordeaux, or et turquoise. Ne jamais inventer de peau ou d'yeux humains sous les bandelettes. Après le combat contre les grands guerriers (II.07), il confectionne un masque d'elfe : variante à préparer pour la suite, jamais avant cette scène.
 - **Sispéo** (et non « Sispeo » ni « C3PO » dans la légende) : petite marionnette vivante en vétille brut, mal équarrie, articulations visibles, pantalon grossier attaché par une corde, torse nu, pieds de bois, air renfrogné. Ne pas lui ajouter de chemise, cape, chapeau ou sourire.
 
@@ -50,7 +50,7 @@ Version 0.1 — 25 novembre 2026 — proposition de préparation pour le chapitr
 - **Lieu / moment :** salle du trésor de la cathédrale, nuit, **avant** la découverte du double fond de l'armoire.
 - **Personnages :** les cinq PJ exactement ; distribution des actions fixée par la demande de l'utilisatrice.
 - **Prompt :** vaste salle du trésor de la cathédrale de Scanzona, murs de pierre épais, piliers et armoire massive, coffres, objets liturgiques et petites réserves de pièces ; seules les chandelles et une lampe à huile donnent des halos dorés dans la pénombre. Au premier plan, **Tito et Psodia s'ennuient profondément** : l'énorme jeune paladin s'avachit avec une patience épuisée, la petite ratone manifeste une impatience moqueuse. Dans la profondeur de la scène, **Marée de Nuit et Sispéo inspectent minutieusement les murs**, recherchant joints suspects et caches ; leurs tailles minuscules et leurs silhouettes distinctes restent lisibles. Sur un autre côté du cadre, **Personne lorgne sur les richesses** avec une convoitise presque théâtrale, le corps penché vers un coffre mais sans le voler. Construire une composition en trois groupes visuellement équilibrés, où les regards racontent la scène. Atmosphère de surveillance nocturne qui tourne à l'ennui, humour discret, textures de pierre, de cuivre et de tissus anciens. Une armoire suspecte peut être visible, **sans montrer encore le passage, les enfants voleurs ni la solution de l'enquête**.
-- **Références à joindre :** cinq portraits PJ, planche d'échelle `REF_03_Clique_Echelle.png` ; fiches de Psodia, Tito, Marée de Nuit, Personne et Sispéo.
+- **Références à joindre :** cinq portraits PJ, planche d'échelle `03_REF_CLIQUE_ECHELLE.png` ; fiches de Psodia, Tito, Marée de Nuit, Personne et Sispéo.
 - **Vigilance :** exactement cinq héros ; Marée de Nuit est un petit chalupestre, Sispéo une marionnette **en bois**, Personne n'a pas de visage ; pas de coffre débordant d'or royal ni de vol perpétré par Personne.
 
 ### CH02-ILL-02 — Saint Nicollo et les enfants de Scanzona
@@ -84,7 +84,7 @@ Version 0.1 — 25 novembre 2026 — proposition de préparation pour le chapitr
 - **Priorité A** · II.04, après le sauvetage · Demi-page verticale ou carré poétique.
 - **Personnages :** **Ondine** et **Tito** ; duo central, aucun autre personnage nécessaire.
 - **Prompt :** au bord d'un ruisseau entouré de végétation foisonnante, **Ondine, magnifique fée des eaux aux cheveux bleus**, échange quelques mots avec **Tito, jeune ogre paladin**, qui paraît **totalement subjugué**. Pour Ondine, s'inspirer de la grâce fluide de la **Vénus de Botticelli** et des courbes ornementales végétales de l'**Art nouveau à la Mucha** : chevelure ondoyante, silhouette lumineuse, tissus élégants évoquant l'eau, délicatesse expressive, sans nudité ni pose de séduction artificielle. Respecter cependant **d'abord le visage et la physionomie de la référence `PNJ_ONDINE.jpg`**, plutôt que reconstruire une nouvelle fée d'après les peintres. Tito garde son apparence de début de campagne, sa grande armure patinée et son tempérament sincère ; il écoute avec une émotion maladroite, regard émerveillé, posture un peu raide ou bouche légèrement entrouverte. Un dialogue paisible, une différence de présence et de taille qui fait naître une tendresse comique. Reflets d'eau, fleurs sauvages, filaments turquoise, lumière douce ; composition presque suspendue dans le temps, sans perdre le détail rustique des costumes brancaloniens.
-- **Références à joindre :** `PNJ_ONDINE.jpg`, `PJ_TITO_DEBUT_REF.png`, `REF_TITO.png`, planche d'échelle.
+- **Références à joindre :** `PNJ_ONDINE.jpg`, `PJ_TITO_REF.png`, `REF_TITO.png`, planche d'échelle.
 - **Vigilance :** **Tito** est amoureux, mais les sentiments réciproques d'Ondine ne sont pas documentés ; ne pas dessiner un baiser ou une étreinte amoureuse réciproque. Conserver ses **cheveux bleus** ; éviter une copie littérale de Botticelli ou d'une affiche Art nouveau. La rencontre sentimentale appartient bien à leur **première rencontre**.
 
 ### CH02-ILL-06 — Une mauvaise nouvelle au campement
@@ -133,7 +133,7 @@ Ce tableau sert à préparer les générations. Il **ne remplace pas les fiches 
 ## Contrôles avant validation et ordre de production proposé
 
 1. **Retrouver les portraits Maïale et Spiroulin** dans les Sources et les rattacher à la bibliothèque de références ; ils ne sont pas listés sous leurs noms dans l'inventaire GitHub consulté.
-2. Vérifier la **cohérence d'échelle des cinq PJ**, notamment Tito au début de campagne, Psodia/Marée de Nuit/Sispéo (autour d'un mètre) et Personne à taille humaine.
+2. Vérifier la **cohérence d'échelle des cinq PJ**, notamment Tito au début de campagne, Psodia et Sispéo (autour d'un mètre), Marée de Nuit (1,20 m) et Personne à taille humaine.
 3. Fixer la silhouette de **Perdita enfant**, le costume de **Saint Nicollo / Cosma** et le modèle du **Gang des Crapauds** avant les scènes correspondantes.
 4. Produire en priorité la salle du trésor, le refuge, la sorcière au poulet géant, Ondine/Tito et le camp de Truffino ; conserver Maïale/Enfers pour une **décision éditoriale explicite sur les spoilers**.
 5. Tester la lisibilité en petite reproduction des scènes de groupe et le respect du trait aquarellé. Sélectionner pleine page, demi-page ou vignette seulement lors de la maquette.

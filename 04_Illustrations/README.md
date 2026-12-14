@@ -10,3 +10,7 @@ Une variante ne devient référence qu'après validation explicite. Ne pas suppr
 ## Archivage
 
 La fiche de la Clique en marche est dans [REALISATIONS/CH_00/ILL_001_La_Clique.md](REALISATIONS/CH_00/ILL_001_La_Clique.md). Le PNG original reste à déposer depuis la conversation du 29 novembre 2026 ; ne pas le remplacer par une génération différente sans validation.
+
+## Nommage des réalisations
+
+Pour les nouveaux fichiers et les fichiers identifiés avec certitude : `CH01_Sujet_Action.png` et, si nécessaire, `CH01_Sujet_Action.md` (même radical). Utiliser des noms explicites, sans espaces ni accents, indépendants de l'ordre de pagination. Conserver les identifiants `CH01-ILL-xx` du registre graphique comme identifiants documentaires stables. Ne pas renommer un PNG numéroté sans identifier son contenu et mettre à jour ses liens.
