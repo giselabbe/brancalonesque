@@ -1,7 +1,7 @@
 # Registre des illustrations narratives
 
 **Version 0.1 — 25 novembre 2026 — proposition pour le chapitre I, à valider.**  
-**Chapitre I — Sourcemolle** · Registre de propositions ; deux illustrations validées dans ce registre le 12 décembre 2026 (`CH01-ILL-40` et `CH01-ILL-13`).
+**Chapitre I — Sourcemolle** · Registre de propositions ; illustrations validées les 12 et 15 décembre 2026 (`CH01-ILL-40`, `CH01-ILL-13` et `CH01-ILL-41`).
 
 ## Sources et méthode
 
@@ -47,6 +47,14 @@
 - **Priorité B · Prologue · Vignette verticale.**
 - **Prompt :** une minuscule fée aux ailes froissées vole de travers près d'une roulotte, un récipient de boisson à portée, expression outrée, bouche ouverte comme si elle lançait une injure. Un aventurier tente de l'éviter. Gestuelle alcoolisée comique, aucune bulle de texte, échelle minuscule nettement lisible. La fée **n'est pas en bois**. Ne pas choisir définitivement un costume non validé.
 - **Références :** croquis `Fée baroque au goblet mousseux.png` **candidat à confirmer** ; portraits PJ.
+
+### CH01-ILL-41 — Conversation au pied d'une roulotte
+
+- **Priorité B · Prologue · Illustration narrative horizontale en couleur (3:2) · Validée le 15/12/2026.**
+- **Intention :** conclure la présentation de la clique dans le récit satirique, par un moment de complicité quotidienne. Mise en scène éditoriale, sans dialogue précis attesté.
+- **Prompt de référence (reconstitué d'après la génération et les corrections validées) :** fantasy picaresque italienne, inspiration Renaissance, encre expressive et aquarelle richement texturée, couleurs franches, clair-obscur des lanternes dorées et bleu profond de la nuit. Reprendre l'ambiance de l'illustration du camp validée : roulottes peintes et sculptées, tissus bordeaux et or, feu de camp en retrait, pleine lune, arbres, autres roulottes en arrière-plan. Trois compagnons assis au pied d'une roulotte, en véritable conversation, vus de trois quarts ou de profil, regards dirigés les uns vers les autres, jamais vers le lecteur. À gauche, Psodia, ratone adulte d'environ 1 m, grandes oreilles roses, museau fin, moustaches, queue, foulard bordeaux, chemise crème, gilet et pantalon rapiécés, besace ; assise sur une caisse recouverte de tissu, menton dans la main, regard levé vers Tito, expression attentive et naturelle, moins rusée, sans sourire narquois. Au centre, Sispéo, marionnette de vétille d'environ 1 m, visage anguleux renfrogné, cheveux en éclats de bois, torse nu en bois brut, articulations visibles, pantalon rapiécé retenu par une corde ; assis, une main au menton, expression dubitative, gourdin noueux entre les jambes. À droite, Tito, jeune ogre paladin d'environ 2 m, nettement plus grand et massif que ses deux compagnons même assis sur un tonneau, cheveux bruns bouclés, grand sourire débonnaire aux nombreuses dents irrégulières non pointues, cotte de mailles courte, cape bordeaux brodée d'or, pantalon rapiécé et bottes ; se penche vers eux et accompagne ses propos de gestes ouverts. **Sans pelle**, ni baguette pour Psodia : scène antérieure à leur acquisition. Petite table au premier plan avec chopes, cruche, raisins, fromage et lanterne. Composition vivante et intime, expressions distinctes, détails artisanaux, sans pose de portrait, sans texte ni cadre généré.
+- **Références :** `PJ_PSODIA_REF.png`, `PJ_SISPEO_REF.png`, `PJ_TITO_REF.png`, planche des échelles de la clique et illustration en couleur du camp nocturne.
+- **Réalisation :** image validée dans l'atelier le 15/12/2026, fichier à déposer manuellement par l'autrice. Nom proposé : `CH01_ILL_Conversation_au_camp.png`. Format généré 1536 × 1024 px.
 
 ### CH01-ILL-03 — Sourcemolle, la ville suspendue à l'aqueduc
 - **Priorité A · § 1 · Double page panoramique candidate / pleine largeur structurante.**
@@ -348,12 +356,13 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 
 | Ensemble | Statut | Observation |
 |---|---|---|
+| `CH01-ILL-41` — Conversation au pied d'une roulotte | **validée le 15/12/2026** | Illustration couleur horizontale, fichier à déposer manuellement. |
 | 38 autres scènes narratives `CH01-ILL-01` à `39` hors `13` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
 | `CH01-ILL-13` — Le nid du Cracoucass | **validée** | Illustration majeure horizontale en couleur ; fichier final déposé. |
 | `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final déposé. |
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
-| Images générées / fichiers finaux | **deux illustrations validées dans ce registre** | `CH01-ILL-40` et `CH01-ILL-13` ; fichiers image à transférer manuellement. |
+| Images générées / fichiers finaux | **trois illustrations explicitement validées dans ce registre** | `CH01-ILL-40`, `CH01-ILL-13` et `CH01-ILL-41` ; nouvelle image à transférer manuellement. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
 
