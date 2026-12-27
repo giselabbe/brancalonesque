@@ -692,7 +692,7 @@ Il s'agissait, somme toute, d'un bilan assez honnête pour une compagnie engagé
 
 Au-delà du val de Carvagna s'étendaient les routes qui menaient à la mer.
 
-Deux personnes attendaient leur aide à Sibara, bien que l'une d'elles ne fût pas exactement une personne.
+Il leur fallait sauver une fée qui ne pouvait plus voler et une mère qui risquait fort de ne plus pouvoir flotter.
 
 Restait à trouver un bateau.
 
