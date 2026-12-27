@@ -17,4 +17,14 @@ Douze frises décoratives en gravure Renaissance : neuf redessinées à partir d
 | FRISE_FEES.png | Deux fées ailées, étoiles et fleurs entrelacées | 1222 × 317 |
 | FRISE_AMOUR.png | Cœurs végétaux entrelacés, oiseaux, fleurs et ruban | 1222 × 355 |
 
+### Variantes BD
+
+Trait plus affirmé, simplification des ornements, expressions dynamiques, même base sépia #523612 et transparence réelle. Ces alternatives ne remplacent pas les frises Renaissance.
+
+| Fichier | Motif | Dimensions (px) |
+|---|---|---:|
+| FRISE_BAL_BD.png | Drapés, rubans et pampilles | 2193 × 286 |
+| FRISE_FEES_BD.png | Deux fées volantes et étoiles | 2148 × 259 |
+| FRISE_AMOUR_BD.png | Cœurs, oiseaux et rubans | 2174 × 289 |
+
 Statut : propositions harmonisées, à valider sur la maquette.
