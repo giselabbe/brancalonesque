@@ -12,15 +12,17 @@
 
 **Hiérarchie :** le récit V2 fixe les événements représentables ; les fiches PJ et références validées fixent leur apparence ; la charte propose la direction artistique. Les figurants, angles de vue, expressions, lumières et formats ci-dessous sont des **propositions de mise en scène**, non des faits supplémentaires du récit. Les images du dépôt ont été recensées par leurs noms et par les descriptions des fiches, sans considérer que chaque croquis est un modèle validé. Ne pas transformer les révélations des chapitres suivants en indices explicatifs dans le chapitre I.
 
-**Nomenclature :** `CH01-ILL-xx` pour les scènes, `CH01-POR-xx` pour les modèles de personnages, `CH01-ACC-xx` pour les accessoires. Priorité **A** = image forte / structurante ; **B** = vignette ou scène secondaire recommandée ; **C** = option selon pagination. **Statut par défaut : brouillon, sauf validation explicitement indiquée ; aucun fichier final attribué dans ce registre.** Les propositions de format restent à adapter au livre imprimé.
+**Nomenclature :** `CH01-ILL-xx` pour les scènes, `CH01-POR-xx` pour les modèles de personnages, `CH01-ACC-xx` pour les accessoires. Priorité **A** = image forte / structurante ; **B** = vignette ou scène secondaire recommandée ; **C** = option selon pagination. **Statut par défaut : brouillon, sauf validation explicitement indiquée ; les réalisations déposées sont liées aux entrées correspondantes.** Les propositions de format restent à adapter au livre imprimé.
 
 **Révision du 26/11/2026 :** ajouts `CH01-ILL-37` à `39` placés près des scènes concernées sans renumérotation. Souvenir confirmé pour les musiciens, reconstitution assumée pour les retrouvailles.
 
 **Révision du 12/12/2026 :** ajout de `CH01-ILL-40`, vignette validée de la tour du Cracoucass, avant `CH01-ILL-12` ; actualisation de `CH01-ILL-13`, illustration majeure validée du nid.
 
+**Révision du 27/12/2026 :** quinze vignettes sélectionnées pour la maquette Word, harmonisées en sépia et encadrées ; fichiers déposés dans `REALISATIONS/CH_01`. Voir le registre spécifique ci-dessous pour les prompts de retouche et les détails de fabrication.
+
 ### Préfixe commun à joindre à chaque prompt
 
-> Illustration originale pour un recueil de campagne de fantasy picaresque italienne, inspiration Renaissance, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, textures de papier, pierre humide, étoffes élimées et métal patiné. Humour de situation, expressivité et lisibilité sans caricature systématique. Palette dominante parchemin #EADDC3, encre #30261F, bordeaux #843A32, or ancien #AC8949 et olive #546047, adaptée à l'ambiance de chaque scène. Respecter strictement les silhouettes, visages, proportions, tenues et accessoires des portraits validés joints. Pas de rendu photographique, 3D, esthétique de jeu vidéo, équipement contemporain ou architecture médiévale générique hors univers. Aucun texte lisible, logo, signature, cartouche ou bordure décorative générés ; les légendes et jeux de mots seront ajoutés en maquette. Ne jamais dupliquer un héros dans une scène ni ajouter un sixième membre à la clique.
+> Illustration originale pour un recueil de campagne de fantasy picaresque italienne, inspiration Renaissance, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, textures de papier, pierre humide, étoffes élimées et métal patiné. Humour de situation, expressivité et lisibilité sans caricature systématique. Palette dominante parchemin #EADDC3, encre #30261F, bordeaux #843A32, or ancien #AC8949 et olive #546047, adaptée à l'ambiance de chaque scène. Respecter strictement les silhouettes, visages, proportions, tenues et accessoires des portraits validés joints. Pas de rendu photographique, 3D, esthétique de jeu vidéo, équipement contemporain ou architecture médiévale générique hors univers. Aucun texte lisible, logo, signature, cartouche ou bordure décorative générés **sauf le cadre des vignettes éditoriales harmonisées explicitement répertoriées ci-dessous** ; les légendes et jeux de mots seront ajoutés en maquette. Ne jamais dupliquer un héros dans une scène ni ajouter un sixième membre à la clique.
 
 **Continuité des Canailles (début de campagne) :**
 
@@ -29,7 +31,7 @@
 - **Marée de Nuit** : chalupestre moine de 1,20 m, rond, pelage gris sombre, yeux jaune-vert, robe brune, capuche olive et bedon visible ; ne pas l'amincir.
 - **Sispéo** : marionnette vivante de vétille brut, petit gabarit, bois mal dégrossi, asymétrie et articulations apparentes ; pantalon rustique rapiécé uniquement, visage renfrogné, gourdin. Son compagnon **Sultan** est un chien presque nu, ridicule d'apparence mais fier comme un lion : ne pas lui ajouter de crinière ni couronne. **Ne pas confondre Sispéo avec un robot métallique sous prétexte de son surnom C3PO.** Apparence humaine seulement pendant l'enchantement du bal.
 - **Personne** : Inexistant sans corps matériel, bandelettes crème entourant le vide noir, costume Renaissance théâtral bordeaux/or/turquoise, chapeau à plumes, gants ; pas de peau, d'yeux ou de visage sous les bandelettes. **Aucun masque de Dona Vitalli avant `CH01-ILL-22`**. Ne pas attribuer à Personne des capacités alimentaires d'un humain.
-- **Dame Mystique** : Condottière aux très grandes lunettes, croquis `dame_mystique.png` à vérifier avant génération. **Tourette** : petite fée ailée, ivre et injurieuse dès l'ouverture ; **vivante et volante** pendant le chapitre I, pas encore statuette de bois. Le croquis `Fée baroque au goblet mousseux.png` n'est qu'un candidat possible, non une identification validée.
+- **Dame Mystique** : Condottière aux très grandes lunettes, croquis `dame_mystique.png` à vérifier avant génération. **Tourette** : petite fée ailée, ivre et injurieuse dès l'ouverture ; **vivante et volante** pendant le chapitre I, pas encore statuette de bois. La vignette retenue pour le Word représente Tourette en vol contre un tronc, bouteille à la main ; voir `CH01-ILL-02` et le registre des vignettes.
 
 **Règles de révélation et d'objets :** l'Agneau Unique est **vivant, bêlant et rend invisible uniquement son porteur** ; on ne montre ni sa destruction au volcan ni une puissance non attestée. La baguette est découverte dans le tombeau vide de Quenotte mais n'ouvre pas encore Pandosia ; ne montrer ni Quenotte vivante ni Pandosia. Les fées présentes au bal ont des motivations encore incomprises. **Cendrillon ne peut être montrée comme Rouspète avant le coup de minuit**, sauf dans la scène explicite de révélation. Ne pas révéler l'Enfant, Méliane, la reine des elfes, l'identité de l'homme en blanc ou les mécanismes de la guerre des fées.
 
@@ -38,15 +40,19 @@
 ## Prologue — La clique et le village
 
 ### CH01-ILL-01 — La roulotte de la Dame Mystique
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Sultan.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Sultan.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité A · Prologue · Pleine largeur ou demi-page d'ouverture.**
 - **Personnages :** les cinq Canailles, Dame Mystique ; Tourette et Sultan seulement si la composition reste lisible.
 - **Prompt :** camp de roulottes itinérant sur une route de campagne d'État-lie, atmosphère de départ, herbes foulées, pièces de tissu tendues entre les chariots et ustensiles de cuisine rustiques. Les cinq Canailles, de tailles et silhouettes très contrastées, forment un groupe déjà familier plutôt qu'une troupe héroïque prenant la pose. Dame Mystique surveille la scène depuis sa roulotte, énormes lunettes immédiatement reconnaissables ; quelques détails amusants suggèrent les tensions quotidiennes entre Psodia et Personne. Vue à hauteur humaine, lumière douce du matin, humour tendre et misérable. **La rencontre initiale des PJ n'étant pas établie, ne pas illustrer une première réunion solennelle.**
 - **Références :** cinq portraits PJ, `03_REF_CLIQUE_ECHELLE.png`, `dame_mystique.png`, Sultan.
 
 ### CH01-ILL-02 — Tourette, fée de mauvais augure
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Tourette.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tourette.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité B · Prologue · Vignette verticale.**
 - **Prompt :** une minuscule fée aux ailes froissées vole de travers près d'une roulotte, un récipient de boisson à portée, expression outrée, bouche ouverte comme si elle lançait une injure. Un aventurier tente de l'éviter. Gestuelle alcoolisée comique, aucune bulle de texte, échelle minuscule nettement lisible. La fée **n'est pas en bois**. Ne pas choisir définitivement un costume non validé.
-- **Références :** croquis `Fée baroque au goblet mousseux.png` **candidat à confirmer** ; portraits PJ.
+- **Références :** vignette retenue `CH01_SK_Tourette.png` ; portraits PJ. Le prompt narratif ci-dessus est conservé comme intention initiale, distincte de la réalisation éditoriale.
 
 ### CH01-ILL-41 — Conversation au pied d'une roulotte
 
@@ -72,12 +78,14 @@
 
 ### CH01-ILL-05 — Le bain forcé du bailli
 
-- **Réalisation :** [CH01_SK_Bailli_avec_arbalete.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Bailli_avec_arbalete.png) — Croquis du bailli visant le spectateur à l’arbalète ; vignette associée à la scène, et non illustration de la scène complète.
+- **Réalisation :** [CH01_SK_Bailli_avec_arbalete.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Bailli_avec_arbalete.png) — Vignette harmonisée du bailli visant le spectateur à l’arbalète ; associée à la scène, et non illustration de la scène complète (27/12/2026).
 - **Priorité A · § 2 · Demi-page, cadrage dynamique.**
 - **Prompt :** au bord de la rivière de Sourcemolle, les cinq Canailles émergent trempées de l'eau, furieuses et hagardes ; un bailli impassible pêche à l'arbalète et les houspille depuis la rive. En arrière-plan s'aperçoivent les décombres du toit percé du Doux Fumet et les passerelles hautes. Contraste absurde entre l'indifférence du fonctionnaire et la stupeur des héros. Personne reste anatomiquement vide sous ses vêtements, les fibres de Sispéo ont pris l'eau. **Ce n'est pas le Cracoucass qui les précipite dans l'auberge selon le récit V2 : ne pas le représenter comme cause de la chute.**
 - **Références :** PJ, bailli (fils Vitalli), lieu Sourcemolle.
 
 ### CH01-ILL-06 — L'œuf du Doux Fumet
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Aubergiste_et_oeuf.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Aubergiste_et_oeuf.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité B · § 2 · Vignette horizontale.**
 - **Prompt :** dans le jardin de l'auberge du Doux Fumet, un œuf démesuré repose sur un lit de paille ou un support de fortune, entouré de curieux du village. La vieille Rouspète se tient avec sévérité ; Sœur Cornelia en habit de religieuse et les Canailles observent l'étrange trophée. À l'intérieur de la salle, seulement si cela reste lisible, El Lessar demeure un homme mystérieux à la pipe dans une zone d'ombre. Ne pas montrer l'œuf éclos, ni son propriétaire présent au jardin à cet instant.
 - **Références :** auberge, PNJ à développer.
@@ -90,6 +98,8 @@
 - **Références :** Doux Fumet, portraits PJ, `CH01-POR-17`, `CH01-ACC-13`.
 
 ### CH01-ILL-07 — Personne, champion de gueuleton
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Personne_Gueuleton.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Personne_Gueuleton.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité A · § 3 · Demi-page ou pleine largeur comique.**
 - **Prompt :** concours de gros mangeurs dans la salle d'auberge rustique, nappes tachées, plats entassés, spectateurs fascinés. Personne, Inexistant flamboyant, paraît triompher en avalant des portions gigantesques qui s'accumulent **à l'intérieur de ses vêtements vides** ; plis gonflés, proportions improbables mais aucune anatomie ni estomac visibles. Les autres Canailles et villageois affichent une incrédulité croissante. L'œuf géant demeure intact comme trophée dans un coin du cadre ; réserver une composition pour que le fiasco qui suit puisse être illustré séparément.
 - **Références :** `PJ_PERSONNE_REF.png`, `REF_PERSONNE_TRUFFINO.png`, tavernes Renaissance.
@@ -100,11 +110,15 @@
 - **Références :** Personne ; accessoire œuf.
 
 ### CH01-ILL-09 — La religieuse et son guet-apens
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Soeur_Cornelia.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Soeur_Cornelia.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité B · § 4 · Demi-page.**
 - **Prompt :** sentier forestier vers un temple isolé de Sainte Nitouche ; Sœur Cornelia, soudain moins charitable, conduit les Canailles au milieu d'une embuscade. Composition en diagonale, végétation épaisse, quelques assaillants surgissant sans inventer leur identité ni leur nombre exact ; la clique réagit en ordre dispersé. Contraste entre l'habit religieux et le piège, tension picaresque sans scène de massacre. **Le lieu précis et les circonstances du guet-apens ne sont pas détaillés : décor à valider.**
 - **Références :** portrait de Sœur Cornelia à créer ; portraits PJ.
 
 ### CH01-ILL-10 — Un cheval au menu du Cracoucass
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Cracoucass_en_vol.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Cracoucass_en_vol.png) ; [CH01_SK_Cracoucass_Ridicule.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Cracoucass_Ridicule.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité A · § 4 · Pleine largeur ou grande vignette verticale.**
 - **Prompt :** au-dessus du sentier forestier et du désordre du guet-apens, un gigantesque **vautour** fantastique emporte un cheval dans ses serres. Au sol les Canailles lèvent la tête, stupéfaites ; la trajectoire de l'oiseau entraîne le regard vers les collines et la vieille tour où se trouve son nid. Grand mouvement d'ailes, échelle vertigineuse, clair-obscur boisé et pointe d'humour tragique. Ne pas transformer l'oiseau en aigle, dragon ou griffon ; ne pas montrer les héros chevauchant l'animal.
 - **Références :** modèle du Cracoucass à fixer ; chapitre I V2.
@@ -117,10 +131,10 @@
 
 ### CH01-ILL-40 — La tour du Cracoucass, au pied de la tour
 
-- **Réalisation :** [CH01_SK_Tour_Cracoucass.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tour_Cracoucass.png) — Croquis validé déposé.
+- **Réalisation :** [CH01_SK_Tour_Cracoucass.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tour_Cracoucass.png) — Croquis validé, version harmonisée du 27/12/2026 déposée.
 - **Priorité B · § 5 · Vignette narrative verticale intégrée au texte · Illustration validée le 12/12/2026.**
 - **Intention :** montrer la tour et la discussion précédant l'ascension ; scène complémentaire de `CH01-ILL-12` (escalade proprement dite). Mise en scène humoristique d'après le croquis original de la joueuse, non une nouvelle source canonique.
-- **Prompt de référence :** dessin de carnet de voyage en crayon brun sépia sur papier beige légèrement texturé, traits libres, hachures et contours esquissés, sans cadre, texte ni légende. Composition verticale : une très haute tour de Brancalonia occupe presque toute la hauteur du dessin, sur la droite ; les trois aventuriers sont groupés en bas à gauche, sur le même plan de sol. Tour ancienne d'environ 16 m (échelle de conception graphique), légèrement évasée à la base, maçonnerie irrégulière, réparations de fortune, fenêtres et ouvertures toutes différentes par leurs dimensions, leurs formes et leur emplacement, sans alignement ni symétrie. Au sommet, un nid monumental de Cracoucass déborde de la couronne de la tour, avec branchages, grandes plumes et éléments de bois bricolés. Rochers et quelques débris au pied du mur ; montagnes et végétation esquissées en arrière-plan, sans concurrencer la tour. Au pied de celle-ci, Tito (ogre paladin de 2 m, cheveux bouclés, silhouette massive, courte cotte de mailles laissant le ventre apparent, cape sur une épaule, pantalon rapiécé et grosses bottes, bouche fermée) pointe du doigt une voie d'escalade possible. Psodia (ratone anthropomorphe d'environ 1 m, grandes oreilles, museau fin, moustaches, queue, foulard, chemise ample, gilet, pantalon rapiécé et besace) examine les prises en réfléchissant, une main au menton. Sispéo (marionnette de bois brut d'environ 1 m debout, visage anguleux, cheveux en éclats de bois, articulations visibles, torse nu en bois, pantalon rapiécé et gourdin noueux posé à côté) est assis à l'écart de la discussion, tête et regard orientés **vers le bord gauche de l'image, à l'opposé de la tour**, expression neutre, rêveuse et indifférente, sans grimace. Marée de Nuit et Personne sont hors champ dans la version validée. Cracoucass absent du cadre. Tito ne porte pas encore la pelle de Chaterpillar. Aucun accessoire moderne, aucun personnage humain à la place de Sispéo, aucun tablier de cuisine sur Tito.
+- **Prompt de référence :** dessin de carnet de voyage en crayon brun sépia sur papier beige légèrement texturé, traits libres, hachures et contours esquissés, double filet sépia et petits ornements d'angle selon la charte des vignettes du 27/12/2026 ; sans texte ni légende. Composition verticale : une très haute tour de Brancalonia occupe presque toute la hauteur du dessin, sur la droite ; les trois aventuriers sont groupés en bas à gauche, sur le même plan de sol. Tour ancienne d'environ 16 m (échelle de conception graphique), légèrement évasée à la base, maçonnerie irrégulière, réparations de fortune, fenêtres et ouvertures toutes différentes par leurs dimensions, leurs formes et leur emplacement, sans alignement ni symétrie. Au sommet, un nid monumental de Cracoucass déborde de la couronne de la tour, avec branchages, grandes plumes et éléments de bois bricolés. Rochers et quelques débris au pied du mur ; montagnes et végétation esquissées en arrière-plan, sans concurrencer la tour. Au pied de celle-ci, Tito (ogre paladin de 2 m, cheveux bouclés, silhouette massive, courte cotte de mailles laissant le ventre apparent, cape sur une épaule, pantalon rapiécé et grosses bottes, bouche fermée) pointe du doigt une voie d'escalade possible. Psodia (ratone anthropomorphe d'environ 1 m, grandes oreilles, museau fin, moustaches, queue, foulard, chemise ample, gilet, pantalon rapiécé et besace) examine les prises en réfléchissant, une main au menton. Sispéo (marionnette de bois brut d'environ 1 m debout, visage anguleux, cheveux en éclats de bois, articulations visibles, torse nu en bois, pantalon rapiécé et gourdin noueux posé à côté) est assis à l'écart de la discussion, tête et regard orientés **vers le bord gauche de l'image, à l'opposé de la tour**, expression neutre, rêveuse et indifférente, sans grimace. Marée de Nuit et Personne sont hors champ dans la version validée. Cracoucass absent du cadre. Tito ne porte pas encore la pelle de Chaterpillar. Aucun accessoire moderne, aucun personnage humain à la place de Sispéo, aucun tablier de cuisine sur Tito.
 - **Échelle cible :** tour 16 m ; Tito 2 m (1/8 de la hauteur de la tour) ; Psodia et Sispéo 1 m chacun debout (1/16), Sispéo étant plus bas visuellement puisqu'il est assis. La version retenue conserve une légère à notable amplification graphique des personnages pour leur lisibilité ; ne pas prendre ses proportions dessinées pour une mesure canonique. La tour demeure le sujet principal.
 - **Références :** [Psodia](../../04_Illustrations/references/pj/PJ_PSODIA_REF.png), [Sispéo](../../04_Illustrations/references/pj/PJ_SISPEO_REF.png), [Tito, portrait principal](../../04_Illustrations/references/pj/PJ_TITO_REF.png), [Tito, variante fournie pour cette scène](../../04_Illustrations/references/pj/variantes/PJ_TITO_VAR_REF.png) (visage et tenue seulement ; ni pelle ni taille de fin de campagne). Croquis de composition original `Tour.png` fourni dans la conversation du 12/12/2026.
 - **Suivi :** composition et dernière version validées par la joueuse le 12/12/2026 ; fichier image final déposé dans le dossier du chapitre I de Réalisation. Le présent prompt est la synthèse éditoriale de la version retenue, pas la transcription technique du prompt de génération.
@@ -155,6 +169,8 @@
 - **Références :** Psodia, aqueduc, `CH01-ACC-03`.
 
 ### CH01-ILL-16 — Tito et la vieille Rouspète
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Rouspette.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Rouspette.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité B · § 6 · Vignette tendre et absurde.**
 - **Prompt :** dans un petit jardin populaire, l'imposant jeune Tito bêche patiemment une parcelle sous l'œil intraitable de la vieille Rouspète. La vieille femme lui remet finalement une vieille clé, disproportionnée dans ses doigts d'ogre. Un potager de fortune et l'aqueduc au loin situent la scène à Sourcemolle. **La raison de ce service n'est pas établie : ne pas illustrer un accord, un chantage ou une punition précis.**
 - **Références :** `PJ_TITO_REF.png`, modèle de Rouspète à fixer, clé.
@@ -182,12 +198,14 @@
 
 ### CH01-ILL-20 — Le secret dans la malle du grenier
 
-- **Réalisation :** [CH01_006_SK_Tacheron_dans_le_grenier.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_006_SK_Tacheron_dans_le_grenier.png) — Croquis validé de Tâcheron découvert par Personne et Marée de Nuit, couvercle de la malle corrigé.
+- **Réalisation :** [CH01_006_SK_Tacheron_dans_le_grenier.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_006_SK_Tacheron_dans_le_grenier.png) — Composition validée de Tâcheron découvert par Personne et Marée de Nuit, couvercle de la malle corrigé ; version sépia encadrée du 27/12/2026.
 - **Priorité A · § 7 · Demi-page tendue.**
 - **Prompt :** petit grenier sous les tuiles, meubles recouverts de poussière, une malle entrouverte. Tâcheron, jeune homme couvert de suie, est surpris par les Canailles alors qu'il cherche à y cacher le corps inerte de sa belle-mère Dona Vitalli. Visages consternés, tension comique légèrement macabre, aucune blessure graphique ni détail sanglant. **L'accident s'est produit avant l'entrée des Canailles : ne pas représenter Tâcheron en train de frapper ou tuer Dona.**
 - **Références :** Tâcheron et Dona à caractériser ; personnages PJ.
 
 ### CH01-ILL-21 — Tâcheron sort de la suie
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Tacheron.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tacheron.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité B · § 7 · Petite scène ou diptyque.**
 - **Prompt :** scène de toilette improvisée dans une pièce de service du manoir : les Canailles débarrassent Tâcheron de sa suie et découvrent un jeune homme étonnamment beau, encore maladroit dans des vêtements présentables. Les héros échangent un regard calculateur en imaginant le présenter aux enfants Moranes. Contraste ludique entre le travailleur exténué et l'élégant candidat malgré lui. **Costume définitif du bal et visage de Tâcheron à valider ; ne pas ajouter de magie dans cette transformation : il est simplement nettoyé.**
 - **Références :** `CH01-POR-05` ; portraits PJ.
@@ -212,11 +230,15 @@
 - **Références :** `PJ_PSODIA_REF.png`, `PJ_SISPEO_REF.png`.
 
 ### CH01-ILL-25 — Belle-Mère donne un coup de baguette
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Psodia_au_bal.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Psodia_au_bal.png) ; [CH01_SK_Sispeo_au_bal.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Sispeo_au_bal.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité A · § 8 · Demi-page féerique.**
 - **Prompt :** Belle-Mère la Bonne Fée (fée acariâtre à lunettes, à gauche sur la planche validée), intervient dans une pièce attenante aux cuisines ou dans un espace discret du château (lieu précis à confirmer). Psodia la ratone et Sispéo la marionnette sont sur le point de prendre une **apparence humaine provisoire** pour entrer au bal ; suggérer la transformation par des silhouettes ou un effet de tissu et de lumière, sans figer les traits exacts des variantes humaines non validées. Fée forte en personnalité, merveilleux teinté d'ironie. **Sispéo peut solliciter toutes les Marraines la Bonne Fée ; ne pas confondre Belle-Mère avec Carabosse, sa créatrice. L'attribution du rôle de marraine de Cendrillon reste à confirmer.**
 - **Références :** `CH01-POR-11`, fiches Psodia et Sispéo ; palette féerie de la charte en usage ponctuel.
 
 ### CH01-ILL-38 — Le récital des faux musiciens
+
+- **Vignette(s) éditoriale(s) harmonisée(s) le 27/12/2026 :** [CH01_SK_Maree_de_Nuit_Rock.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Maree_de_Nuit_Rock.png). Voir les prompts de retouche dans le registre des vignettes.
 - **Priorité A · § 9 · Demi-page ou pleine largeur.**
 - **Prompt :** au bal de Saint-Glinglin, Tito (ogre juvénile), Personne (Inexistant costumé) et Marée de Nuit (moine chalupestre rond) remplacent l'orchestre du Doux Fumet. Déguisés sommairement en musiciens, ils tentent de jouer un ou deux airs devant des invités perplexes. Silhouettes fidèles aux portraits, humour de gestes, costumes Renaissance ; pas de virtuosité ni de répertoire inventés. Mandolines attestées chez les musiciens d'origine ; attribution précise des instruments aux héros non connue.
 - **Références :** trois PJ, `CH01-POR-17`, `CH01-ACC-13`.
@@ -287,6 +309,30 @@
 
 ---
 
+## Vignettes éditoriales harmonisées — 27 décembre 2026
+
+**Statut :** compositions sélectionnées par l'autrice pour le Word ; versions harmonisées déposées, à vérifier à taille réelle dans la maquette. Ces vignettes complètent les scènes narratives et ne remplacent pas les portraits maîtres des PJ et PNJ. Les trois réalisations précédemment déposées (bailli, tour et grenier) conservent leurs noms.
+
+**Prompt commun de retouche réellement appliqué (synthèse) :** reprendre l'illustration fournie sans modifier son identité, expression, pose, costume, cadrage ni composition ; conserver le dessin de carnet Renaissance au crayon et à l'encre fine, avec hachures délicates. Harmoniser précisément les teintes d'après la première vignette de Tourette : sépia profond `#5E3D20`, parchemin abricot `#F9CC94`, hautes lumières `#FFE2B0`. Double filet brun sépia fin, légèrement ondulé, petits ornements végétaux Renaissance aux angles, discrets, sans texte ni signature. Papier texturé à l'intérieur du cadre uniquement ; transparence alpha réelle à l'extérieur. Retouche générative à partir des illustrations sélectionnées, suivie d'un étalonnage colorimétrique commun, recadrage individuel et export PNG avec transparence. Les petits détails peuvent varier par rapport aux sources. Ce préfixe spécifique prime sur la règle générale sans cadre pour ces quinze images uniquement.
+
+| Correspondance | Réalisation | Dimensions (px) | Prompt de composition / conservation |
+|---|---|---:|---|
+| CH01-ILL-02 / POR-02 | [CH01_SK_Tourette.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tourette.png) | 610 × 652 | Vignette quasi carrée : Tourette minuscule, fée échevelée et furieuse, vole de travers et heurte le tronc d'un arbre, bouteille à la main, ailes fines et froissées ; reprendre exactement la scène sélectionnée. |
+| Prologue / CH01-ILL-01 | [CH01_SK_Sultan.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Sultan.png) | 533 × 655 | Portrait en pied du petit chien presque nu, corps maigre et plissé, longs poils épars, oreilles disproportionnées, langue pendante et port ridiculement fier ; fond parchemin sans décor. |
+| CH01-ILL-05 | [CH01_SK_Bailli_avec_arbalete.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Bailli_avec_arbalete.png) | 568 × 655 | Portrait vertical du bailli Vitalli, massif, chauve et renfrogné, en contre-plongée, épaisses étoffes et trousseau de clés ; arbalète dirigée vers le lecteur, cadrage et expression de la vignette retenue. |
+| CH01-ILL-06 | [CH01_SK_Aubergiste_et_oeuf.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Aubergiste_et_oeuf.png) | 684 × 805 | L'aubergiste du Doux Fumet, en tablier et serviette sur l'épaule, se penche pour examiner l'œuf gigantesque intact dans le jardin ; enseigne et bâtiments en arrière-plan, pas d'autres héros. |
+| CH01-ILL-07 | [CH01_SK_Personne_Gueuleton.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Personne_Gueuleton.png) | 1020 × 743 | Vignette horizontale humoristique : Personne, bandelettes entourant le vide, chapeau à plumes et costume Renaissance, bras ouverts au-dessus d'un amoncellement de victuailles ; garder sa posture théâtrale et la composition du dessin sélectionné. Les accessoires de costume illustrés sont décoratifs et ne révèlent pas l'acquisition du masque de Dona. |
+| CH01-POR-09 / ILL-09 | [CH01_SK_Soeur_Cornelia.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Soeur_Cornelia.png) | 659 × 806 | Sœur Cornelia assise, visage hautain, main levée en geste de discours ; habit de religieuse, cœur rayonnant de Sainte Nitouche, tasse sur table ; aucun symbole religieux nouveau. |
+| CH01-POR-13 / ILL-10 | [CH01_SK_Cracoucass_en_vol.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Cracoucass_en_vol.png) | 1046 × 548 | Cracoucass en vol, ailes entièrement déployées, bec ouvert et serres avancées ; cadrage horizontal très large, sans cheval, personnages ni décor ; conserver le plumage et le mouvement de la référence. |
+| CH01-POR-13 | [CH01_SK_Cracoucass_Ridicule.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Cracoucass_Ridicule.png) | 552 × 794 | Portrait en pied du même oiseau à l'expression parfaitement ridicule, yeux ronds un peu louchants, huppe décoiffée, ailes tombantes et serres au sol ; vignette comique. |
+| CH01-ILL-40 | [CH01_SK_Tour_Cracoucass.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tour_Cracoucass.png) | 604 × 798 | Reprendre le croquis validé de la tour haute et irrégulière surmontée du nid, montagnes en arrière-plan ; Tito pointe vers la tour, Psodia l'examine, Sispéo rêve assis. Conserver les rapports d'échelle du dessin retenu. |
+| CH01-POR-05 / ILL-20–21 | [CH01_SK_Tacheron.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Tacheron.png) | 542 × 791 | Portrait en trois quarts du beau jeune Tâcheron, cheveux bruns bouclés, vêtements de pauvre travailleur déchirés, bandoulière, posture et visage de la référence, avant sa toilette. |
+| CH01-POR-08 / ILL-16 | [CH01_SK_Rouspette.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Rouspette.png) | 449 × 656 | Vieille Rouspette acariâtre en pied, cheveux relevés avec aiguilles, tablier usé, châle et ouvrage de tricot ; conserver sa mine renfrognée. |
+| CH01-ILL-20 | [CH01_006_SK_Tacheron_dans_le_grenier.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_006_SK_Tacheron_dans_le_grenier.png) | 1455 × 977 | Scène horizontale validée : Personne et Marée de Nuit (chalupestre rond) découvrent Tâcheron accroupi auprès d'une malle ouverte dans le grenier ; corps de Dona couvert par l'étoffe, une main éventuellement visible, couvercle en perspective cohérente, aucune violence ou blessure graphique. |
+| CH01-ILL-38 (caméo) | [CH01_SK_Maree_de_Nuit_Rock.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Maree_de_Nuit_Rock.png) | 457 × 656 | Caméo volontairement anachronique et non canonique : Marée de Nuit chalupestre rond, sourire satisfait, guitare électrique et vêtement rock brodé à pattes d'éléphant, bedon visible ; posture de guitariste. Exception graphique pour le gag, pas un instrument attesté du bal. |
+| CH01-POR-16 / ILL-25 | [CH01_SK_Psodia_au_bal.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Psodia_au_bal.png) | 455 × 708 | Psodia sous enchantement temporaire : silhouette humaine fine, grandes oreilles conservées, nez humain, sourire malicieux, robe de princesse byzantine et coiffure haute ouvragée, bijoux et tissu riche ; respecter la référence choisie. |
+| CH01-POR-16 / ILL-25 | [CH01_SK_Sispeo_au_bal.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_SK_Sispeo_au_bal.png) | 459 × 705 | Sispéo sous enchantement temporaire : jeune homme renfrogné, visage anguleux et cheveux en désordre, costume Renaissance à manches bouffantes et culotte, main sur la hanche et canne noueuse ; conserver sa mine peu amène. |
+
 ## Portraits et modèles de personnages à préparer
 
 Les fiches et études ci-dessous servent à assurer la cohérence des scènes ; ce ne sont **pas** de nouvelles fiches canoniques. Portraits sans texte et, pour un détourage, fond transparent réel.
@@ -295,21 +341,21 @@ Les fiches et études ci-dessous servent à assurer la cohérence des scènes ; 
 |---|---|---|
 | CH01-POR-17 | Musiciens du Doux Fumet | Orchestre anonyme épuisé ; doigts des mandolinistes entaillés, lèvres gercées, tendinites ; effectif non précisé. |
 | CH01-POR-01 | Dame Mystique | Condottière avec énormes lunettes ; utiliser `croquis/dame_mystique.png` après vérification du rendu. |
-| CH01-POR-02 | Tourette | Fée minuscule ailée, ivre et injurieuse ; `Fée baroque au goblet mousseux.png` **candidate non identifiée définitivement**. |
+| CH01-POR-02 | Tourette | Fée minuscule ailée, ivre et injurieuse ; vignette sélectionnée et harmonisée : `CH01_SK_Tourette.png`. |
 | CH01-POR-03 | Baron Moranes | Petit homme replet, tempérament débonnaire, noble désargenté ; traits non fixés. |
 | CH01-POR-04 | Robert et Kali Moranes | Frère aventurier et sœur rêvant de piraterie ; tenues de jeunes nobles de province, pas d'identités visuelles figées. |
 | CH01-POR-05 | Tâcheron | Deux états **suie / jeune homme nettoyé et séduisant**, même visage ; costume de bal à préciser. |
 | CH01-POR-06 | Dona Vitalli | Vieille femme autoritaire, matriarche de l'Honorable Société ; même visage à réutiliser pour le premier masque de Personne. |
 | CH01-POR-07 | Les cinq fils Vitalli | Quintuplés ; bailli, tavernier, évêque, armateur, chambellan. Conserver l'air de famille, distinguer fonctions ; profils à inventer seulement après validation. |
 | CH01-POR-08 | Vieille Rouspète | Femme très acariâtre ; **un seul visage** utilisé aussi pour la révélation à minuit. Apparence temporaire de Cendrillon à concevoir sans divulgâcher. |
-| CH01-POR-09 | Sœur Cornelia | Religieuse de Sainte Nitouche ; conserver même silhouette au Doux Fumet et au guet-apens. |
+| CH01-POR-09 | Sœur Cornelia | Religieuse de Sainte Nitouche ; vignette sélectionnée `CH01_SK_Soeur_Cornelia.png`, même silhouette au Doux Fumet et au guet-apens. |
 | CH01-POR-10 | La Communauté de l'Agneau | Grand Alf Guiscard (Sylvain artificier), Gim Lee (nain), Gros Lars (Morgant), El Lessar/Grands Plats (cuisinier, même homme mystérieux à la pipe), Beau Romir (barbier). **Cinq** modèles distincts, équipement usé. |
 | CH01-POR-11 | Belle-Mère la Bonne Fée et la fée aquatique | Planche validée : Belle-Mère à gauche, fée aquatique à droite. Rôle auprès de Cendrillon à confirmer. Ne pas anticiper leurs enjeux futurs. |
 | CH01-POR-12 | Casanabo | Nain séducteur, **escabeau** indissociable du personnage ; silhouette à définir. |
-| CH01-POR-13 | Cracoucass | Énorme vautour ; pouvoir emporter un cheval ; forme et plumage à fixer, **pas un griffon**. |
+| CH01-POR-13 | Cracoucass | Énorme vautour ; pouvoir emporter un cheval ; deux vignettes sélectionnées (vol et expression ridicule), **pas un griffon**. |
 | CH01-POR-14 | Agneau Unique | Petit agneau vivant, médaille « Unique » réservée à la maquette, bêlements suggérés par l'expression ; modèle stable jusqu'à sa mort. |
 | CH01-POR-15 | Chaterpillar | Statue de chalupestre portant la pelle ; traits de statue originaux à valider, distincts de Marée de Nuit. |
-| CH01-POR-16 | Psodia et Sispéo humains | Deux variantes **strictement provisoires** pour le bal, puis retour aux silhouettes originales à minuit ; visage et tenue à valider avant images de bal. |
+| CH01-POR-16 | Psodia et Sispéo humains | Deux variantes **strictement temporaires** pour le bal, puis retour aux silhouettes originales à minuit ; les deux portraits éditoriaux choisis figurent dans le registre des vignettes. |
 
 **Déjà fixés dans le dépôt :** `PJ_PSODIA_REF.png`, `PJ_TITO_REF.png`, `PJ_MAREE_DE_NUIT_REF.png`, `PJ_PERSONNE_REF.png`, `PJ_SISPEO_REF.png`, `PNJ_SULTAN_REF.png`, `03_REF_CLIQUE_ECHELLE.png`. Les fiches individuelles restent maîtresses pour les personnages joueurs : ne pas dupliquer leurs prompts définitifs dans ce registre.
 
@@ -345,7 +391,7 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 ## Points à confirmer avant illustrations définitives
 
 - **Porteur de l'Agneau** lors de la découverte de l'invisibilité : « probablement Psodia » dans le récit, pas une certitude.
-- **Aspect des PNJ sans portrait validé**, notamment Tourette, Rouspète, Tâcheron, les cinq membres de la Communauté et le Cracoucass.
+- **Aspect des PNJ sans portrait validé**, notamment les cinq membres de la Communauté ; les vignettes choisies de Tourette, Rouspète, Tâcheron et du Cracoucass sont déposées pour la maquette.
 - **Expédition de Sœur Cornelia** : assaillants, emplacement du piège et gestes précis non décrits ; ne pas en faire une bataille précisément documentée.
 - **Rouspète et sa clé** : raison du jardinage de Tito et lien de la vieille femme à la crypte inconnus ; ne pas construire une explication visuelle.
 - **Variantes humaines de Psodia et Sispéo** : leurs apparences exactes au bal ne sont pas établies.
@@ -362,7 +408,8 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 | `CH01-ILL-40` — La tour du Cracoucass | **validée** | Vignette verticale au crayon sépia ; fichier final déposé. |
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
-| Images générées / fichiers finaux | **trois illustrations explicitement validées dans ce registre** | `CH01-ILL-40`, `CH01-ILL-13` et `CH01-ILL-41` ; nouvelle image à transférer manuellement. |
+| Vignettes éditoriales harmonisées | **15 compositions retenues pour le Word ; variantes harmonisées déposées le 27/12/2026** | Voir registre spécifique et liens ; trois fichiers existants actualisés, douze nouveaux fichiers. |
+| Images narratives précédemment validées | **trois illustrations explicitement validées dans ce registre** | `CH01-ILL-40`, `CH01-ILL-13` et `CH01-ILL-41` ; conversation du camp à transférer manuellement. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
 
