@@ -1,6 +1,6 @@
 # Frises harmonisées — V1
 
-Neuf frises décoratives redessinées à partir des illustrations fournies, pour harmoniser leur traitement en gravure Renaissance. Palette de référence : brun sépia #523612 (teinte dominante du tracé de la frise montagne), nuances obtenues par éclaircissement de cette seule teinte. PNG RGBA, fond transparent, marge transparente de 12 px. Les compositions restent proches des références mais les détails ont été redessinés.
+Douze frises décoratives en gravure Renaissance : neuf redessinées à partir des illustrations fournies, trois compositions originales pour le bal. Palette de référence : brun sépia #523612 (teinte dominante du tracé de la frise montagne), nuances obtenues par éclaircissement de cette seule teinte. PNG RGBA, fond transparent, marge transparente de 12 px. Les compositions restent proches des références mais les détails ont été redessinés.
 
 | Fichier | Motif | Dimensions (px) |
 |---|---|---:|
@@ -13,5 +13,8 @@ Neuf frises décoratives redessinées à partir des illustrations fournies, pour
 | FRISE_MONTAGNES.png | Montagnes, médaillon et entrelacs | 1020 × 340 |
 | FRISE_POISSONS.png | Poissons et coquille | 1619 × 206 |
 | FRISE_ROCK.png | Guitares, batterie et entrelacs | 1061 × 310 |
+| FRISE_BAL.png | Drapés, rubans, perles, pompons et acanthes | 1223 × 349 |
+| FRISE_FEES.png | Deux fées ailées, étoiles et fleurs entrelacées | 1222 × 317 |
+| FRISE_AMOUR.png | Cœurs végétaux entrelacés, oiseaux, fleurs et ruban | 1222 × 355 |
 
 Statut : propositions harmonisées, à valider sur la maquette.
