@@ -20,6 +20,8 @@
 
 **Révision du 27/12/2026 :** quinze vignettes sélectionnées pour la maquette Word, harmonisées en sépia et encadrées ; fichiers déposés dans `REALISATIONS/CH_01`. Voir le registre spécifique ci-dessous pour les prompts de retouche et les détails de fabrication.
 
+**Révision du 27/12/2026 (complément) :** ajout de `CH01-ILL-42`, portrait peint validé de Kali et Robert Moranes au bal, avec le prompt final et les références.
+
 ### Préfixe commun à joindre à chaque prompt
 
 > Illustration originale pour un recueil de campagne de fantasy picaresque italienne, inspiration Renaissance, encre fine expressive et aquarelle texturée, rendu artisanal semi-réaliste, textures de papier, pierre humide, étoffes élimées et métal patiné. Humour de situation, expressivité et lisibilité sans caricature systématique. Palette dominante parchemin #EADDC3, encre #30261F, bordeaux #843A32, or ancien #AC8949 et olive #546047, adaptée à l'ambiance de chaque scène. Respecter strictement les silhouettes, visages, proportions, tenues et accessoires des portraits validés joints. Pas de rendu photographique, 3D, esthétique de jeu vidéo, équipement contemporain ou architecture médiévale générique hors univers. Aucun texte lisible, logo, signature, cartouche ou bordure décorative générés **sauf le cadre des vignettes éditoriales harmonisées explicitement répertoriées ci-dessous** ; les légendes et jeux de mots seront ajoutés en maquette. Ne jamais dupliquer un héros dans une scène ni ajouter un sixième membre à la clique.
@@ -258,6 +260,16 @@
 - **Prompt :** au sein d'une assemblée de nobles et de bourgeois, deux fées se querellent avec une véhémence peu digne d'une réception ; l'une accompagne une jeune fille élégante présentée comme Cendrillon, l'autre tente d'imposer son point de vue. Les Canailles assistent à la querelle sans en comprendre les enjeux. Saturation de gestes et robes au milieu de l'apparat défraîchi. **Ne pas révéler que Cendrillon est Rouspète avant minuit, ne pas identifier des factions féeriques ou parentés secrètes qui seront révélées plus tard.**
 - **Références :** [planche validée des deux marraines](../Perso/pnj/PNJ_MINEURS_CH01.md) ; Cendrillon apparence enchantée seulement.
 
+### CH01-ILL-42 — Kali et Robert Moranes au bal
+
+- **Statut : validée le 27/12/2026.**
+- **Priorité B · § 9 · Illustration peinte couleur, portrait double cadré à mi-cuisse.**
+- **Réalisation :** [CH01_ILL_Kali_et_Robert_au_bal.png](../../04_Illustrations/REALISATIONS/CH_01/CH01_ILL_Kali_et_Robert_au_bal.png).
+- **Références :** [Kali en robe de bal](https://chatgpt.com/library?file_id=libfile_43b509fd085081919fba968e46f4b501&account_id=personal) ; [Robert au bal](../../04_Illustrations/references/pnj/variantes/PNJ_ROBERT_MORANES_BAL.png). Fiches [Kali](../Perso/pnj/PNJ_KALI_MORANES.md) et [Robert](../Perso/pnj/PNJ_ROBERT_MORANES.md).
+- **Prompt final utilisé (original, en anglais) :**
+
+> Create one NEW painted narrative illustration for our illustrated satirical medieval-Renaissance Italian fantasy novel, the ball of Source Molle. Use the actual two attached character designs as precise references. The first is Kali Moranes, a slim athletic young adult woman with red copper hair in a loose elaborate high updo, blue eyes, freckles, dark cameo choker, cream puff sleeves, fitted cream bodice and restrained mauve/plum skirt. Keep her face, outfit, hairstyle and colors unmistakably the same as the reference. The second is her brother Robert Moranes in his ball finery: keep his elaborate embroidered Renaissance/baroque high-collared dark doublet, cravat, chain and cape exactly as reference, now in color, dark muted forest-green or deep blue with antiqued gold embroidery. Adjust the face to strongly resemble the real actor Kyle MacLachlan as a young adult circa 1984–1990, striking recognizable dark eyebrows, dark brown wavy swept-back hair, long straight nose, distinctive strong but not excessively square chin, alert intelligent eyes, characteristic slightly asymmetrical closed mouth and refined youthful facial structure. Not an image of any TV character, just the facial likeness for Robert. The two SIBLINGS stand side by side, Kali on left and Robert on right. They are clearly siblings not romantic partners; independent slightly angled stances with subtle space between shoulders. Kali looks away with exquisite bored disdain, one hand lightly on hip; Robert is politely composed with restrained charm as he scans the guests, subtly amused. Natural candid body language. Crop as an elegant tightly framed two-person portrait down to mid-thigh, both faces prominent and equally detailed, Robert slightly taller. Very little ballroom visible: soft indistinct warm ochre shadows, perhaps a hint of stone column and muted candlelight, no elaborate architecture or furniture, no clearly visible other guests. Render in the traditional painted editorial illustration technique matching Kali's reference artwork: tactile gouache and oil-like matte pigments, painterly brush strokes, warm earthy nuanced colors, muted vintage Renaissance palette, natural chiaroscuro, believable human anatomy, fine expressive faces, softly lost edges in background. Not polished digital fantasy art, not overly clean or photorealistic, not a sketch, no paper binding, no border, no text. Portrait format or almost square composition with sufficient room for both people.
+
 ### CH01-ILL-28 — La présentation du beau Tâcheron
 - **Priorité B · § 9 · Demi-page.**
 - **Prompt :** au bal, la clique pousse sous les regards curieux le jeune Tâcheron, désormais propre et séduisant, devant le petit baron Moranes et ses deux enfants Robert et Kali. Ambiance de réception provinciale surjouée, candidats au mariage de plus en plus clairsemés après les boules puantes. Tito, Personne et Marée de Nuit sont entrés en remplaçant les musiciens et ont tenté un petit récital ; le mode d'entrée de Tâcheron est inconnu. Psodia et Sispéo, s'ils figurent dans l'image, sont **humains sous enchantement**. Ne pas imposer de gestes amoureux à ce stade.
@@ -402,6 +414,7 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 
 | Ensemble | Statut | Observation |
 |---|---|---|
+| `CH01-ILL-42` — Kali et Robert Moranes au bal | **validée le 27/12/2026** | Portrait peint couleur ; fichier final déposé et prompt conservé. |
 | `CH01-ILL-41` — Conversation au pied d'une roulotte | **validée le 15/12/2026** | Illustration couleur horizontale, fichier à déposer manuellement. |
 | 38 autres scènes narratives `CH01-ILL-01` à `39` hors `13` | **brouillon (statuts non réexaminés ici)** | Priorités proposées, choix final soumis à la maquette. |
 | `CH01-ILL-13` — Le nid du Cracoucass | **validée** | Illustration majeure horizontale en couleur ; fichier final déposé. |
@@ -409,7 +422,7 @@ Pour un objet isolé : même préfixe commun, cadrage complet, fond parchemin di
 | 17 lots de modèles/portraits `CH01-POR` | **à valider** | Ne pas créer de doublons aux PJ déjà validés. |
 | 13 accessoires/décors `CH01-ACC` | **à valider** | Trois objets majeurs communs avec les chapitres suivants. |
 | Vignettes éditoriales harmonisées | **15 compositions retenues pour le Word ; variantes harmonisées déposées le 27/12/2026** | Voir registre spécifique et liens ; trois fichiers existants actualisés, douze nouveaux fichiers. |
-| Images narratives précédemment validées | **trois illustrations explicitement validées dans ce registre** | `CH01-ILL-40`, `CH01-ILL-13` et `CH01-ILL-41` ; conversation du camp à transférer manuellement. |
+| Images narratives précédemment validées | **quatre illustrations explicitement validées dans ce registre** | `CH01-ILL-40`, `CH01-ILL-13`, `CH01-ILL-41` et `CH01-ILL-42` ; conversation du camp à transférer manuellement. |
 
 **Règle de travail :** comme pour `GRAPH_05_Prompts_CH05_Pandosia.md`, ces prompts sont des **propositions éditoriales**, modifiables après validation des scènes et références. Conserver les études, les prompts approuvés et les originaux ; ne pas considérer la prose de ce document comme une nouvelle source canonique de la campagne.
 
