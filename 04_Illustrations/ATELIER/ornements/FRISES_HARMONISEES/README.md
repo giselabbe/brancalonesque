@@ -1,0 +1,17 @@
+# Frises harmonisées — V1
+
+Neuf frises décoratives redessinées à partir des illustrations fournies, pour harmoniser leur traitement en gravure Renaissance. Palette de référence : brun sépia #523612 (teinte dominante du tracé de la frise montagne), nuances obtenues par éclaircissement de cette seule teinte. PNG RGBA, fond transparent, marge transparente de 12 px. Les compositions restent proches des références mais les détails ont été redessinés.
+
+| Fichier | Motif | Dimensions (px) |
+|---|---|---:|
+| FRISE_AGNEAU.png | Agneau, coussin, fleurs et acanthes | 1020 × 330 |
+| FRISE_BANQUET.png | Festin et grappes de raisin | 1023 × 270 |
+| FRISE_CAMP.png | Roulottes, camp et marmite | 1754 × 278 |
+| FRISE_CRYPTE.png | Crânes et os croisés | 1310 × 172 |
+| FRISE_FEU_DE_CAMP.png | Feu et volutes | 1365 × 235 |
+| FRISE_MASQUE.png | Masque et ornements alchimiques | 1106 × 279 |
+| FRISE_MONTAGNES.png | Montagnes, médaillon et entrelacs | 1020 × 340 |
+| FRISE_POISSONS.png | Poissons et coquille | 1619 × 206 |
+| FRISE_ROCK.png | Guitares, batterie et entrelacs | 1061 × 310 |
+
+Statut : propositions harmonisées, à valider sur la maquette.
